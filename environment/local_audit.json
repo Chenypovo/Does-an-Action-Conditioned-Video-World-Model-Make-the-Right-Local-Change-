@@ -1,0 +1,53 @@
+{
+  "captured_at": "2026-08-14T21:29:50+08:00",
+  "purpose": "cpu_only_phase_1_preparation",
+  "privacy": "serial_numbers_and_device_identifiers_omitted",
+  "os": {
+    "name": "macOS",
+    "version": "27.0",
+    "build": "26A5353q",
+    "architecture": "arm64"
+  },
+  "hardware": {
+    "model_family": "MacBook Pro",
+    "chip": "Apple M5",
+    "cpu_cores": 10,
+    "integrated_gpu_cores": 10,
+    "system_memory_gb_reported": 16,
+    "nvidia_gpu": false,
+    "cuda_toolkit": false
+  },
+  "disk": {
+    "filesystem_size_gib": 926,
+    "available_gib": 639,
+    "available_kib_exact_from_df": 669871748
+  },
+  "default_python": {
+    "path": "/usr/local/bin/python3",
+    "version": "3.9.4",
+    "suitable_as_official_bwm_environment": false
+  },
+  "other_observed_python": {
+    "path": "/opt/miniconda3/envs/dl/bin/python",
+    "version": "3.12.11",
+    "suitable_as_only_official_bwm_environment": false
+  },
+  "tools": {
+    "git": "2.50.1 (Apple Git-155)",
+    "uv": "0.9.28",
+    "ffprobe": "8.0.1",
+    "nvidia_smi": null,
+    "nvcc": null
+  },
+  "cpu_audit_modules": {
+    "numpy": "1.26.2",
+    "pyarrow": "21.0.0",
+    "pandas": "2.3.3",
+    "pytest": "8.4.2",
+    "torch": null,
+    "opencv": null,
+    "h5py": null
+  },
+  "conclusion": "Adequate for repository, schema, geometry, manifest, and static demo checks; inadequate for CUDA BWM inference or RoboTwin GPU validation."
+}
+

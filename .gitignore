@@ -1,0 +1,58 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Secrets and local machine configuration
+.env
+.env.*
+!.env.example
+scripts/local.sh
+*.pem
+*.key
+*token*
+
+# Upstream checkouts, caches, and model/data downloads
+.cache/
+upstreams/
+models/
+checkpoints/
+ckpt/
+downloads/
+wandb/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# Large generated media and raw arrays. Track only explicit small evidence.
+artifacts/**/*.mp4
+artifacts/**/*.mov
+artifacts/**/*.avi
+artifacts/**/*.gif
+artifacts/**/*.npy
+artifacts/**/*.npz
+artifacts/**/*.h5
+artifacts/**/*.hdf5
+artifacts/**/*.parquet
+
+# Logs from paid/GPU runs are reviewed before being force-added.
+artifacts/**/*.log
+

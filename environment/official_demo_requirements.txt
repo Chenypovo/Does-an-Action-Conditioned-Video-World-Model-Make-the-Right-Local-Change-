@@ -1,0 +1,17 @@
+# Candidate official-demo specification from BWM commit 44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc.
+# This is not a lock file and has not yet been installed on the target CUDA host.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+diffsynth==2.0.11
+numpy==1.26.4
+omegaconf==2.3.0
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+pyarrow==23.0.1
+Pillow==12.1.1
+einops==0.8.2
+tqdm==4.67.3
+safetensors==0.7.0
+

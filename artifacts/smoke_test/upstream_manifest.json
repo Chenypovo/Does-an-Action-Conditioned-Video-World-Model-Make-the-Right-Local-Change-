@@ -1,0 +1,117 @@
+{
+  "schema_version": "0.1.0",
+  "checked_at": "2026-08-14T21:40:00+08:00",
+  "status": "candidate_revisions_pinned_for_phase_1",
+  "experiment_repository": {
+    "remote": "https://github.com/Chenypovo/Does-an-Action-Conditioned-Video-World-Model-Make-the-Right-Local-Change-.git",
+    "branch": "main",
+    "commit": null,
+    "note": "No commit exists yet; replace this null only after the reviewed phase-1 commit is created."
+  },
+  "track_repository": {
+    "remote": "https://github.com/Chenypovo/Research_note_track.git",
+    "branch": "main",
+    "commit": "bf9afa7a942711597f48d7ff0f0de0d72001ea59"
+  },
+  "source_repositories": {
+    "bwm": {
+      "remote": "https://github.com/boundless-large-model/boundless-world-model.git",
+      "candidate_commit": "44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc",
+      "remote_main_head_observed": "44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc",
+      "verification": "git ls-remote and clean depth-1 checkout",
+      "status": "pinned_candidate"
+    },
+    "robotwin": {
+      "remote": "https://github.com/RoboTwin-Platform/RoboTwin.git",
+      "candidate_commit": "cffb78057724c6899fbae7b71ec4cfb249fbc225",
+      "candidate_commit_time": "2026-08-09T21:21:57+08:00",
+      "candidate_commit_subject": "Merge pull request #483 from FlowsMple/main",
+      "remote_main_head_observed": "266f3aadf505a4f7fe9af0faa41a20f5f47cd123",
+      "verification": "exact candidate object fetched from the official remote",
+      "status": "pinned_audit_candidate_pending_main_diff_review"
+    },
+    "worldarena": {
+      "remote": "https://github.com/tsinghua-fib-lab/WorldArena.git",
+      "candidate_commit": "2da2ae253b8637ba9de3afc7bea4e087f778ee4d",
+      "remote_main_head_observed": "2da2ae253b8637ba9de3afc7bea4e087f778ee4d",
+      "status": "audit_only_not_in_current_runtime"
+    },
+    "sam2": {
+      "remote": "https://github.com/facebookresearch/sam2.git",
+      "candidate_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "remote_main_head_observed": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "status": "observed_candidate_not_yet_compatibility_tested"
+    }
+  },
+  "model_repositories": {
+    "bwm": {
+      "repository": "BLM-Lab/Boundless-World-Model",
+      "source": "https://huggingface.co/BLM-Lab/Boundless-World-Model",
+      "revision": "738a8d3c008e637b8b1b18d5e98a82f6de9c04aa",
+      "private": false,
+      "gated": false,
+      "licence_metadata": null,
+      "files": [
+        {
+          "path": "step-12000.safetensors",
+          "size_bytes": 10051484872,
+          "lfs_sha256": "75f863b9474d6e74934db45bb85728fef0adece3d123c667b78349bdade9c7f3",
+          "downloaded": false
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 759,
+          "git_blob_id": "2092a513b0612897273cb467bf0a669ac8c47b92",
+          "downloaded": false
+        }
+      ]
+    },
+    "wan_base": {
+      "repository": "Wan-AI/Wan2.2-TI2V-5B",
+      "source": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+      "revision": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "private": false,
+      "gated": false,
+      "licence_metadata": "apache-2.0",
+      "files_required_by_pinned_bwm_model_config": [
+        {
+          "path": "diffusion_pytorch_model-00001-of-00003.safetensors",
+          "size_bytes": 9825014472,
+          "lfs_sha256": "720b06c4ade5e87c1246bba8ac95b664c638749cd9b102cf84d823bb44c026a1",
+          "downloaded": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00002-of-00003.safetensors",
+          "size_bytes": 9995661736,
+          "lfs_sha256": "09ec5ef720d8396f6cfa51fbdcbdb2327e37722afd6e89fd38f1e7e5e782c283",
+          "downloaded": false
+        },
+        {
+          "path": "diffusion_pytorch_model-00003-of-00003.safetensors",
+          "size_bytes": 178558176,
+          "lfs_sha256": "6306f7894c345de9093ad588771c2abfaeb668a81f7a6d9a918bd26ba3568e49",
+          "downloaded": false
+        },
+        {
+          "path": "diffusion_pytorch_model.safetensors.index.json",
+          "size_bytes": 72865,
+          "git_blob_id": "2a1d8b9ee7cd1456f79f944ae15c87724d49110e",
+          "downloaded": false
+        },
+        {
+          "path": "Wan2.2_VAE.pth",
+          "size_bytes": 2818839170,
+          "lfs_sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36",
+          "downloaded": false
+        }
+      ],
+      "text_assets": {
+        "required_for_current_text_mode_none": false,
+        "official_full_repository_download_includes_them": true
+      }
+    }
+  },
+  "large_download_approved": false,
+  "paid_compute_approved": false
+}
+

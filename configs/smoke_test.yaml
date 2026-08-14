@@ -1,0 +1,101 @@
+schema_version: "0.1.0"
+status: draft_not_frozen
+
+scope:
+  accepted_states: 3
+  tasks:
+    - adjust_bottle
+    - stack_blocks_two
+    - move_can_pot
+  branches:
+    - A
+    - A_prime
+    - A0
+  simulator_references: 9
+  base_seed_bwm_outputs: 9
+  extra_three_seed_bwm_outputs: 6
+  unique_bwm_outputs: 15
+  run_wan22: false
+
+terminology:
+  bwm_condition: realised absolute EEF state trajectory conditioning
+  label_swap: permutation control
+
+loader_contract:
+  real_history_frames: 9
+  history_source_index_policy: null
+  first_prediction_frame_policy: null
+  input_fps: null
+  output_fps: null
+  resampling_policy: null
+  time_division_factor: 4
+  time_division_remainder: 1
+
+conversion_contract:
+  source_pose_order: [x, y, z, qw, qx, qy, qz]
+  source_frame_candidate: sapien_world
+  position_unit: metre
+  angle_unit: radian
+  target_order:
+    - L_x
+    - L_y
+    - L_z
+    - L_euler_x
+    - L_euler_y
+    - L_euler_z
+    - L_gripper
+    - R_x
+    - R_y
+    - R_z
+    - R_euler_x
+    - R_euler_y
+    - R_euler_z
+    - R_gripper
+  euler_convention: null
+  wrap_policy: null
+  rgb_state_offset: null
+  normalisation: checkpoint_state_pose_p01_p99
+
+tasks:
+  adjust_bottle:
+    declared_variable: null
+    allowed_candidates: [post_grasp_lift_height, placement_distance]
+    selected_sim_seed: null
+    status: simulator_feasibility_not_run
+  stack_blocks_two:
+    declared_variable: lateral_grasp_or_contact_offset
+    selected_sim_seed: null
+    status: simulator_feasibility_not_run
+  move_can_pot:
+    declared_variable: post_grasp_planar_transport_direction
+    selected_sim_seed: null
+    status: simulator_feasibility_not_run
+
+generation:
+  base_seed: null
+  matched_three_seeds: []
+  three_seed_state_id: null
+  resolution: null
+  chunk_frames: null
+  effective_frames: null
+  sampling_steps: null
+  dtype: null
+
+prefreeze_decisions:
+  initial_state_tolerances: null
+  trajectory_divergence_tolerances: null
+  centroid_tracking_epsilon: null
+  stationary_motion_threshold: null
+  swept_mask_dilation: null
+  pairwise_time_aggregation: null
+  common_drift_time_aggregation: null
+  negative_correction_policy: null
+  permutation_side: null
+
+gates:
+  official_demo_passed: false
+  conversion_20_frame_golden_passed: false
+  nine_real_history_frames_passed: false
+  simulator_reproducibility_passed: false
+  metrics_frozen_before_custom_outputs: false
+
