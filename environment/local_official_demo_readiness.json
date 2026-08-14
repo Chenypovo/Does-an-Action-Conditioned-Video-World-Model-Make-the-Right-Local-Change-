@@ -1,0 +1,83 @@
+{
+  "disk_free_bytes": 685897261056,
+  "disk_measurement_target": "requested_workspace_path",
+  "minimum_disk_free_bytes": 161061273600,
+  "minimum_disk_met": true,
+  "nvidia": {
+    "available": false,
+    "gpus": []
+  },
+  "packages": {
+    "Pillow": {
+      "installed": "10.1.0",
+      "required": "12.1.1"
+    },
+    "diffsynth": {
+      "installed": null,
+      "required": "2.0.11"
+    },
+    "einops": {
+      "installed": null,
+      "required": "0.8.2"
+    },
+    "imageio": {
+      "installed": null,
+      "required": "2.37.3"
+    },
+    "imageio-ffmpeg": {
+      "installed": null,
+      "required": "0.6.0"
+    },
+    "numpy": {
+      "installed": "1.26.2",
+      "required": "1.26.4"
+    },
+    "omegaconf": {
+      "installed": null,
+      "required": "2.3.0"
+    },
+    "pyarrow": {
+      "installed": "21.0.0",
+      "required": "23.0.1"
+    },
+    "safetensors": {
+      "installed": null,
+      "required": "0.7.0"
+    },
+    "torch": {
+      "installed": null,
+      "required": "2.8.0"
+    },
+    "torchaudio": {
+      "installed": null,
+      "required": "2.8.0"
+    },
+    "torchvision": {
+      "installed": null,
+      "required": "0.23.0"
+    },
+    "tqdm": {
+      "installed": null,
+      "required": "4.67.3"
+    }
+  },
+  "packages_exactly_match_candidate_spec": false,
+  "physical_memory_bytes": 17179869184,
+  "platform": {
+    "machine": "x86_64",
+    "release": "27.0.0",
+    "system": "Darwin"
+  },
+  "privacy": "No host name, serial number, UUID, user name, token, or environment variable values are captured.",
+  "python": {
+    "exact_match": false,
+    "executable": "/usr/local/bin/python3",
+    "required": "3.10.20",
+    "version": "3.9.4"
+  },
+  "ready_for_official_cuda_demo": false,
+  "schema_version": "0.1.0",
+  "suitable_80gb_class_gpu": false,
+  "target_memory_met": false,
+  "target_physical_memory_bytes": 128849018880
+}
