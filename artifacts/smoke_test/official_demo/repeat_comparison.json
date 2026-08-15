@@ -1,0 +1,21 @@
+{
+  "run_002": {
+    "measurement_valid": true,
+    "peak_memory_allocated_bytes": 19252690944,
+    "peak_memory_reserved_bytes": 24048041984,
+    "runtime_seconds": 94.74864407,
+    "video_bytes": 306005,
+    "video_sha256": "cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27"
+  },
+  "run_003": {
+    "measurement_valid": true,
+    "peak_memory_allocated_bytes": 19252690944,
+    "peak_memory_reserved_bytes": 24048041984,
+    "runtime_seconds": 94.566110134,
+    "video_bytes": 306005,
+    "video_sha256": "cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27"
+  },
+  "runtime_difference_seconds": 0.18253393599999868,
+  "same_video_bytes": true,
+  "same_video_sha256": true
+}

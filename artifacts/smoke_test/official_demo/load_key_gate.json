@@ -1,0 +1,23 @@
+{
+  "action_checkpoint_keys": 8,
+  "action_missing": [
+    "action_embedding.0.bias",
+    "action_embedding.0.weight",
+    "action_embedding.2.bias",
+    "action_embedding.2.weight"
+  ],
+  "action_mode": "adaln",
+  "action_unexpected": [],
+  "critical_action_missing": [],
+  "critical_dit_missing": [],
+  "decision": "pass_expected_noncritical_missing",
+  "dit_checkpoint_keys": 821,
+  "dit_missing": [
+    "text_embedding.0.bias",
+    "text_embedding.0.weight",
+    "text_embedding.2.bias",
+    "text_embedding.2.weight"
+  ],
+  "dit_unexpected": [],
+  "text_embedding_enabled": false
+}

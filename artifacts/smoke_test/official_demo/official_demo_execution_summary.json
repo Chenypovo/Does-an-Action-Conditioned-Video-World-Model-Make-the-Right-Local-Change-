@@ -1,0 +1,177 @@
+{
+  "execution_gate": "pass",
+  "failed_attempt": {
+    "exit_code": 130,
+    "reason": "operator stop for exact load-key diagnosis",
+    "run_id": "run_001",
+    "status": "failed"
+  },
+  "limitations": [
+    "Video properties were checked with imageio; the repository output-validator implementation remains pending.",
+    "No visual quality judgement is included in this execution summary."
+  ],
+  "load_key_gate": {
+    "action_checkpoint_keys": 8,
+    "action_missing": [
+      "action_embedding.0.bias",
+      "action_embedding.0.weight",
+      "action_embedding.2.bias",
+      "action_embedding.2.weight"
+    ],
+    "action_mode": "adaln",
+    "action_unexpected": [],
+    "critical_action_missing": [],
+    "critical_dit_missing": [],
+    "decision": "pass_expected_noncritical_missing",
+    "dit_checkpoint_keys": 821,
+    "dit_missing": [
+      "text_embedding.0.bias",
+      "text_embedding.0.weight",
+      "text_embedding.2.bias",
+      "text_embedding.2.weight"
+    ],
+    "dit_unexpected": [],
+    "text_embedding_enabled": false
+  },
+  "repeat_comparison": {
+    "run_002": {
+      "measurement_valid": true,
+      "peak_memory_allocated_bytes": 19252690944,
+      "peak_memory_reserved_bytes": 24048041984,
+      "runtime_seconds": 94.74864407,
+      "video_bytes": 306005,
+      "video_sha256": "cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27"
+    },
+    "run_003": {
+      "measurement_valid": true,
+      "peak_memory_allocated_bytes": 19252690944,
+      "peak_memory_reserved_bytes": 24048041984,
+      "runtime_seconds": 94.566110134,
+      "video_bytes": 306005,
+      "video_sha256": "cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27"
+    },
+    "runtime_difference_seconds": 0.18253393599999868,
+    "same_video_bytes": true,
+    "same_video_sha256": true
+  },
+  "schema_version": "0.1.0",
+  "successful_runs": {
+    "run_002": {
+      "profile": {
+        "device": {
+          "logical_index": 0,
+          "name": "NVIDIA H800 PCIe",
+          "visible_device_count": 1
+        },
+        "ended_at_utc": "2026-08-15T06:46:29.956411+00:00",
+        "measurement_valid": true,
+        "memory_metric_scope": "Peak bytes reported by the PyTorch CUDA caching allocator in this process. This excludes CUDA driver/context and non-PyTorch allocations.",
+        "metadata": {
+          "profiler": "scripts/profiled_python.py",
+          "target_arguments": [
+            "--config",
+            "configs/infer/infer.yaml",
+            "--model_paths",
+            "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B",
+            "--ckpt_path",
+            "/root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors",
+            "--dataset_base_path",
+            "demo",
+            "--dataset_metadata_path",
+            "demo/demo.jsonl",
+            "--action_stat_path",
+            "demo/stat.json",
+            "--output_path",
+            "/root/autodl-tmp/stage1/runs/bwm_official_demo/run_002/outputs",
+            "--max_samples",
+            "1"
+          ],
+          "target_script": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/scripts/infer.py",
+          "torch_cuda_runtime_version": "12.8",
+          "torch_version": "2.8.0+cu128",
+          "working_directory": "/root/autodl-tmp/stage1/upstreams/boundless-world-model"
+        },
+        "peak_memory_allocated_bytes": 19252690944,
+        "peak_memory_allocated_gib": 17.930465698242188,
+        "peak_memory_reserved_bytes": 24048041984,
+        "peak_memory_reserved_gib": 22.396484375,
+        "process_id": 2262,
+        "runtime_ns": 94748644070,
+        "runtime_scope": "From immediately before executing the target Python entrypoint through the final CUDA synchronization. This includes entrypoint execution, uncached target imports, dataset construction, model loading, all inference windows, CPU transfer, and video saving; it excludes profiler startup, the profiler's torch import, and the initial CUDA probe.",
+        "runtime_seconds": 94.74864407,
+        "schema_version": "0.1.0",
+        "started_at_utc": "2026-08-15T06:44:55.205888+00:00",
+        "status": "success"
+      },
+      "video": {
+        "codec": "h264",
+        "duration": 5.88,
+        "fps": 24.0,
+        "frame_count": 141,
+        "size": [
+          896,
+          672
+        ]
+      }
+    },
+    "run_003": {
+      "profile": {
+        "device": {
+          "logical_index": 0,
+          "name": "NVIDIA H800 PCIe",
+          "visible_device_count": 1
+        },
+        "ended_at_utc": "2026-08-15T06:49:18.620224+00:00",
+        "measurement_valid": true,
+        "memory_metric_scope": "Peak bytes reported by the PyTorch CUDA caching allocator in this process. This excludes CUDA driver/context and non-PyTorch allocations.",
+        "metadata": {
+          "profiler": "scripts/profiled_python.py",
+          "target_arguments": [
+            "--config",
+            "configs/infer/infer.yaml",
+            "--model_paths",
+            "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B",
+            "--ckpt_path",
+            "/root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors",
+            "--dataset_base_path",
+            "demo",
+            "--dataset_metadata_path",
+            "demo/demo.jsonl",
+            "--action_stat_path",
+            "demo/stat.json",
+            "--output_path",
+            "/root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/outputs",
+            "--max_samples",
+            "1"
+          ],
+          "target_script": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/scripts/infer.py",
+          "torch_cuda_runtime_version": "12.8",
+          "torch_version": "2.8.0+cu128",
+          "working_directory": "/root/autodl-tmp/stage1/upstreams/boundless-world-model"
+        },
+        "peak_memory_allocated_bytes": 19252690944,
+        "peak_memory_allocated_gib": 17.930465698242188,
+        "peak_memory_reserved_bytes": 24048041984,
+        "peak_memory_reserved_gib": 22.396484375,
+        "process_id": 2841,
+        "runtime_ns": 94566110134,
+        "runtime_scope": "From immediately before executing the target Python entrypoint through the final CUDA synchronization. This includes entrypoint execution, uncached target imports, dataset construction, model loading, all inference windows, CPU transfer, and video saving; it excludes profiler startup, the profiler's torch import, and the initial CUDA probe.",
+        "runtime_seconds": 94.566110134,
+        "schema_version": "0.1.0",
+        "started_at_utc": "2026-08-15T06:47:44.052550+00:00",
+        "status": "success"
+      },
+      "video": {
+        "codec": "h264",
+        "duration": 5.88,
+        "fps": 24.0,
+        "frame_count": 141,
+        "size": [
+          896,
+          672
+        ]
+      }
+    }
+  },
+  "visual_review": "pending"
+}

@@ -1,7 +1,9 @@
 # Official BWM demo reproduction design
 
-Status: **planned, not yet executed**. This document is not evidence that the
-demo works.
+Status: **executed successfully on 2026-08-15**. Two complete same-seed runs
+produced byte-identical outputs on one H800 80 GB GPU. The evidence package is
+under `artifacts/smoke_test/official_demo/`; visual quality review and the
+repository output-validator implementation remain pending.
 
 ## Pinned inputs
 
@@ -44,11 +46,41 @@ MAX_SAMPLES=1 \
 bash scripts/infer_example.sh
 ```
 
-This is the first planned experiment command. It must not be presented as the
-final reproduction command until it succeeds on the pinned environment and a
-clean checkout with a saved log.
+This command shape was executed from clean detached worktrees. The exact
+expanded commands, machine paths, resolved configurations, and full output are
+preserved in `run_002/run.log` and `run_003/run.log` in the evidence package.
+Machine-local paths must still be adapted on another host.
 
-## Pre-run gates
+## Executed result
+
+The first attempt, `run_001`, was deliberately interrupted after the loader
+reported four missing DiT keys and four missing action-encoder keys. A key-level
+audit established that the DiT omissions were the disabled
+`text_embedding.*` parameters and the action-encoder omissions were the legacy
+`action_embedding.*` parameters. The configured text-off/`adaln` path instead
+uses all eight checkpointed `action_mlp1.*` and `action_mlp2.*` parameters. No
+critical key was missing and no unexpected key was present.
+
+| Attempt | Exit | Valid profile | Runtime | Peak allocated | Peak reserved | Output |
+| --- | ---: | --- | ---: | ---: | ---: | --- |
+| `run_001` | 130 | no | 64.69 s | 17.74 GiB | 22.40 GiB | none; operator-stopped audit attempt |
+| `run_002` | 0 | yes | 94.75 s | 17.93 GiB | 22.40 GiB | `episode0.mp4` |
+| `run_003` | 0 | yes | 94.57 s | 17.93 GiB | 22.40 GiB | `episode0.mp4` |
+
+Both successful outputs have these properties:
+
+- 141 frames, 896 x 672, 24 fps, H.264;
+- 306,005 bytes;
+- SHA256
+  `cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27`.
+
+The two files are byte-identical and the measured runtimes differ by 0.183 s.
+This supports deterministic execution stability for the pinned command on this
+single host; it does not establish cross-host reproducibility or visual
+correctness. The failed attempt, successful profiles, videos, hashes, package
+lock, load-key decision, and comparison JSON are all retained.
+
+## Run gates
 
 1. Verify the checked-out source commit and all downloaded SHA256 values.
 2. Save OS, Python, package lock, PyTorch, CUDA, driver, GPU, system RAM, and
@@ -63,14 +95,16 @@ clean checkout with a saved log.
    and record `torch.cuda.max_memory_allocated()` and
    `torch.cuda.max_memory_reserved()`, synchronized wall-clock runtime, output
    to `cuda_profile.json`. The profiler is CPU-mock tested but is not
-   GPU-validated evidence until this exact command succeeds on the target host.
+   GPU-validated evidence until this exact command succeeds on the target host;
+   `run_002` and `run_003` now provide that validation.
    Its memory values cover the PyTorch CUDA allocator, not total device memory
    reported by `nvidia-smi`.
 7. Repeat the same sample and base seed once after the first successful run,
-   using separate `run_001` and `run_002` output/log directories so that
+   using separate `run_002` and `run_003` output/log directories so that
    `episode0.mp4` is never overwritten.
-8. Pending follow-up work: validate output frame count, fps, resolution, and
-   SHA256. These checks are not implemented by the CUDA profiler.
+8. Validate output frame count, fps, resolution, file size, and SHA256 for each
+   successful run. The evidence package records these checks; a reusable
+   repository output validator remains pending.
 
 ## Official behaviour to preserve in this run
 
@@ -83,7 +117,7 @@ clean checkout with a saved log.
 - Do not introduce the custom RoboTwin converter or nine-real-frame loader in
   this run.
 
-## Static findings that the GPU run must clarify
+## Static findings and remaining implications
 
 - The three bundled source videos are 640 x 480 at 30 fps with 143, 150, and
   143 frames. The GitHub inference config writes output at 24 fps.
@@ -99,8 +133,9 @@ clean checkout with a saved log.
 - The output length is floored to `4n+1`; the effective lengths for the three
   public examples are 141, 149, and 141 frames.
 - GitHub and Hugging Face disagree on resolution, fps, and frame count. The
-  smoke-test configuration remains unfrozen until the official run is
-  inspected and one coherent profile is selected.
+  official demo now demonstrates one coherent structural profile. The custom
+  smoke-test configuration remains unfrozen pending visual review and an
+  explicit profile decision.
 
 ## Resource estimate before approval
 
