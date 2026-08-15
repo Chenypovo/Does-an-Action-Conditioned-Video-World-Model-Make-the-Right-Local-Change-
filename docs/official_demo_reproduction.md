@@ -31,7 +31,9 @@ cd /path/to/boundless-world-model
 CUDA_VISIBLE_DEVICES=0 \
 LOCAL_CONFIG=/dev/null \
 CONFIG_PATH=configs/infer/infer.yaml \
-PYTHON_BIN=python \
+PATH=/path/to/python-3.10-environment/bin:$PATH \
+PYTHON_BIN=/path/to/bwm-robotwin-smoke/scripts/profiled_python.py \
+BWM_PROFILE_OUTPUT=/data/runs/bwm_official_demo/run_001/cuda_profile.json \
 MODEL_PATHS=/data/models/Wan2.2-TI2V-5B \
 CKPT_PATH=/data/checkpoints/BLM/step-12000.safetensors \
 DATASET_BASE_PATH=demo \
@@ -56,14 +58,19 @@ clean checkout with a saved log.
 4. Record the exact resolved config before constructing the pipeline.
 5. Capture the two `strict=False` load summaries and fail the run if critical
    DiT or action-encoder keys are missing or unexpected.
-6. Reset and record `torch.cuda.max_memory_allocated()` and
-   `torch.cuda.max_memory_reserved()`, wall-clock runtime, output frame count,
-   and output SHA256. The upstream entry point does not yet emit these two
-   memory values, so instrumentation must be added outside the model/loader
-   path and tested before the paid run.
+6. Use `scripts/profiled_python.py` through the upstream `PYTHON_BIN` hook so
+   the pinned `scripts/infer.py` runs in the profiler's Python process. Reset
+   and record `torch.cuda.max_memory_allocated()` and
+   `torch.cuda.max_memory_reserved()`, synchronized wall-clock runtime, output
+   to `cuda_profile.json`. The profiler is CPU-mock tested but is not
+   GPU-validated evidence until this exact command succeeds on the target host.
+   Its memory values cover the PyTorch CUDA allocator, not total device memory
+   reported by `nvidia-smi`.
 7. Repeat the same sample and base seed once after the first successful run,
    using separate `run_001` and `run_002` output/log directories so that
    `episode0.mp4` is never overwritten.
+8. Pending follow-up work: validate output frame count, fps, resolution, and
+   SHA256. These checks are not implemented by the CUDA profiler.
 
 ## Official behaviour to preserve in this run
 
