@@ -1,5 +1,5 @@
 schema_version: "0.1.0"
-status: draft_not_frozen
+status: stage2_conversion_alignment_validated_generation_not_started
 
 scope:
   accepted_states: 3
@@ -23,18 +23,27 @@ terminology:
 
 loader_contract:
   real_history_frames: 9
-  history_source_index_policy: null
-  first_prediction_frame_policy: null
-  input_fps: null
-  output_fps: null
-  resampling_policy: null
+  history_source_index_policy: consecutive_tb_minus_8_through_tb_inclusive
+  history_stride: 1
+  metadata_end_frame_semantics: inclusive
+  total_length_includes_history: true
+  first_prediction_frame_policy: tb_plus_1
+  input_fps: 30
+  output_fps: 24
+  resampling_policy: none_index_preserving
+  rgb_state_offset: 0
   time_division_factor: 4
   time_division_remainder: 1
+  effective_length_policy: joint_tail_floor
+  chunk_frames: 57
+  official_infer_requires_stage2_adapter: true
 
 conversion_contract:
   source_pose_order: [x, y, z, qw, qx, qy, qz]
-  source_frame_candidate: sapien_world
+  source_frame: sapien_world
+  target_frame: sapien_world
   position_unit: metre
+  quaternion_order: wxyz
   angle_unit: radian
   target_order:
     - L_x
@@ -51,10 +60,17 @@ conversion_contract:
     - R_euler_y
     - R_euler_z
     - R_gripper
-  euler_convention: null
-  wrap_policy: null
-  rgb_state_offset: null
-  normalisation: checkpoint_state_pose_p01_p99
+  euler_convention: static_extrinsic_xyz_sxyz
+  euler_matrix_order: Rz_Ry_Rx
+  wrap_policy: framewise_canonical_principal
+  pitch_range: [-1.5707963267948966, 1.5707963267948966]
+  roll_yaw_range: [-3.141592653589793, 3.141592653589793]
+  rgb_state_offset: 0
+  normalisation: checkpoint_stat_json_state_p01_p99_to_minus_one_plus_one
+  normalisation_epsilon: 1.0e-8
+  output_dtype: float32
+  gripper_range: [0.0, 1.0]
+  gripper_open_value: 1.0
 
 tasks:
   adjust_bottle:
@@ -93,9 +109,17 @@ prefreeze_decisions:
   permutation_side: null
 
 gates:
-  official_demo_passed: false
-  conversion_20_frame_golden_passed: false
-  nine_real_history_frames_passed: false
+  official_demo_passed: true
+  conversion_20_frame_golden_passed: true
+  conversion_full_paired_match_passed: true
+  normalisation_match_passed: true
+  video_action_alignment_passed: true
+  nine_real_history_frames_passed: true
+  stage2_hard_gates_passed: true
+  custom_bwm_outputs_generated: false
   simulator_reproducibility_passed: false
   metrics_frozen_before_custom_outputs: false
+
+evidence:
+  stage2_gate_report: artifacts/smoke_test/conversion_validation/stage2_gate_report.json
 

@@ -14,10 +14,16 @@ dependencies = [
 [project.optional-dependencies]
 audit = [
   "pyarrow==23.0.1",
+  "h5py==3.14.0",
+  "imageio==2.37.3",
+  "imageio-ffmpeg==0.6.0",
+  "Pillow==12.1.1",
+  "transforms3d==0.4.2",
   "PyYAML>=6.0.1,<7",
 ]
 test = [
   "pytest>=8.3,<9",
+  "transforms3d==0.4.2",
 ]
 
 [tool.setuptools.packages.find]

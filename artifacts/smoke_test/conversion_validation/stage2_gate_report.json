@@ -1,0 +1,2706 @@
+{
+  "checks": {
+    "bwm_commit.pinned": {
+      "details": {
+        "actual": "44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc",
+        "expected": "44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc"
+      },
+      "passed": true
+    },
+    "bwm_root.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model",
+      "passed": true
+    },
+    "episode_40.action_schema_only_not_conditioning.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_40.action_schema_only_not_conditioning.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_40.action_schema_only_not_conditioning.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          143,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_40.action_schema_only_not_conditioning.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_40.action_schema_only_not_conditioning.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_40.canonical_euler_ranges": {
+      "details": {
+        "max_abs_pitch": 1.50376296043396,
+        "max_abs_roll_yaw": 2.031952381134033
+      },
+      "passed": true
+    },
+    "episode_40.golden_hashes": {
+      "details": {
+        "normalised_20_sha256": {
+          "actual": "9e6a933ac131b87bb7f7369c8768f4945b3b164c9566455a4ad345da9debd3f9",
+          "expected": "9e6a933ac131b87bb7f7369c8768f4945b3b164c9566455a4ad345da9debd3f9"
+        },
+        "normalised_full_sha256": {
+          "actual": "dd9f16b72f88f4c78789e5b396a8d64cff6413b651825a61e9dedede24b24cc4",
+          "expected": "dd9f16b72f88f4c78789e5b396a8d64cff6413b651825a61e9dedede24b24cc4"
+        },
+        "raw_20_sha256": {
+          "actual": "9f096facc0a51a1879cb5388777f8c7aade1fdd7a8523d6b475711751e1a7d18",
+          "expected": "9f096facc0a51a1879cb5388777f8c7aade1fdd7a8523d6b475711751e1a7d18"
+        },
+        "raw_full_sha256": {
+          "actual": "6aaa26d2cb0691d75684f5bee50ff8d45c922ab6696d6d7d288e83d793fd4f1a",
+          "expected": "6aaa26d2cb0691d75684f5bee50ff8d45c922ab6696d6d7d288e83d793fd4f1a"
+        }
+      },
+      "passed": true
+    },
+    "episode_40.hdf5.exists": {
+      "details": "/root/autodl-tmp/stage2/fixtures/episode40.hdf5",
+      "passed": true
+    },
+    "episode_40.hdf5.sha256": {
+      "details": {
+        "actual": "a872ec1d6dc3b3b29a9ec707dbb968582e2d01eada2c7f37faef0a4c73722c12",
+        "expected": "a872ec1d6dc3b3b29a9ec707dbb968582e2d01eada2c7f37faef0a4c73722c12"
+      },
+      "passed": true
+    },
+    "episode_40.hdf5_field.left_gripper": {
+      "details": "endpose/left_gripper",
+      "passed": true
+    },
+    "episode_40.hdf5_field.left_joint": {
+      "details": "joint_action/left_arm",
+      "passed": true
+    },
+    "episode_40.hdf5_field.left_pose": {
+      "details": "endpose/left_endpose",
+      "passed": true
+    },
+    "episode_40.hdf5_field.right_gripper": {
+      "details": "endpose/right_gripper",
+      "passed": true
+    },
+    "episode_40.hdf5_field.right_joint": {
+      "details": "joint_action/right_arm",
+      "passed": true
+    },
+    "episode_40.hdf5_field.right_pose": {
+      "details": "endpose/right_endpose",
+      "passed": true
+    },
+    "episode_40.hdf5_numeric_dtype_and_finite": {
+      "details": {
+        "left_gripper": "float64",
+        "left_joint": "float64",
+        "left_pose": "float64",
+        "right_gripper": "float64",
+        "right_joint": "float64",
+        "right_pose": "float64"
+      },
+      "passed": true
+    },
+    "episode_40.hdf5_shapes": {
+      "details": {
+        "left_gripper": [
+          143
+        ],
+        "left_joint": [
+          143,
+          6
+        ],
+        "left_pose": [
+          143,
+          7
+        ],
+        "right_gripper": [
+          143
+        ],
+        "right_joint": [
+          143,
+          6
+        ],
+        "right_pose": [
+          143,
+          7
+        ]
+      },
+      "passed": true
+    },
+    "episode_40.independent_pair_identity": {
+      "details": {
+        "left_gripper": true,
+        "left_joint": true,
+        "left_xyz": true,
+        "right_gripper": true,
+        "right_joint": true,
+        "right_xyz": true
+      },
+      "passed": true
+    },
+    "episode_40.independent_transforms3d_oracle": {
+      "details": {
+        "left": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 1.570784091949463,
+          "quaternion_norm_deviation_max": 4.440892098500626e-16,
+          "target_rotation_frobenius_max": 7.219984960343409e-08,
+          "target_vs_transforms3d_max_abs_rad": 5.105300315833006e-08
+        },
+        "right": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 0.06703341007232666,
+          "quaternion_norm_deviation_max": 4.440892098500626e-16,
+          "target_rotation_frobenius_max": 1.7982554208270895e-07,
+          "target_vs_transforms3d_max_abs_rad": 1.0357638435820604e-07
+        }
+      },
+      "passed": true
+    },
+    "episode_40.joint_4n_plus_1_alignment": {
+      "details": {
+        "dropped_state_indices": [
+          141,
+          142
+        ],
+        "dropped_video_indices": [
+          141,
+          142
+        ],
+        "effective_length": 141,
+        "kept_first": 0,
+        "kept_last": 140,
+        "metadata_end_frame_inclusive": 142,
+        "raw_length": 143,
+        "resampling_policy": "none_index_preserving"
+      },
+      "passed": true
+    },
+    "episode_40.mp4.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000040.mp4",
+      "passed": true
+    },
+    "episode_40.mp4.sha256": {
+      "details": {
+        "actual": "9444fb238e9e17784f29ca4f0b03f8c127a54d2dbe3a5816c3c15e80f0d358e7",
+        "expected": "9444fb238e9e17784f29ca4f0b03f8c127a54d2dbe3a5816c3c15e80f0d358e7"
+      },
+      "passed": true
+    },
+    "episode_40.mp4_is_head_camera": {
+      "details": {
+        "indices": [
+          0,
+          12,
+          25,
+          38,
+          51,
+          64,
+          77,
+          90,
+          103,
+          116,
+          129,
+          142
+        ],
+        "margin": 41.712899667245374,
+        "minimum_margin": 1.0,
+        "scores_mae": {
+          "front_camera": 56.31735206886574,
+          "head_camera": 4.141356336805555,
+          "left_camera": 45.85425600405093,
+          "right_camera": 86.81410047743056
+        }
+      },
+      "passed": true
+    },
+    "episode_40.negative_controls": {
+      "details": {
+        "arm_swap_rejected_by_exact_match": true,
+        "gripper_inversion_rejected_by_exact_match": true,
+        "millimetre_misread_rejected_by_exact_match": true,
+        "xyzw_misread_rejected_by_exact_match": true
+      },
+      "passed": true
+    },
+    "episode_40.normalised_eef14_exact_float32": {
+      "details": {
+        "clipped_values": 8,
+        "max_abs": 0.0
+      },
+      "passed": true
+    },
+    "episode_40.observation_state.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_40.observation_state.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_40.observation_state.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          143,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_40.observation_state.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_40.observation_state.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_40.parquet.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000040.parquet",
+      "passed": true
+    },
+    "episode_40.parquet.rows": {
+      "details": {
+        "expected": 143,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_40.parquet.sha256": {
+      "details": {
+        "actual": "529eee997f345a0b4321e48689027a442821480909c37177111623ffee36627b",
+        "expected": "529eee997f345a0b4321e48689027a442821480909c37177111623ffee36627b"
+      },
+      "passed": true
+    },
+    "episode_40.raw_eef14_exact_float32": {
+      "details": {
+        "equal_elements": 2002,
+        "max_abs": 0.0,
+        "total_elements": 2002
+      },
+      "passed": true
+    },
+    "episode_40.real_nine_history_rollout_integration": {
+      "details": {
+        "first_prediction_source_state_index": 9,
+        "first_prediction_source_video_index": 9,
+        "history_frame_dtype": "uint8",
+        "history_frame_sha256": [
+          "2cd7a33cf2a4b05b1da805ddbe1debaf26db09d38d641e8c00e04e73c0314544",
+          "d24e9646e7be9adddaab75b78a59cb22197f560626240d7a1375302d16c1b768",
+          "2958ae2226bc08f7129a6855c8e85ac3c5e6b8ea3924ec9c4945a1b115e4683f",
+          "51ee86f5bc520c17e17dad7be87eb57e7a460cd56923f265a5d8f08b6b05e4be",
+          "804a9b538ddd426ff91d2425f64d0b898625fd8a37316790fda17cba7fc8fe35",
+          "8350eea5b2de31001f29f3bb6b2dbcc562e5478ef60882d549790cb87aa8ac59",
+          "ffea0fdafab8ceefcad16494759cdcc5f2ca8bb1a2b5848e961db21b5109459b",
+          "051d9117a283b9c9abd59ba7a94afb184a7490b09a43db71547c5cb1d970d37a",
+          "0981f334d0e4d51b3143a605444d4eadb1d25e8842fbbcb2e316abe26e7ead5a"
+        ],
+        "history_frame_shape": [
+          9,
+          480,
+          640,
+          3
+        ],
+        "history_frame_times_seconds": [
+          0.0,
+          0.03333333333333333,
+          0.06666666666666667,
+          0.1,
+          0.13333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.23333333333333334,
+          0.26666666666666666
+        ],
+        "history_state_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "history_state_sha256": "a5689981f7f7dd8508f26d8bcc385bd751b7142b8991c97667668e74ce411c23",
+        "history_video_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "initial_generated_frames": 9,
+        "source_fps": 30.0,
+        "window_condition_source_state_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        ],
+        "window_condition_source_video_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "episode_40.rgb_state_offset_zero_unique": {
+      "details": {
+        "full_margin": 3.5469095348721,
+        "full_sequence_mae": {
+          "-1": 7.72952790892286,
+          "-2": 10.398124968774981,
+          "0": 4.18261837405076,
+          "1": 7.743757462779777,
+          "2": 10.409329192895685
+        },
+        "minimum_margin": 0.05,
+        "motion_indices": [
+          89,
+          35,
+          103,
+          49,
+          22,
+          48,
+          86,
+          85,
+          104,
+          87,
+          88,
+          105,
+          108,
+          109,
+          23,
+          113,
+          34,
+          110,
+          106,
+          107,
+          112,
+          24,
+          111,
+          33,
+          25,
+          32,
+          31,
+          26,
+          28,
+          30,
+          29,
+          27
+        ],
+        "motion_margin": 9.292598876953125,
+        "motion_subset_mae": {
+          "-1": 13.893952501085069,
+          "-2": 20.642310655381948,
+          "0": 4.396436089409722,
+          "1": 13.689034966362847,
+          "2": 19.92713189019097
+        }
+      },
+      "passed": true
+    },
+    "episode_40.source_fps_30_no_resampling": {
+      "details": {
+        "output_fps": 24,
+        "source_fps": 30.0
+      },
+      "passed": true
+    },
+    "episode_40.video_state_equal_length": {
+      "details": {
+        "hdf_rgb_frames": 143,
+        "state_rows": 143,
+        "video_frames": 143
+      },
+      "passed": true
+    },
+    "episode_41.action_schema_only_not_conditioning.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_41.action_schema_only_not_conditioning.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_41.action_schema_only_not_conditioning.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          150,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_41.action_schema_only_not_conditioning.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_41.action_schema_only_not_conditioning.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 150
+      },
+      "passed": true
+    },
+    "episode_41.canonical_euler_ranges": {
+      "details": {
+        "max_abs_pitch": 1.5524767637252808,
+        "max_abs_roll_yaw": 1.7464022636413574
+      },
+      "passed": true
+    },
+    "episode_41.golden_hashes": {
+      "details": {
+        "normalised_20_sha256": {
+          "actual": "ae76129caac3f59c1547ed76ab5412e0d9889bbb2278b203f08329f829ef2642",
+          "expected": "ae76129caac3f59c1547ed76ab5412e0d9889bbb2278b203f08329f829ef2642"
+        },
+        "normalised_full_sha256": {
+          "actual": "e0f337aa3ae5827390ce551ef6cc150a7c1e27f5398150f925fd3b35fc351c39",
+          "expected": "e0f337aa3ae5827390ce551ef6cc150a7c1e27f5398150f925fd3b35fc351c39"
+        },
+        "raw_20_sha256": {
+          "actual": "48339559efed823f9168f26735977822a1c3aa5c9e1372e2c2526d8f04d359f6",
+          "expected": "48339559efed823f9168f26735977822a1c3aa5c9e1372e2c2526d8f04d359f6"
+        },
+        "raw_full_sha256": {
+          "actual": "ca3d0d53e8eded9ae8cf888a150d092658bbab96f40f57b50bc1fa211cc5c2f8",
+          "expected": "ca3d0d53e8eded9ae8cf888a150d092658bbab96f40f57b50bc1fa211cc5c2f8"
+        }
+      },
+      "passed": true
+    },
+    "episode_41.hdf5.exists": {
+      "details": "/root/autodl-tmp/stage2/fixtures/episode41.hdf5",
+      "passed": true
+    },
+    "episode_41.hdf5.sha256": {
+      "details": {
+        "actual": "3724e586fdd07da0754c0848f850b00bc7f8575c51a20a855c1fdd67b4cbe70c",
+        "expected": "3724e586fdd07da0754c0848f850b00bc7f8575c51a20a855c1fdd67b4cbe70c"
+      },
+      "passed": true
+    },
+    "episode_41.hdf5_field.left_gripper": {
+      "details": "endpose/left_gripper",
+      "passed": true
+    },
+    "episode_41.hdf5_field.left_joint": {
+      "details": "joint_action/left_arm",
+      "passed": true
+    },
+    "episode_41.hdf5_field.left_pose": {
+      "details": "endpose/left_endpose",
+      "passed": true
+    },
+    "episode_41.hdf5_field.right_gripper": {
+      "details": "endpose/right_gripper",
+      "passed": true
+    },
+    "episode_41.hdf5_field.right_joint": {
+      "details": "joint_action/right_arm",
+      "passed": true
+    },
+    "episode_41.hdf5_field.right_pose": {
+      "details": "endpose/right_endpose",
+      "passed": true
+    },
+    "episode_41.hdf5_numeric_dtype_and_finite": {
+      "details": {
+        "left_gripper": "float64",
+        "left_joint": "float64",
+        "left_pose": "float64",
+        "right_gripper": "float64",
+        "right_joint": "float64",
+        "right_pose": "float64"
+      },
+      "passed": true
+    },
+    "episode_41.hdf5_shapes": {
+      "details": {
+        "left_gripper": [
+          150
+        ],
+        "left_joint": [
+          150,
+          6
+        ],
+        "left_pose": [
+          150,
+          7
+        ],
+        "right_gripper": [
+          150
+        ],
+        "right_joint": [
+          150,
+          6
+        ],
+        "right_pose": [
+          150,
+          7
+        ]
+      },
+      "passed": true
+    },
+    "episode_41.independent_pair_identity": {
+      "details": {
+        "left_gripper": true,
+        "left_joint": true,
+        "left_xyz": true,
+        "right_gripper": true,
+        "right_joint": true,
+        "right_xyz": true
+      },
+      "passed": true
+    },
+    "episode_41.independent_transforms3d_oracle": {
+      "details": {
+        "left": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 0.01831960678100586,
+          "quaternion_norm_deviation_max": 4.440892098500626e-16,
+          "target_rotation_frobenius_max": 1.634077264354423e-07,
+          "target_vs_transforms3d_max_abs_rad": 5.959758908602453e-08
+        },
+        "right": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 1.5707842111587524,
+          "quaternion_norm_deviation_max": 4.440892098500626e-16,
+          "target_rotation_frobenius_max": 8.001942952257538e-08,
+          "target_vs_transforms3d_max_abs_rad": 5.658228130478449e-08
+        }
+      },
+      "passed": true
+    },
+    "episode_41.joint_4n_plus_1_alignment": {
+      "details": {
+        "dropped_state_indices": [
+          149
+        ],
+        "dropped_video_indices": [
+          149
+        ],
+        "effective_length": 149,
+        "kept_first": 0,
+        "kept_last": 148,
+        "metadata_end_frame_inclusive": 149,
+        "raw_length": 150,
+        "resampling_policy": "none_index_preserving"
+      },
+      "passed": true
+    },
+    "episode_41.mp4.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000041.mp4",
+      "passed": true
+    },
+    "episode_41.mp4.sha256": {
+      "details": {
+        "actual": "b144b5e0a8269ac83cf0d0e450a70f33969d8f2ba4a68e45ea7f436abe391406",
+        "expected": "b144b5e0a8269ac83cf0d0e450a70f33969d8f2ba4a68e45ea7f436abe391406"
+      },
+      "passed": true
+    },
+    "episode_41.mp4_is_head_camera": {
+      "details": {
+        "indices": [
+          0,
+          13,
+          27,
+          40,
+          54,
+          67,
+          81,
+          94,
+          108,
+          121,
+          135,
+          149
+        ],
+        "margin": 42.01588216145833,
+        "minimum_margin": 1.0,
+        "scores_mae": {
+          "front_camera": 48.47390733506945,
+          "head_camera": 4.12185619212963,
+          "left_camera": 85.9785962818287,
+          "right_camera": 46.137738353587956
+        }
+      },
+      "passed": true
+    },
+    "episode_41.negative_controls": {
+      "details": {
+        "arm_swap_rejected_by_exact_match": true,
+        "gripper_inversion_rejected_by_exact_match": true,
+        "millimetre_misread_rejected_by_exact_match": true,
+        "xyzw_misread_rejected_by_exact_match": true
+      },
+      "passed": true
+    },
+    "episode_41.normalised_eef14_exact_float32": {
+      "details": {
+        "clipped_values": 9,
+        "max_abs": 0.0
+      },
+      "passed": true
+    },
+    "episode_41.observation_state.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_41.observation_state.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_41.observation_state.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          150,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_41.observation_state.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_41.observation_state.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 150
+      },
+      "passed": true
+    },
+    "episode_41.parquet.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000041.parquet",
+      "passed": true
+    },
+    "episode_41.parquet.rows": {
+      "details": {
+        "expected": 150,
+        "rows": 150
+      },
+      "passed": true
+    },
+    "episode_41.parquet.sha256": {
+      "details": {
+        "actual": "d867e122475614a54cacadf67f64676b7e430a4e94db19e98c81be47ff548a80",
+        "expected": "d867e122475614a54cacadf67f64676b7e430a4e94db19e98c81be47ff548a80"
+      },
+      "passed": true
+    },
+    "episode_41.raw_eef14_exact_float32": {
+      "details": {
+        "equal_elements": 2100,
+        "max_abs": 0.0,
+        "total_elements": 2100
+      },
+      "passed": true
+    },
+    "episode_41.real_nine_history_rollout_integration": {
+      "details": {
+        "first_prediction_source_state_index": 9,
+        "first_prediction_source_video_index": 9,
+        "history_frame_dtype": "uint8",
+        "history_frame_sha256": [
+          "70e1c62e7c6f162d0626ed9815219aefe37e64863d025262c1c535061b0347bf",
+          "8b9e4140f67e28ef15bacb45d7dd93febb035a8deab711dc4fa25894513574e3",
+          "6c845accd2999630557f7464f3fc563e563233daa5e10d3b0428c6811252a194",
+          "c5c71030643fe8a832f78c289cef27415fafd1762d84b119efbaf031a1823f44",
+          "e68459eda5fadfc1e99302a84c9b76e12cf65aceb4d5640de0b252d442d40563",
+          "2031bee679b6fbb21385cf7e8e020b3243fdeb0738b2889ba6ad8c980828a54a",
+          "99be38570d53acb898d20a6b973551e556c9e6289e326cb599e602e1c50698c6",
+          "9723244430f8063271ba3b3a937c4588824cbb12ddfe9e9cb2adf2e72c560563",
+          "3b87f2f1230d4137233bf4be8c6b4ca0c5bda4e798228ae7f45668197d9276f5"
+        ],
+        "history_frame_shape": [
+          9,
+          480,
+          640,
+          3
+        ],
+        "history_frame_times_seconds": [
+          0.0,
+          0.03333333333333333,
+          0.06666666666666667,
+          0.1,
+          0.13333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.23333333333333334,
+          0.26666666666666666
+        ],
+        "history_state_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "history_state_sha256": "188c68fef2b06eded53eb451320cfc7b02d7e72e163ef1cb8780662d903f440f",
+        "history_video_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "initial_generated_frames": 9,
+        "source_fps": 30.0,
+        "window_condition_source_state_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148
+          ]
+        ],
+        "window_condition_source_video_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "episode_41.rgb_state_offset_zero_unique": {
+      "details": {
+        "full_margin": 4.064172166333712,
+        "full_sequence_mae": {
+          "-1": 8.217160655679223,
+          "-2": 11.307118679842086,
+          "0": 4.1529884893455105,
+          "1": 8.227977014364537,
+          "2": 11.312671827435313
+        },
+        "minimum_margin": 0.05,
+        "motion_indices": [
+          109,
+          119,
+          87,
+          110,
+          89,
+          88,
+          34,
+          17,
+          25,
+          24,
+          118,
+          111,
+          18,
+          26,
+          112,
+          23,
+          33,
+          21,
+          20,
+          19,
+          113,
+          117,
+          22,
+          114,
+          27,
+          32,
+          115,
+          116,
+          31,
+          28,
+          30,
+          29
+        ],
+        "motion_margin": 10.39509996202257,
+        "motion_subset_mae": {
+          "-1": 14.81839586046007,
+          "-2": 22.037074110243054,
+          "0": 4.285166693793403,
+          "1": 14.680266655815974,
+          "2": 21.761274549696182
+        }
+      },
+      "passed": true
+    },
+    "episode_41.source_fps_30_no_resampling": {
+      "details": {
+        "output_fps": 24,
+        "source_fps": 30.0
+      },
+      "passed": true
+    },
+    "episode_41.video_state_equal_length": {
+      "details": {
+        "hdf_rgb_frames": 150,
+        "state_rows": 150,
+        "video_frames": 150
+      },
+      "passed": true
+    },
+    "episode_42.action_schema_only_not_conditioning.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_42.action_schema_only_not_conditioning.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_42.action_schema_only_not_conditioning.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          143,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_42.action_schema_only_not_conditioning.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_42.action_schema_only_not_conditioning.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_42.canonical_euler_ranges": {
+      "details": {
+        "max_abs_pitch": 1.5031888484954834,
+        "max_abs_roll_yaw": 2.103940963745117
+      },
+      "passed": true
+    },
+    "episode_42.golden_hashes": {
+      "details": {
+        "normalised_20_sha256": {
+          "actual": "6aeb18b0977e1e5d70c68bd4157de8472780ab2d68dd9bc54f2687c090c8a07c",
+          "expected": "6aeb18b0977e1e5d70c68bd4157de8472780ab2d68dd9bc54f2687c090c8a07c"
+        },
+        "normalised_full_sha256": {
+          "actual": "b63a2558c6eb7b42b0bad89e24ac010eb7b7d7007d3036108224507bdf691908",
+          "expected": "b63a2558c6eb7b42b0bad89e24ac010eb7b7d7007d3036108224507bdf691908"
+        },
+        "raw_20_sha256": {
+          "actual": "dd0d1f4d33fa8d8b7254e1a228ccab054ebc25e95bba45946ad2c98349d6f854",
+          "expected": "dd0d1f4d33fa8d8b7254e1a228ccab054ebc25e95bba45946ad2c98349d6f854"
+        },
+        "raw_full_sha256": {
+          "actual": "6a73eab0f05cf70f31d431fdae5624236b62e177d24179eb7bc3d8ae8e1530cf",
+          "expected": "6a73eab0f05cf70f31d431fdae5624236b62e177d24179eb7bc3d8ae8e1530cf"
+        }
+      },
+      "passed": true
+    },
+    "episode_42.hdf5.exists": {
+      "details": "/root/autodl-tmp/stage2/fixtures/episode42.hdf5",
+      "passed": true
+    },
+    "episode_42.hdf5.sha256": {
+      "details": {
+        "actual": "97e4c841b6eaded301725c9100ce6d3b821d6746024c523e60f8760ea2768619",
+        "expected": "97e4c841b6eaded301725c9100ce6d3b821d6746024c523e60f8760ea2768619"
+      },
+      "passed": true
+    },
+    "episode_42.hdf5_field.left_gripper": {
+      "details": "endpose/left_gripper",
+      "passed": true
+    },
+    "episode_42.hdf5_field.left_joint": {
+      "details": "joint_action/left_arm",
+      "passed": true
+    },
+    "episode_42.hdf5_field.left_pose": {
+      "details": "endpose/left_endpose",
+      "passed": true
+    },
+    "episode_42.hdf5_field.right_gripper": {
+      "details": "endpose/right_gripper",
+      "passed": true
+    },
+    "episode_42.hdf5_field.right_joint": {
+      "details": "joint_action/right_arm",
+      "passed": true
+    },
+    "episode_42.hdf5_field.right_pose": {
+      "details": "endpose/right_endpose",
+      "passed": true
+    },
+    "episode_42.hdf5_numeric_dtype_and_finite": {
+      "details": {
+        "left_gripper": "float64",
+        "left_joint": "float64",
+        "left_pose": "float64",
+        "right_gripper": "float64",
+        "right_joint": "float64",
+        "right_pose": "float64"
+      },
+      "passed": true
+    },
+    "episode_42.hdf5_shapes": {
+      "details": {
+        "left_gripper": [
+          143
+        ],
+        "left_joint": [
+          143,
+          6
+        ],
+        "left_pose": [
+          143,
+          7
+        ],
+        "right_gripper": [
+          143
+        ],
+        "right_joint": [
+          143,
+          6
+        ],
+        "right_pose": [
+          143,
+          7
+        ]
+      },
+      "passed": true
+    },
+    "episode_42.independent_pair_identity": {
+      "details": {
+        "left_gripper": true,
+        "left_joint": true,
+        "left_xyz": true,
+        "right_gripper": true,
+        "right_joint": true,
+        "right_xyz": true
+      },
+      "passed": true
+    },
+    "episode_42.independent_transforms3d_oracle": {
+      "details": {
+        "left": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 1.570784091949463,
+          "quaternion_norm_deviation_max": 4.440892098500626e-16,
+          "target_rotation_frobenius_max": 7.219984960343409e-08,
+          "target_vs_transforms3d_max_abs_rad": 5.105300315833006e-08
+        },
+        "right": {
+          "converter_vs_transforms3d_max_abs_rad": 2.220446049250313e-16,
+          "distance_to_gimbal_lock_min_rad": 0.06760752201080322,
+          "quaternion_norm_deviation_max": 6.661338147750939e-16,
+          "target_rotation_frobenius_max": 2.0375235587280448e-07,
+          "target_vs_transforms3d_max_abs_rad": 1.1663368848502387e-07
+        }
+      },
+      "passed": true
+    },
+    "episode_42.joint_4n_plus_1_alignment": {
+      "details": {
+        "dropped_state_indices": [
+          141,
+          142
+        ],
+        "dropped_video_indices": [
+          141,
+          142
+        ],
+        "effective_length": 141,
+        "kept_first": 0,
+        "kept_last": 140,
+        "metadata_end_frame_inclusive": 142,
+        "raw_length": 143,
+        "resampling_policy": "none_index_preserving"
+      },
+      "passed": true
+    },
+    "episode_42.mp4.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000042.mp4",
+      "passed": true
+    },
+    "episode_42.mp4.sha256": {
+      "details": {
+        "actual": "da297c185879151db54c58b3503919f9ca5a3216f79ab91c0d02b9b2ed1ae49f",
+        "expected": "da297c185879151db54c58b3503919f9ca5a3216f79ab91c0d02b9b2ed1ae49f"
+      },
+      "passed": true
+    },
+    "episode_42.mp4_is_head_camera": {
+      "details": {
+        "indices": [
+          0,
+          12,
+          25,
+          38,
+          51,
+          64,
+          77,
+          90,
+          103,
+          116,
+          129,
+          142
+        ],
+        "margin": 38.77475368923611,
+        "minimum_margin": 1.0,
+        "scores_mae": {
+          "front_camera": 43.93203052662037,
+          "head_camera": 3.875778356481481,
+          "left_camera": 42.65053204571759,
+          "right_camera": 68.86260561342591
+        }
+      },
+      "passed": true
+    },
+    "episode_42.negative_controls": {
+      "details": {
+        "arm_swap_rejected_by_exact_match": true,
+        "gripper_inversion_rejected_by_exact_match": true,
+        "millimetre_misread_rejected_by_exact_match": true,
+        "xyzw_misread_rejected_by_exact_match": true
+      },
+      "passed": true
+    },
+    "episode_42.normalised_eef14_exact_float32": {
+      "details": {
+        "clipped_values": 11,
+        "max_abs": 0.0
+      },
+      "passed": true
+    },
+    "episode_42.observation_state.arrow_type": {
+      "details": "list<element: float>",
+      "passed": true
+    },
+    "episode_42.observation_state.column_present": {
+      "details": [
+        "observation.state",
+        "action"
+      ],
+      "passed": true
+    },
+    "episode_42.observation_state.finite": {
+      "details": {
+        "dtype": "float32",
+        "shape": [
+          143,
+          26
+        ]
+      },
+      "passed": true
+    },
+    "episode_42.observation_state.no_null_rows": {
+      "details": {
+        "null_count": 0
+      },
+      "passed": true
+    },
+    "episode_42.observation_state.row_width": {
+      "details": {
+        "expected_width": 26,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_42.parquet.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000042.parquet",
+      "passed": true
+    },
+    "episode_42.parquet.rows": {
+      "details": {
+        "expected": 143,
+        "rows": 143
+      },
+      "passed": true
+    },
+    "episode_42.parquet.sha256": {
+      "details": {
+        "actual": "4e68a20c3c1cb9302d52bdf6e421bc0fc31c30259fec1f05a512201ec878dfa1",
+        "expected": "4e68a20c3c1cb9302d52bdf6e421bc0fc31c30259fec1f05a512201ec878dfa1"
+      },
+      "passed": true
+    },
+    "episode_42.raw_eef14_exact_float32": {
+      "details": {
+        "equal_elements": 2002,
+        "max_abs": 0.0,
+        "total_elements": 2002
+      },
+      "passed": true
+    },
+    "episode_42.real_nine_history_rollout_integration": {
+      "details": {
+        "first_prediction_source_state_index": 9,
+        "first_prediction_source_video_index": 9,
+        "history_frame_dtype": "uint8",
+        "history_frame_sha256": [
+          "e10010b73bcc23f2928e95e5c7c0504514547025c8cb99cd540efa5b55eb71c6",
+          "d706fe8980d244c9f9708605b8e4eed757bc03d746e657d0d3d8cf02e2cf3287",
+          "e04b5540642ae21937d2450942c8e8b9e7fb82607ffb3a77d4a6c903dc4dc717",
+          "bdfb06555be5ee0933b8507d0802e761ab29de51a8b691bf2b5a328bd96e83bd",
+          "9bc7774940959c3ac4ac91a78cfe992144d9a565e065749dbaf94a8cadfaca5f",
+          "0a2b6dbf7529312ad98ebd2256a2bda04c2cd0140c38f481f3e5e585b2c20b18",
+          "bc58c0de72be839f19e346d44a1b3d51313fc1b389a1e30d348bbc821ad7b5fe",
+          "23336f2e187fa60c92f5ad9d7ad6e95516d5fa9b0cf2c503ff10de766c579cf8",
+          "54fcb9fb40e546aa754228768a4019b74b3398071a89ea52b386bcc2b5eb1b1b"
+        ],
+        "history_frame_shape": [
+          9,
+          480,
+          640,
+          3
+        ],
+        "history_frame_times_seconds": [
+          0.0,
+          0.03333333333333333,
+          0.06666666666666667,
+          0.1,
+          0.13333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.23333333333333334,
+          0.26666666666666666
+        ],
+        "history_state_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "history_state_sha256": "f0ca88ee11e542dca53a43a60e51293d9197e88b4b26a190a8e9728d4952156e",
+        "history_video_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "initial_generated_frames": 9,
+        "source_fps": 30.0,
+        "window_condition_source_state_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        ],
+        "window_condition_source_video_indices": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            0,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          [
+            0,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "episode_42.rgb_state_offset_zero_unique": {
+      "details": {
+        "full_margin": 4.051872096073143,
+        "full_sequence_mae": {
+          "-1": 7.967399111960433,
+          "-2": 10.937152215727417,
+          "0": 3.9155270158872906,
+          "1": 7.971764744454438,
+          "2": 10.937871359162669
+        },
+        "minimum_margin": 0.05,
+        "motion_indices": [
+          51,
+          38,
+          25,
+          50,
+          106,
+          119,
+          107,
+          26,
+          28,
+          104,
+          27,
+          105,
+          118,
+          108,
+          29,
+          109,
+          37,
+          117,
+          30,
+          110,
+          36,
+          31,
+          116,
+          111,
+          114,
+          115,
+          113,
+          112,
+          32,
+          35,
+          33,
+          34
+        ],
+        "motion_margin": 11.067666693793402,
+        "motion_subset_mae": {
+          "-1": 15.189026692708333,
+          "-2": 22.762777506510417,
+          "0": 3.9628918457031252,
+          "1": 15.030558539496528,
+          "2": 22.11820502387153
+        }
+      },
+      "passed": true
+    },
+    "episode_42.source_fps_30_no_resampling": {
+      "details": {
+        "output_fps": 24,
+        "source_fps": 30.0
+      },
+      "passed": true
+    },
+    "episode_42.video_state_equal_length": {
+      "details": {
+        "hdf_rgb_frames": 143,
+        "state_rows": 143,
+        "video_frames": 143
+      },
+      "passed": true
+    },
+    "golden.total_coverage": {
+      "details": {
+        "expected_frames": 436,
+        "expected_quaternions": 872,
+        "frames": 436,
+        "quaternions": 872
+      },
+      "passed": true
+    },
+    "robotwin_fixture_dir.exists": {
+      "details": "/root/autodl-tmp/stage2/fixtures",
+      "passed": true
+    },
+    "stat.exists": {
+      "details": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/stat.json",
+      "passed": true
+    },
+    "stat.sha256": {
+      "details": {
+        "actual": "77bd14fad80f855a28bb6767e379aac44660a1a588568ed0a2f8f2806a68c06c",
+        "expected": "77bd14fad80f855a28bb6767e379aac44660a1a588568ed0a2f8f2806a68c06c"
+      },
+      "passed": true
+    },
+    "stat.state_pose_present": {
+      "details": [
+        "action_joint",
+        "action_pose",
+        "state_joint",
+        "state_pose"
+      ],
+      "passed": true
+    },
+    "stat.state_pose_shape": {
+      "details": {
+        "p01_shape": [
+          14
+        ],
+        "p99_shape": [
+          14
+        ]
+      },
+      "passed": true
+    }
+  },
+  "created_at_utc": "2026-08-15T09:37:41.621362+00:00",
+  "episodes": [
+    {
+      "clipping_rates_per_dimension": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.055944055944055944,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditioning_column": "observation.state",
+      "decoder": {
+        "codec": "h264",
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "imageio_version": "2.37.3",
+        "pixel_format": "yuv420p(progressive)",
+        "source_size": [
+          640,
+          480
+        ]
+      },
+      "dropped_indices": [
+        141,
+        142
+      ],
+      "effective_length": 141,
+      "episode": 40,
+      "files": {
+        "hdf5": "/root/autodl-tmp/stage2/fixtures/episode40.hdf5",
+        "mp4": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000040.mp4",
+        "parquet": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000040.parquet",
+        "sha256": {
+          "hdf5": "a872ec1d6dc3b3b29a9ec707dbb968582e2d01eada2c7f37faef0a4c73722c12",
+          "mp4": "9444fb238e9e17784f29ca4f0b03f8c127a54d2dbe3a5816c3c15e80f0d358e7",
+          "parquet": "529eee997f345a0b4321e48689027a442821480909c37177111623ffee36627b"
+        },
+        "zip_member": "aloha-agilex_clean_50/data/episode40.hdf5",
+        "zip_range": "236675344-242297646"
+      },
+      "hashes": {
+        "normalised_20_sha256": "9e6a933ac131b87bb7f7369c8768f4945b3b164c9566455a4ad345da9debd3f9",
+        "normalised_full_sha256": "dd9f16b72f88f4c78789e5b396a8d64cff6413b651825a61e9dedede24b24cc4",
+        "raw_20_sha256": "9f096facc0a51a1879cb5388777f8c7aade1fdd7a8523d6b475711751e1a7d18",
+        "raw_full_sha256": "6aaa26d2cb0691d75684f5bee50ff8d45c922ab6696d6d7d288e83d793fd4f1a"
+      },
+      "history_frame_sha256": [
+        "2cd7a33cf2a4b05b1da805ddbe1debaf26db09d38d641e8c00e04e73c0314544",
+        "d24e9646e7be9adddaab75b78a59cb22197f560626240d7a1375302d16c1b768",
+        "2958ae2226bc08f7129a6855c8e85ac3c5e6b8ea3924ec9c4945a1b115e4683f",
+        "51ee86f5bc520c17e17dad7be87eb57e7a460cd56923f265a5d8f08b6b05e4be",
+        "804a9b538ddd426ff91d2425f64d0b898625fd8a37316790fda17cba7fc8fe35",
+        "8350eea5b2de31001f29f3bb6b2dbcc562e5478ef60882d549790cb87aa8ac59",
+        "ffea0fdafab8ceefcad16494759cdcc5f2ca8bb1a2b5848e961db21b5109459b",
+        "051d9117a283b9c9abd59ba7a94afb184a7490b09a43db71547c5cb1d970d37a",
+        "0981f334d0e4d51b3143a605444d4eadb1d25e8842fbbcb2e316abe26e7ead5a"
+      ],
+      "history_state_sha256": "a5689981f7f7dd8508f26d8bcc385bd751b7142b8991c97667668e74ce411c23",
+      "normalised_dtype": "float32",
+      "quaternions": 286,
+      "raw_dtype": "float32",
+      "rgb_alignment": {
+        "camera": "head_camera",
+        "full_sequence_scores_mae": {
+          "-1": 7.72952790892286,
+          "-2": 10.398124968774981,
+          "0": 4.18261837405076,
+          "1": 7.743757462779777,
+          "2": 10.409329192895685
+        },
+        "motion_subset_scores_mae": {
+          "-1": 13.893952501085069,
+          "-2": 20.642310655381948,
+          "0": 4.396436089409722,
+          "1": 13.689034966362847,
+          "2": 19.92713189019097
+        },
+        "offset": 0,
+        "output_fps": 24,
+        "resampling": "none_index_preserving",
+        "source_fps": 30.0
+      },
+      "rows": 143,
+      "target_order": [
+        "L_xyz",
+        "L_euler_sxyz",
+        "L_gripper_open",
+        "R_xyz",
+        "R_euler_sxyz",
+        "R_gripper_open"
+      ]
+    },
+    {
+      "clipping_rates_per_dimension": [
+        0.0,
+        0.0,
+        0.06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditioning_column": "observation.state",
+      "decoder": {
+        "codec": "h264",
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "imageio_version": "2.37.3",
+        "pixel_format": "yuv420p(progressive)",
+        "source_size": [
+          640,
+          480
+        ]
+      },
+      "dropped_indices": [
+        149
+      ],
+      "effective_length": 149,
+      "episode": 41,
+      "files": {
+        "hdf5": "/root/autodl-tmp/stage2/fixtures/episode41.hdf5",
+        "mp4": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000041.mp4",
+        "parquet": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000041.parquet",
+        "sha256": {
+          "hdf5": "3724e586fdd07da0754c0848f850b00bc7f8575c51a20a855c1fdd67b4cbe70c",
+          "mp4": "b144b5e0a8269ac83cf0d0e450a70f33969d8f2ba4a68e45ea7f436abe391406",
+          "parquet": "d867e122475614a54cacadf67f64676b7e430a4e94db19e98c81be47ff548a80"
+        },
+        "zip_member": "aloha-agilex_clean_50/data/episode41.hdf5",
+        "zip_range": "242297746-248350772"
+      },
+      "hashes": {
+        "normalised_20_sha256": "ae76129caac3f59c1547ed76ab5412e0d9889bbb2278b203f08329f829ef2642",
+        "normalised_full_sha256": "e0f337aa3ae5827390ce551ef6cc150a7c1e27f5398150f925fd3b35fc351c39",
+        "raw_20_sha256": "48339559efed823f9168f26735977822a1c3aa5c9e1372e2c2526d8f04d359f6",
+        "raw_full_sha256": "ca3d0d53e8eded9ae8cf888a150d092658bbab96f40f57b50bc1fa211cc5c2f8"
+      },
+      "history_frame_sha256": [
+        "70e1c62e7c6f162d0626ed9815219aefe37e64863d025262c1c535061b0347bf",
+        "8b9e4140f67e28ef15bacb45d7dd93febb035a8deab711dc4fa25894513574e3",
+        "6c845accd2999630557f7464f3fc563e563233daa5e10d3b0428c6811252a194",
+        "c5c71030643fe8a832f78c289cef27415fafd1762d84b119efbaf031a1823f44",
+        "e68459eda5fadfc1e99302a84c9b76e12cf65aceb4d5640de0b252d442d40563",
+        "2031bee679b6fbb21385cf7e8e020b3243fdeb0738b2889ba6ad8c980828a54a",
+        "99be38570d53acb898d20a6b973551e556c9e6289e326cb599e602e1c50698c6",
+        "9723244430f8063271ba3b3a937c4588824cbb12ddfe9e9cb2adf2e72c560563",
+        "3b87f2f1230d4137233bf4be8c6b4ca0c5bda4e798228ae7f45668197d9276f5"
+      ],
+      "history_state_sha256": "188c68fef2b06eded53eb451320cfc7b02d7e72e163ef1cb8780662d903f440f",
+      "normalised_dtype": "float32",
+      "quaternions": 300,
+      "raw_dtype": "float32",
+      "rgb_alignment": {
+        "camera": "head_camera",
+        "full_sequence_scores_mae": {
+          "-1": 8.217160655679223,
+          "-2": 11.307118679842086,
+          "0": 4.1529884893455105,
+          "1": 8.227977014364537,
+          "2": 11.312671827435313
+        },
+        "motion_subset_scores_mae": {
+          "-1": 14.81839586046007,
+          "-2": 22.037074110243054,
+          "0": 4.285166693793403,
+          "1": 14.680266655815974,
+          "2": 21.761274549696182
+        },
+        "offset": 0,
+        "output_fps": 24,
+        "resampling": "none_index_preserving",
+        "source_fps": 30.0
+      },
+      "rows": 150,
+      "target_order": [
+        "L_xyz",
+        "L_euler_sxyz",
+        "L_gripper_open",
+        "R_xyz",
+        "R_euler_sxyz",
+        "R_gripper_open"
+      ]
+    },
+    {
+      "clipping_rates_per_dimension": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.07692307692307693,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conditioning_column": "observation.state",
+      "decoder": {
+        "codec": "h264",
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "imageio_version": "2.37.3",
+        "pixel_format": "yuv420p(progressive)",
+        "source_size": [
+          640,
+          480
+        ]
+      },
+      "dropped_indices": [
+        141,
+        142
+      ],
+      "effective_length": 141,
+      "episode": 42,
+      "files": {
+        "hdf5": "/root/autodl-tmp/stage2/fixtures/episode42.hdf5",
+        "mp4": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/videos/chunk-000/episode_000042.mp4",
+        "parquet": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/adjust_bottle/data/chunk-000/episode_000042.parquet",
+        "sha256": {
+          "hdf5": "97e4c841b6eaded301725c9100ce6d3b821d6746024c523e60f8760ea2768619",
+          "mp4": "da297c185879151db54c58b3503919f9ca5a3216f79ab91c0d02b9b2ed1ae49f",
+          "parquet": "4e68a20c3c1cb9302d52bdf6e421bc0fc31c30259fec1f05a512201ec878dfa1"
+        },
+        "zip_member": "aloha-agilex_clean_50/data/episode42.hdf5",
+        "zip_range": "248350872-254060004"
+      },
+      "hashes": {
+        "normalised_20_sha256": "6aeb18b0977e1e5d70c68bd4157de8472780ab2d68dd9bc54f2687c090c8a07c",
+        "normalised_full_sha256": "b63a2558c6eb7b42b0bad89e24ac010eb7b7d7007d3036108224507bdf691908",
+        "raw_20_sha256": "dd0d1f4d33fa8d8b7254e1a228ccab054ebc25e95bba45946ad2c98349d6f854",
+        "raw_full_sha256": "6a73eab0f05cf70f31d431fdae5624236b62e177d24179eb7bc3d8ae8e1530cf"
+      },
+      "history_frame_sha256": [
+        "e10010b73bcc23f2928e95e5c7c0504514547025c8cb99cd540efa5b55eb71c6",
+        "d706fe8980d244c9f9708605b8e4eed757bc03d746e657d0d3d8cf02e2cf3287",
+        "e04b5540642ae21937d2450942c8e8b9e7fb82607ffb3a77d4a6c903dc4dc717",
+        "bdfb06555be5ee0933b8507d0802e761ab29de51a8b691bf2b5a328bd96e83bd",
+        "9bc7774940959c3ac4ac91a78cfe992144d9a565e065749dbaf94a8cadfaca5f",
+        "0a2b6dbf7529312ad98ebd2256a2bda04c2cd0140c38f481f3e5e585b2c20b18",
+        "bc58c0de72be839f19e346d44a1b3d51313fc1b389a1e30d348bbc821ad7b5fe",
+        "23336f2e187fa60c92f5ad9d7ad6e95516d5fa9b0cf2c503ff10de766c579cf8",
+        "54fcb9fb40e546aa754228768a4019b74b3398071a89ea52b386bcc2b5eb1b1b"
+      ],
+      "history_state_sha256": "f0ca88ee11e542dca53a43a60e51293d9197e88b4b26a190a8e9728d4952156e",
+      "normalised_dtype": "float32",
+      "quaternions": 286,
+      "raw_dtype": "float32",
+      "rgb_alignment": {
+        "camera": "head_camera",
+        "full_sequence_scores_mae": {
+          "-1": 7.967399111960433,
+          "-2": 10.937152215727417,
+          "0": 3.9155270158872906,
+          "1": 7.971764744454438,
+          "2": 10.937871359162669
+        },
+        "motion_subset_scores_mae": {
+          "-1": 15.189026692708333,
+          "-2": 22.762777506510417,
+          "0": 3.9628918457031252,
+          "1": 15.030558539496528,
+          "2": 22.11820502387153
+        },
+        "offset": 0,
+        "output_fps": 24,
+        "resampling": "none_index_preserving",
+        "source_fps": 30.0
+      },
+      "rows": 143,
+      "target_order": [
+        "L_xyz",
+        "L_euler_sxyz",
+        "L_gripper_open",
+        "R_xyz",
+        "R_euler_sxyz",
+        "R_gripper_open"
+      ]
+    }
+  ],
+  "gate": "stage2_eef_conversion_alignment",
+  "overall_pass": true,
+  "provenance": {
+    "bwm_commit": "44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc",
+    "h5py": "3.14.0",
+    "implementation_files_sha256": {
+      "configs/smoke_test.yaml": "5d776a13e619eb1c323e70e50d4318f8619ba562f6701bbdbf2dc6130e836236",
+      "pyproject.toml": "b2f6440ad6ab0f9d34f93a68731aeda59ce79dba3fe6a275d03f930dcd86e813",
+      "scripts/validate_stage2_gate.py": "541ffa4b210d812389396554481571355dab6ad11cbd18f840b3f6aa8f67ef73",
+      "src/bwm_smoke/__init__.py": "92ebc0a66d78834e8c66d3eb33590be38a684d8678bb3ac803c87622ca184964",
+      "src/bwm_smoke/alignment.py": "f2e191082915b2a0d67bc7ca1756a7e28044106ba3ed79baa39e8f394cb8c47b",
+      "src/bwm_smoke/conversion.py": "62b873541544e13ab78965b776dbfd3cae2de1c26f1c25a6e2722825453ebcc1",
+      "src/bwm_smoke/history.py": "4f28ae9996139ec889474b953c310355b02deee3b3fb325e1b846be997ffad30",
+      "src/bwm_smoke/rollout.py": "f0b911eeb5e54b69679062f022dab937bb45f3a9d148a523f392d02d02262064",
+      "tests/test_alignment.py": "daed9c48edd5f345b733ef96bee8215958d4f606d05842616f9c14b6a54b58ba",
+      "tests/test_conversion.py": "e4e717d75980cc34e29f18077fb5adb9d7008404aa2d612a03456de164255abb",
+      "tests/test_history.py": "24a221193dd5a21f9f3e336b08c22dc6b5f621660fc5a20f9bf28e1e3721d1dc",
+      "tests/test_rollout.py": "bf9fc873bef350640c8e78699f4a3b8a514fc24d33e2e013183324315b3ef188"
+    },
+    "numpy": "1.26.4",
+    "project_branch": "feat/stage2-eef-conversion-alignment",
+    "project_commit": "f04e21847120ccd543c15e6551ef0ea6b5a178fb",
+    "project_worktree_dirty": true,
+    "pyarrow": "23.0.1",
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "robotwin_dataset_revision": "c15cc97be71e35244b6605d2d84c187f8565cc4d",
+    "robotwin_dataset_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/blob/main/dataset/adjust_bottle/aloha-agilex_clean_50.zip",
+    "robotwin_source_commit": "cffb78057724c6899fbae7b71ec4cfb249fbc225"
+  },
+  "schema_version": "1.0.0",
+  "summary": {
+    "episodes": 3,
+    "first_prediction_policy": "tb_plus_1",
+    "frames": 436,
+    "history_frames": 9,
+    "length_policy": "joint_tail_floor_to_4n_plus_1",
+    "metadata_end_semantics": "inclusive",
+    "normalised_float32_exact_all": true,
+    "output_fps": 24,
+    "quaternions": 872,
+    "raw_float32_exact_all": true,
+    "resampling": "none_index_preserving",
+    "rgb_state_offset": 0,
+    "source_fps": 30
+  }
+}
