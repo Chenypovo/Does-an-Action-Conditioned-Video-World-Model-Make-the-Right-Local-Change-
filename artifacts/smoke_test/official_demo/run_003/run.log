@@ -1,0 +1,104 @@
++ date -Is
+2026-08-15T14:47:42+08:00
++ cd /root/autodl-tmp/stage1/upstreams/boundless-world-model
++ CUDA_VISIBLE_DEVICES=0
++ LOCAL_CONFIG=/dev/null
++ CONFIG_PATH=configs/infer/infer.yaml
++ PATH=/root/autodl-tmp/stage1/envs/bwm/bin:/root/miniconda3/bin:/usr/local/bin:/root/miniconda3/bin:/usr/local/bin:/root/miniconda3/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
++ PYTHON_BIN=/root/autodl-tmp/stage1/runtime/bwm-robotwin-smoke-67f0016/scripts/profiled_python.py
++ BWM_PROFILE_OUTPUT=/root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/cuda_profile.json
++ MODEL_PATHS=/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B
++ CKPT_PATH=/root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors
++ DATASET_BASE_PATH=demo
++ DATASET_METADATA_PATH=demo/demo.jsonl
++ ACTION_STAT_PATH=demo/stat.json
++ OUTPUT_PATH=/root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/outputs
++ MAX_SAMPLES=1
++ PYTHONUNBUFFERED=1
++ PYTHONFAULTHANDLER=1
++ HF_HOME=/root/autodl-tmp/stage1/cache/huggingface
++ bash scripts/infer_example.sh
+[resolved_config] model_paths: /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B
+[resolved_config] model_config_path: configs/model/wan2_2_ti2v_5b.yaml
+[resolved_config] dataset_base_path: demo
+[resolved_config] dataset_metadata_path: demo/demo.jsonl
+[resolved_config] action_stat_path: demo/stat.json
+[resolved_config] ckpt_path: /root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors
+[resolved_config] output_path: /root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/outputs
+[resolved_config] profile: Wan2.2 TI2V, text off, image off, VAE fused latent, action adaln, first-frame rollout
+[resolved_config] height: 672
+[resolved_config] width: 896
+[resolved_config] num_frames: 57
+[resolved_config] num_history_frames: 9
+[resolved_config] time_division_factor: 4
+[resolved_config] time_division_remainder: 1
+[resolved_config] action_type: eef_abs
+[resolved_config] cfg_scale: 1.0
+[resolved_config] num_inference_steps: 50
+[resolved_config] fps: 24
+Dataset size: 3, repeat: 1, total: 3
+[resolved_models] model_configs: [['/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00001-of-00003.safetensors', '/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00002-of-00003.safetensors', '/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00003-of-00003.safetensors'], '/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/Wan2.2_VAE.pth']
+Loading models from: [
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00001-of-00003.safetensors",
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00002-of-00003.safetensors",
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00003-of-00003.safetensors"
+]
+Loaded model: {
+    "model_name": "wan_video_dit",
+    "model_class": "diffsynth.models.wan_video_dit.WanModel",
+    "extra_kwargs": {
+        "has_image_input": false,
+        "patch_size": [
+            1,
+            2,
+            2
+        ],
+        "in_dim": 48,
+        "dim": 3072,
+        "ffn_dim": 14336,
+        "freq_dim": 256,
+        "text_dim": 4096,
+        "out_dim": 48,
+        "num_heads": 24,
+        "num_layers": 30,
+        "eps": 1e-06,
+        "seperated_timestep": true,
+        "require_clip_embedding": false,
+        "require_vae_embedding": false,
+        "fuse_vae_embedding_in_latents": true
+    }
+}
+Loading models from: "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/Wan2.2_VAE.pth"
+Detected non-safetensors files, which may cause slower loading. It's recommended to convert it to a safetensors file.
+Loaded model: {
+    "model_name": "wan_video_vae",
+    "model_class": "diffsynth.models.wan_video_vae.WanVideoVAE38",
+    "extra_kwargs": null
+}
+No wan_video_text_encoder models available. This is not an error.
+Using wan_video_dit from [
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00001-of-00003.safetensors",
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00002-of-00003.safetensors",
+    "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00003-of-00003.safetensors"
+].
+Using wan_video_vae from "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/Wan2.2_VAE.pth".
+No wan_video_image_encoder models available. This is not an error.
+No wan_video_motion_controller models available. This is not an error.
+No wan_video_vace models available. This is not an error.
+No wan_video_vap models available. This is not an error.
+No wans2v_audio_encoder models available. This is not an error.
+No wan_video_animate_adapter models available. This is not an error.
+Loading training weights from checkpoint: /root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors
+  - Loaded dit keys: 821 (missing=4, unexpected=0)
+  - Loaded action_encoder keys: 8 (missing=4, unexpected=0)
+[sample] sample_index=0 episode_index=0 range=[0,142] video_shape=(1, 3, 1, 672, 896) action_shape=(1, 143, 14)
+[sample_window_target] sample_index=0 episode_index=0 range=[0,140] output=/root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/outputs/episode0.mp4
+[window] sample_index=0 episode_index=0 window=0 future_start=1 future_count=48 infer_frames=57
+[window] sample_index=0 episode_index=0 window=1 future_start=49 future_count=48 infer_frames=57
+[window] sample_index=0 episode_index=0 window=2 future_start=97 future_count=44 infer_frames=53
+[done] sample_index=0 episode_index=0 output=/root/autodl-tmp/stage1/runs/bwm_official_demo/run_003/outputs/episode0.mp4
++ run_status=0
++ date -Is
+2026-08-15T14:49:19+08:00
++ set +x
+0

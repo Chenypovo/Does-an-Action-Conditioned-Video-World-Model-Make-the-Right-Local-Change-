@@ -1,0 +1,2 @@
+Filesystem        1B-blocks        Used    Available Use% Mounted on
+/dev/md0       211527139328 45453058048 166074081280  22% /root/autodl-tmp

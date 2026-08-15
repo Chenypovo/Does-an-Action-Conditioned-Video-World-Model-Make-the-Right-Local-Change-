@@ -1,0 +1,47 @@
+{
+  "device": {
+    "logical_index": 0,
+    "name": "NVIDIA H800 PCIe",
+    "visible_device_count": 1
+  },
+  "ended_at_utc": "2026-08-15T06:42:38.240848+00:00",
+  "measurement_valid": false,
+  "memory_metric_scope": "Peak bytes reported by the PyTorch CUDA caching allocator in this process. This excludes CUDA driver/context and non-PyTorch allocations.",
+  "metadata": {
+    "profiler": "scripts/profiled_python.py",
+    "target_arguments": [
+      "--config",
+      "configs/infer/infer.yaml",
+      "--model_paths",
+      "/root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B",
+      "--ckpt_path",
+      "/root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors",
+      "--dataset_base_path",
+      "demo",
+      "--dataset_metadata_path",
+      "demo/demo.jsonl",
+      "--action_stat_path",
+      "demo/stat.json",
+      "--output_path",
+      "/root/autodl-tmp/stage1/runs/bwm_official_demo/run_001/outputs",
+      "--max_samples",
+      "1"
+    ],
+    "target_script": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/scripts/infer.py",
+    "torch_cuda_runtime_version": "12.8",
+    "torch_version": "2.8.0+cu128",
+    "working_directory": "/root/autodl-tmp/stage1/upstreams/boundless-world-model"
+  },
+  "peak_memory_allocated_bytes": 19046440960,
+  "peak_memory_allocated_gib": 17.738380432128906,
+  "peak_memory_reserved_bytes": 24048041984,
+  "peak_memory_reserved_gib": 22.396484375,
+  "process_id": 1861,
+  "runtime_ns": 64685368043,
+  "runtime_scope": "From immediately before executing the target Python entrypoint through the final CUDA synchronization. This includes entrypoint execution, uncached target imports, dataset construction, model loading, all inference windows, CPU transfer, and video saving; it excludes profiler startup, the profiler's torch import, and the initial CUDA probe.",
+  "runtime_seconds": 64.685368043,
+  "schema_version": "0.1.0",
+  "started_at_utc": "2026-08-15T06:41:33.553588+00:00",
+  "status": "failed",
+  "target_error_type": "KeyboardInterrupt"
+}

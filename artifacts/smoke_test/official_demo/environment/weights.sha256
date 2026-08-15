@@ -1,0 +1,5 @@
+75f863b9474d6e74934db45bb85728fef0adece3d123c667b78349bdade9c7f3  /root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors
+720b06c4ade5e87c1246bba8ac95b664c638749cd9b102cf84d823bb44c026a1  /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00001-of-00003.safetensors
+09ec5ef720d8396f6cfa51fbdcbdb2327e37722afd6e89fd38f1e7e5e782c283  /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00002-of-00003.safetensors
+6306f7894c345de9093ad588771c2abfaeb668a81f7a6d9a918bd26ba3568e49  /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/diffusion_pytorch_model-00003-of-00003.safetensors
+20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36  /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B/Wan2.2_VAE.pth
