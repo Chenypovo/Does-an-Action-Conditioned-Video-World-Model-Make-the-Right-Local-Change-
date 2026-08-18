@@ -1,0 +1,26 @@
+diff --git a/scripts/infer.py b/scripts/infer.py
+index 21d349b..639b453 100644
+--- a/scripts/infer.py
++++ b/scripts/infer.py
+@@ -81,2 +81,12 @@ def _run_autoregressive(
+-    generated_frames: List[torch.Tensor] = [input_video[:, :, 0].clone()]
++    if input_video.ndim != 5:
++        raise ValueError(
++            f"Expected input_video shape (B,C,T,H,W), got {tuple(input_video.shape)}"
++        )
++    if int(input_video.shape[2]) != history_frames:
++        raise ValueError(
++            f"Expected {history_frames} real history frames, got {int(input_video.shape[2])}"
++        )
++    generated_frames: List[torch.Tensor] = [
++        input_video[:, :, index].clone() for index in range(history_frames)
++    ]
+     chunk_idx = 0
+@@ -190,2 +200,2 @@ def build_infer_dataset(args):
+-            num_frames=1,
++            num_frames=args.num_history_frames,
+             time_division_factor=args.time_division_factor,
+@@ -245,2 +255,2 @@ def main():
+-    print("[resolved_config] profile: Wan2.2 TI2V, text off, image off, VAE fused latent, action adaln, first-frame rollout")
++    print("[resolved_config] profile: Wan2.2 TI2V, text off, image off, VAE fused latent, action adaln, nine-real-frame rollout")
+     print("[resolved_config] height:", args.height)

@@ -1,0 +1,142 @@
+schema_version: "1.0.0"
+status: frozen_before_custom_bwm_output
+frozen_at: "2026-08-18T17:39:10+08:00"
+protocol_revision:
+  revision_id: preoutput_sam2_1_base_plus_v6
+  reason: four_lightweight_trackers_failed_preoutput_simulator_only_calibration
+  prior_failure_reports:
+    - protocol/tracker_calibration_klt_failed.json
+    - protocol/tracker_calibration_camshift.json
+    - protocol/tracker_calibration_histogram_ratio.json
+    - protocol/tracker_calibration_histogram_ratio_3d.json
+    - protocol/tracker_calibration_reinitialised_klt.json
+  custom_bwm_outputs_viewed_before_revision: false
+
+scope:
+  accepted_states: 3
+  branches: [A, A_prime, A0]
+  base_outputs: 9
+  matched_seed_extra_outputs: 6
+  unique_outputs: 15
+  run_wan22: false
+  run_full_evaluation: false
+
+selection:
+  policy: first_accepted_state_in_frozen_task_order_without_viewing_bwm_output
+  task_order: [adjust_bottle, stack_blocks_two, move_can_pot]
+  matched_state_id: adjust_bottle_seed_000_lift_00
+  base_generation_seed: 42
+  matched_generation_seeds: [42, 43, 44]
+
+provenance:
+  project_commit: 82b3c33a61ca77ec3fc29aed35902305e90ff913
+  project_branch: feat/stage4-bwm-smoke-test
+  bwm_commit: 44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc
+  stage3_manifest_sha256: 281c26b9b1695504245ca989eb66bc51f2af9619b87e18235277e68ef03bb965
+  accepted_states_sha256: 3882f605abc5cb8ec67a5cb52edab61782b4ec6da0a0bf59316554e2e50ca731
+  final_reference_audit_sha256: 4ad9fd76cdb955e02f2151004586336ca8467aca03afc83c385d338ff4b71c24
+  bwm_checkpoint_sha256: 75f863b9474d6e74934db45bb85728fef0adece3d123c667b78349bdade9c7f3
+  normalisation_stat_sha256: 77bd14fad80f855a28bb6767e379aac44660a1a588568ed0a2f8f2806a68c06c
+
+conditioning:
+  semantics: realised absolute EEF state trajectory conditioning
+  source_frame: sapien_world
+  source_pose_order: [x, y, z, qw, qx, qy, qz]
+  quaternion_order: wxyz
+  euler_convention: static_extrinsic_xyz_sxyz
+  euler_matrix_order: Rz_Ry_Rx
+  position_unit: metre
+  angle_unit: radian
+  dtype: float32
+  normalisation: checkpoint_state_pose_p01_p99_to_minus_one_plus_one
+  normalisation_epsilon: 1.0e-8
+  rgb_state_offset: 0
+  a0_semantics: realised_held_eef_pose_and_gripper_state_from_tb_not_zero
+
+history_adapter:
+  frames: 9
+  indices: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  source: nine_consecutive_real_rgb_frames_tb_minus_8_through_tb
+  first_prediction_frame: 9
+  upstream_patch: environment/bwm_stage4_real_history.patch
+
+inference:
+  prompt: null
+  text_mode: none
+  image_mode: none
+  action_mode: adaln
+  action_type: eef_abs
+  sampler: upstream_wan_video_action_pipeline_default
+  sampling_steps: 50
+  guidance_scale: 1.0
+  mixed_precision: bf16
+  height: 672
+  width: 896
+  fps: 24
+  frame_count: 141
+  chunk_frames: 57
+  history_frames: 9
+  autoregressive_windows: 3
+  per_window_seed_policy: output_generation_seed_plus_zero_based_window_index
+  output_container: mp4
+  output_codec: h264
+  output_quality: 5
+
+tracking:
+  generated_video_method: sam2_1_base_plus_mask_propagation_from_exact_tb_raw_actor_mask
+  simulator_method: raw_actor_id_mask_centroid
+  sam2_used: true
+  initialisation_frame: 8
+  initialisation_mask: transformed_simulator_raw_actor_id_mask_at_tb
+  sam2_source_commit: 2b90b9f5ceec907a1c18123530e92e794ad901a4
+  sam2_source_archive_sha256: 1f2fbfad3ffa38110368abac76c6ef9df9c282a66d5c2807bc94abf4d2fb30f8
+  sam2_model_config: configs/sam2.1/sam2.1_hiera_b+.yaml
+  sam2_checkpoint: /root/autodl-tmp/stage4/models/sam2/sam2.1_hiera_base_plus.pt
+  sam2_checkpoint_size_bytes: 323606802
+  sam2_checkpoint_sha256: a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5
+  sam2_mask_logit_threshold: 0.0
+  sam2_video_bridge: opencv_4_10_mp4_decode_resize_896x672_linear_to_numbered_jpeg_quality_95_starting_at_00000
+  sam2_autocast: cuda_bfloat16
+  sam2_offload_video_to_cpu: true
+  sam2_offload_state_to_cpu: false
+  tracker_acceptance:
+    derivation: validate_without_bwm_outputs_on_all_nine_simulator_references
+    minimum_complete_reference_tracks: 9
+    per_frame_centroid_error_rule: report_p50_p95_max_pixels
+    maximum_taskwise_p95_fraction_of_minimum_terminal_A_A_prime_effect: 0.25
+    failure_policy: stop_before_first_bwm_output_if_any_reference_track_is_incomplete
+
+metrics:
+  action_effect: normalized_centroid_displacement_vector_error
+  pairwise_non_local_preservation: separate_simulator_corrected_measure
+  common_drift_preservation: separate_per_branch_simulator_corrected_measure
+  no_op: A0_target_displacement_and_common_drift
+  permutation_control: swap_predicted_A_A_prime_labels_only
+  negative_correction_policy: preserve
+  temporal_aggregation: median_over_future_frames_and_terminal_value_reported_separately
+  tracking_epsilon:
+    derivation: maximum_taskwise_p95_frozen_tracker_vs_raw_mask_centroid_error_divided_by_image_diagonal
+  stationary_motion_threshold:
+    derivation: maximum_A0_raw_mask_centroid_displacement_plus_tracking_epsilon
+  swept_mask_dilation:
+    derivation: ceil_maximum_taskwise_p95_tracker_error_pixels
+  roi:
+    simulator: union_of_robot_and_target_raw_actor_id_swept_masks
+    generated: simulator_roi_transformed_to_bwm_output_resolution
+  metric_failure_policy: preserve_missing_or_failed_tracks_as_failures_never_impute
+
+profiling:
+  scope: one_fresh_process_per_unique_output_including_model_load_and_video_save
+  runtime_clock: monotonic_with_cuda_synchronise_before_and_after
+  memory: pytorch_cuda_max_allocated_and_max_reserved
+  repeated_failure_limit: 2
+
+artifacts:
+  stage3_root: /root/autodl-tmp/stage3/artifacts/stage3_simulator_attempt_09_shared_command_replay
+  stage4_root: /root/autodl-tmp/stage4/artifacts/stage4_bwm_smoke_test
+  bwm_root: /root/autodl-tmp/stage4-boundless-world-model
+  model_root: /root/autodl-tmp/stage1/models/Wan2.2-TI2V-5B
+  checkpoint: /root/autodl-tmp/stage1/checkpoints/bwm/step-12000.safetensors
+  stat_json: /root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/stat.json
+  python: /root/autodl-tmp/stage1/envs/bwm/bin/python
+  metrics_python: /root/autodl-tmp/stage3/envs/robotwin-venv/bin/python
