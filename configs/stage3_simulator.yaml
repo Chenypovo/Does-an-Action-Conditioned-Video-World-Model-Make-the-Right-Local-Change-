@@ -1,0 +1,318 @@
+schema_version: "1.0.0"
+status: frozen_simulator_protocol_precontact_a0
+frozen_at: "2026-08-15T21:17:57+08:00"
+environment_frozen_at: "2026-08-16T03:02:41+08:00"
+protocol_revision:
+  revision_id: precontact_tb_held_pose_a0_v8_shared_command_replay
+  corrected_at: "2026-08-18T14:45:00+08:00"
+  reason: guarantee_identical_shared_grasp_and_lift_commands_before_branch_intervention
+  shared_command_replay_correction:
+    old_policy: independently_replan_shared_grasp_and_lift_in_A_and_A_prime
+    new_policy: plan_once_in_nominal_A_then_replay_verbatim_in_A_prime
+    shared_segment_semantics_changed: false
+    intervention_ranges_changed: false
+    numeric_tolerances_changed: false
+    accepted_state_selection_rule_changed: false
+    prior_v7_failure_artifacts_preserved: true
+  move_can_pot_measurement_correction:
+    old_origin: t_b
+    new_origin: shared_grasp_terminal_global
+    final_action_effect_metric_origin_unchanged: t_b
+    intervention_ranges_changed: false
+    numeric_tolerances_changed: false
+    prior_v6_failure_artifacts_preserved: true
+  precontact_correction_reason: final_research_note_requires_tb_before_first_contact_and_a0_hold_from_precontact_tb
+  contact_policy_correction: initial_support_contact_is_allowed_for_a0_and_until_shared_grasp_terminal_for_active_branches
+  physical_contact_correction: sapien_contact_manifold_requires_nonzero_solver_impulse_for_physical_contact
+  physical_contact_definition: any_matching_contact_point_with_nonzero_solver_impulse
+  raw_contact_manifolds_preserved: true
+  prior_v5_failure_artifacts_preserved: true
+  correction_basis: official_sapien_documentation_states_contact_objects_can_exist_before_contact
+  numeric_tolerances_changed: false
+  diagnostic_v3_remains_rejected: true
+  supersedes_diagnostics: [a0_drive_target_v1, a0_fixed_preload_v2, a0_closed_loop_preload_v3]
+  failed_diagnostic_artifacts_preserved: true
+
+control:
+  gripper_hold_mode: preserve_drive_target
+  condition_semantics: realised_eef_pose_and_gripper_state_are_logged_and_gated
+  command_semantics: gripper_drive_target_is_low_level_actuation_and_not_the_BWM_condition
+  a0_policy: hold_precontact_tb_eef_pose_and_gripper_drive_target
+  shared_active_branch_policy: plan_once_in_nominal_A_then_replay_verbatim_in_A_prime
+
+scope:
+  stage: 3
+  simulator_only: true
+  custom_bwm_inference_allowed: false
+  wan22_allowed: false
+  accepted_states: 3
+  accepted_states_per_task: 1
+  tasks: [adjust_bottle, stack_blocks_two, move_can_pot]
+  branches: [A, A_prime, A0]
+  references: 9
+  candidate_seed_start: 0
+  candidate_seed_stop_inclusive: 49
+  selection_policy: first_seed_and_first_intervention_pair_passing_all_frozen_gates
+  result_blinding: do_not_read_custom_bwm_outputs
+
+provenance:
+  project_base_commit: cbd69b5dce44d51bdacca5b697d128ab73a02848
+  project_branch: feat/stage3-simulator-references
+  robotwin_commit: cffb78057724c6899fbae7b71ec4cfb249fbc225
+  robotwin_archive_sha256: 4f7d13fdd216dd5d2140e16ca9a155798d5aa2e4e500891f632203a3c7448260
+  xpolicylab_commit: 482367a7fc3a7c8acbd3dfd180913176d527c145
+  curobo_tag: v0.7.8
+  curobo_commit: d64c4b005459db10c5dd867d8b30a87d5bda9bdb
+  curobo_archive_size_bytes: 58897152
+  curobo_archive_sha256: 702415790acf030aaf48c49f3381b8963d24b80bc4ab40d4a10808244ad5ee19
+  curobo_compiled_extension_sha256:
+    geom_cu: 8ce76d453c4e85d864bcc461fab40cdde9094fb705ca9db97283f5f24f406f1b
+    kinematics_fused_cu: b23558dc1fbdf372cfc4cdd7fc71fb1fef7db950937d346d246ac056865ca673
+    lbfgs_step_cu: 26654e66ec80c254dc3b88546a82c3b9ce53563cd665df6cc5a0bc4c9ab4baba
+    line_search_cu: 88bf3dfbce60012acc65c98f3310dd70a4cba45f09a3d089a8c9491ab95a16e5
+    tensor_step_cu: 595f93b632f3b9dfdfc4f0c292ddebd0894ed47bb812be4f4d3c76830e1305f4
+  robotwin_runtime_patch_sha256: 645bfea96c847b72116ac1bf62993d765d2fba62c0c44737b04b229f519195fe
+  patched_runtime_file_sha256:
+    sapien/wrapper/urdf_loader.py: c29bce4ac34d37d5c60e9c1abf5b86b7406eedb3d944427023f33f4ae9dc3734
+    mplib/planner.py: 23c51d083ce1892e5fbd0e1473df432d1c33609e50bfac8bdf9e8bfcf6c2cf3c
+  gpu_environment:
+    os: "Ubuntu 22.04.5 LTS"
+    python: "3.10.20"
+    stage3_requirements_sha256: 11feb28f497bb7c044ed11b5bcef29ef389d483c80bd1d4835068098e8337d8f
+    pip_freeze_pre_gate_sha256: 11a683cacaaa511a1bb10aa5db6e2458885dba7b65e4d1be6ca0d504dc71078c
+    nvidia_driver_runfile_size_bytes: 322857210
+    nvidia_driver_runfile_sha256: 9087b1b6faa84a91c9ad10601a67165849797f83563d2addaed73a7a81a4173f
+    libnvidia_gpucomp_size_bytes: 72257144
+    libnvidia_gpucomp_sha256: eb8dcc13170b5ac2788a137f0d0839b1bd4a3ca73f8962e7e472d88792404a4b
+    gpu: NVIDIA GeForce RTX 3080 Ti
+    driver: 580.76.05
+    compute_capability: "8.6"
+    system_cuda: "12.8"
+    torch: 2.4.1+cu121
+    torch_cuda: "12.1"
+    vulkan_icd_sha256: 1877c805c66d2b6161374b5d33a9c9a1d8444336e0a9bca0d6d2e826a3ae9dac
+  asset_repository: TianxingChen/RoboTwin2.0
+  asset_revision: b5230d8b4c348769f0c2402b73c88852f093b011
+  required_asset_archives:
+    objects.zip:
+      size_bytes: 3737778549
+      sha256: 6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27
+    embodiments.zip:
+      size_bytes: 219859313
+      sha256: 6b87d7d55e106d8ff25917e0538eb1e177fc549280e8a742a8cec3cb9f953fc6
+  generated_embodiment_config_sha256:
+    aloha-agilex/curobo_left.yml: 8b94614bcf5a9f8be65be1127087c2d2f3e163a6ee0c7d16f6d246ac3e345b8f
+    aloha-agilex/curobo_right.yml: 4c003e7b3fce0408f9081eda56269c8c7bcdb771312b196a19c222d4d19807ea
+  deliberately_omitted_assets:
+    background_texture.zip:
+      reason: demo_clean_disables_background_randomisation
+      approximate_size_gb: 11
+
+terminology:
+  bwm_condition: realised absolute EEF state trajectory conditioning
+  a0: held_pose_and_gripper_state_from_tb
+  label_swap: permutation control
+
+simulator:
+  task_config: demo_clean
+  embodiment: aloha-agilex
+  physics_hz: 250
+  timestep_seconds: 0.004
+  sample_hz: 30
+  sample_schedule: nearest_integer_physics_step_k_times_250_over_30
+  render_freq: 0
+  renderer: sapien_rt
+  ray_tracing_samples_per_pixel: 32
+  ray_tracing_path_depth: 8
+  ray_tracing_denoiser: oidn
+  head_camera_type: Large_D435
+  head_resolution: [640, 480]
+  collect_head_camera: true
+  collect_wrist_camera: false
+  domain_randomisation:
+    random_background: false
+    cluttered_table: false
+    clean_background_rate: 1
+    random_head_camera_dis: 0
+    random_table_height: 0
+    random_light: false
+    crazy_random_light_rate: 0
+
+runtime_environment:
+  child_process:
+    VK_ICD_FILENAMES: /etc/vulkan/icd.d/my_nvidia_icd.json
+    XDG_RUNTIME_DIR: /root/autodl-tmp/stage3/xdg
+    XDG_CACHE_HOME: /root/autodl-tmp/stage3/cache
+    CUDA_HOME: /usr/local/cuda-12.8
+    TORCH_CUDA_ARCH_LIST: "8.6"
+    CUROBO_USE_LRU_CACHE: "1"
+    CUBLAS_WORKSPACE_CONFIG: ":4096:8"
+    PYTHONHASHSEED: "0"
+
+timeline:
+  full_common_prefix_logged: true
+  history_frames: 9
+  history_stride: 1
+  window_start_relative_to_tb: -8
+  tb_window_index: 8
+  first_prediction_window_index: 9
+  future_frames_after_tb: 132
+  te_window_index: 140
+  effective_frames: 141
+  metadata_end_semantics: inclusive
+  time_division_factor: 4
+  time_division_remainder: 1
+  joint_tail_crop_policy: largest_4n_plus_1_without_dropping_te
+  tc_definition: first_nominal_target_contact_in_full_simulator_timeline
+  require_tb_strictly_before_tc: true
+  shared_grasp_and_initial_lift_occur_after_tb: true
+  t_delta_definition: first_window_frame_where_realised_A_and_A_prime_EEF_conditions_exceed_any_frozen_tolerance
+precontact_boundary:
+  approach_probe_required: true
+  approach_probe_pre_grasp_distance_m: 0.05
+  simulator_contact_guard_physics_steps: 8
+  boundary_policy: replay_probe_through_eight_steps_before_first_simulator_recorded_contact
+
+
+divergence_tolerances:
+  position_m: 0.001
+  rotation_rad: 0.008726646259971648
+  gripper: 0.01
+
+reproducibility_gate:
+  independent_repeats: 5
+  per_task: true
+  frozen_gate_seed: 0
+  compare_each_repeat_to: repeat_0
+  initial:
+    actor_translation_m_max: 0.00005
+    actor_rotation_rad_max: 0.0005
+    eef_translation_m_max: 0.00005
+    eef_rotation_rad_max: 0.0005
+    gripper_abs_max: 0.0005
+    camera_matrix_abs_max: 1.0e-9
+    rgb_mae_max: 0.25
+    rgb_changed_fraction_max: 0.001
+    rgb_changed_threshold_uint8: 2
+  common_prefix_terminal:
+    actor_translation_m_max: 0.001
+    actor_rotation_rad_max: 0.01
+    eef_translation_m_max: 0.0005
+    eef_rotation_rad_max: 0.005
+    gripper_abs_max: 0.005
+    camera_matrix_abs_max: 1.0e-9
+    rgb_mae_max: 1.0
+    rgb_p99_abs_max: 4
+    rgb_changed_fraction_max: 0.01
+    rgb_changed_threshold_uint8: 4
+  require_all_five_repeats: true
+
+common_acceptance:
+  planner_success_required: true
+  finite_logs_required: true
+  synchronised_frame_indices_required: true
+  raw_actor_id_mask_dtype: uint32
+  shared_history_frame_hashes_required: true
+  minimum_shared_grasp_lift_m: 0.03
+  active_gripper_commanded_closed_max: 0.20
+  held_a0_target_translation_m_max: 0.002
+  held_a0_target_rotation_rad_max: 0.017453292519943295
+  held_a0_gripper_abs_drift_max: 0.01
+  penetration_or_out_of_bounds_allowed: false
+  unexpected_contact_allowed: false
+  maximum_contact_penetration_m: 0.005
+  transported_actor_workspace_bounds_m:
+    x: [-0.60, 0.60]
+    y: [-0.40, 0.40]
+    z: [0.70, 1.50]
+  unexpected_contact_policy: allow_initial_support_contact_for_a0_and_until_shared_grasp_terminal_then_reject_new_external_contact
+
+tasks:
+  adjust_bottle:
+    tc_contact_pair: [active_gripper, bottle]
+    active_arm_policy: task_selected_from_qpose_tag
+    shared_initial_lift_m: 0.04
+    preferred_variable: post_grasp_lift_height_m
+    lift_candidate_pairs_m:
+      - {A: 0.10, A_prime: 0.04}
+      - {A: 0.08, A_prime: 0.03}
+      - {A: 0.06, A_prime: 0.02}
+    fallback_variable: placement_distance_m
+    placement_candidate_pairs_m:
+      - {A: 0.10, A_prime: 0.04}
+      - {A: 0.08, A_prime: 0.03}
+    minimum_realised_height_difference_m: 0.03
+    minimum_realised_placement_difference_m: 0.03
+    require_bottle_retained_at_te: true
+    maximum_bottle_to_active_eef_distance_m: 0.20
+
+  stack_blocks_two:
+    tc_contact_pair: [active_gripper, red_block]
+    transported_actor: red_block
+    reference_actor: green_block
+    shared_initial_lift_m: 0.07
+    declared_variable: lateral_contact_offset_m
+    contact_offsets_m: [0.0, 0.01]
+    near_miss_offsets_m: [0.06, 0.07]
+    minimum_near_miss_clearance_m: 0.005
+    contact_branch_requires_recorded_red_green_contact: true
+    near_miss_branch_forbids_red_green_contact: true
+
+  move_can_pot:
+    tc_contact_pair: [active_gripper, can]
+    shared_initial_lift_m: 0.10
+    shared_initial_retreat_y_m: -0.10
+    declared_variable: post_grasp_planar_transport_direction
+    transport_distances_m: [0.08, 0.10, 0.12]
+    direction_pairs_degrees:
+      - {A: 0, A_prime: 90}
+      - {A: 0, A_prime: -90}
+    transport_measurement_origin: shared_grasp_terminal_global
+    direction_reference: can_to_pot_planar_vector_at_transport_measurement_origin
+    minimum_realised_transport_m: 0.04
+    minimum_realised_direction_separation_degrees: 60
+    maximum_realised_direction_error_degrees: 30
+    pot_contact_allowed: false
+
+logging:
+  camera: head_camera
+  camera_matrix_shapes:
+    intrinsic_cv: [3, 3]
+    extrinsic_cv: [3, 4]
+    cam2world_gl: [4, 4]
+  hdf5_compression: gzip
+  hdf5_compression_level: 4
+  frame_datasets:
+    - rgb
+    - raw_actor_id_mask
+    - actor_xyz_quaternion_wxyz
+    - left_eef_xyz_quaternion_wxyz
+    - right_eef_xyz_quaternion_wxyz
+    - left_gripper
+    - right_gripper
+    - camera_intrinsic_cv
+    - camera_extrinsic_cv
+    - camera_cam2world_gl
+    - physics_step
+    - simulator_time_seconds
+    - frame_index
+  jsonl_streams: [contacts, commands]
+  metadata:
+    - actor_name_to_actor_id
+    - related_actor_ids
+    - task
+    - candidate_id
+    - seed
+    - branch
+    - acceptance_or_rejection_reason
+    - project_config_sha256
+    - project_commit
+    - robotwin_commit
+    - xpolicylab_commit
+    - asset_revision
+    - asset_archive_sha256
+    - runtime_seconds
+
+process_control:
+  per_process_timeout_seconds: 600
+  identical_consecutive_hang_limit: 2
