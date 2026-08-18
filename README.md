@@ -1,69 +1,118 @@
 # Does an Action-Conditioned Video World Model Make the Right Local Change?
 
-This repository contains a staged smoke test of action-conditioned video world
-models under realised absolute end-effector state trajectory conditioning. The
-current scope is limited to a nine-example smoke test; it is not a full
-evaluation.
+This repository tests a narrow question: given the same visual history and two
+different realised absolute end-effector (EEF) state trajectories, does BWM
+move the intended object in the right way without changing the rest of the
+scene? The current result is a three-state smoke test, not a full evaluation.
 
-## Stage results
+## Results at a glance
 
-### Stage 1: official BWM demo reproduction
+| Stage | What was checked | Result |
+| --- | --- | --- |
+| 1. Official BWM demo | Environment, model loading, repeatability, runtime and GPU memory | Two complete runs; byte-identical 141-frame outputs |
+| 2. RoboTwin-to-BWM conversion | EEF14 conversion, normalisation, RGB/state alignment and nine-frame history | 84 tests and 122 paired-data checks passed |
+| 3. Simulator references | Simulator-only state selection and reproducibility | Three accepted states; nine A/A′/A0 references; 15/15 repeats passed |
+| 4. Custom BWM inference | 15 frozen outputs, target tracking and provisional metrics | 15/15 outputs and 15/15 tracks complete; action direction matched in 2/3 base cases |
 
-#### Provenance
+## Stage 1 — official BWM demo
 
-| Component | Pinned value |
-| --- | --- |
-| Experiment code used for execution | `67f0016d5d6f87b833adbeefe6b54fa6b7450bca` |
-| Boundless World Model | `44acfd1b06f35f365f02f7bb2fc5da6beafcd6bc` |
-| Python | 3.10.20 |
-| PyTorch / CUDA runtime | 2.8.0+cu128 / 12.8 |
-| GPU / driver | NVIDIA H800 PCIe 80 GB / 580.82.07 |
+<p align="center">
+  <img src="docs/assets/stage1_official_demo.gif" width="448" alt="Official BWM demo output">
+</p>
 
-All five required model files matched their pinned SHA256 values before
-execution. Both repositories were clean at the recorded revisions.
+The pinned official demo completed twice on an H800. The runs took 94.75 s
+and 94.57 s, used 17.93 GiB peak allocated and 22.40 GiB peak reserved PyTorch
+GPU memory, and produced byte-identical outputs.
 
-#### Execution results
+[Summary](artifacts/smoke_test/official_demo/SUMMARY.md) ·
+[execution record](artifacts/smoke_test/official_demo/official_demo_execution_summary.json) ·
+[reproduction](docs/official_demo_reproduction.md)
 
-| Attempt | Status | Valid runtime | Peak allocated | Peak reserved | Output |
-| --- | --- | ---: | ---: | ---: | --- |
-| `run_001` | operator-interrupted load audit | no | -- | -- | none |
-| `run_002` | complete | 94.7486 s | 17.9305 GiB | 22.3965 GiB | `episode0.mp4` |
-| `run_003` | complete | 94.5661 s | 17.9305 GiB | 22.3965 GiB | `episode0.mp4` |
+## Stage 2 — EEF conversion and alignment
 
-`run_001` was retained with exit code 130 after the loader reported four
-missing DiT keys and four missing action-encoder keys. A key-level audit found
-that these were the unused `text_embedding.*` and `action_embedding.*`
-parameters for the configured text-off/`adaln` path. No critical missing or
-unexpected key was found. The incomplete profile is not treated as a valid
-runtime or memory result.
+RoboTwin poses are converted to
+`[L_xyz, L_euler_xyz, L_gripper, R_xyz, R_euler_xyz, R_gripper]` in the SAPIEN
+world frame. The frozen contract uses `wxyz` quaternions, static XYZ Euler
+angles (`Rz @ Ry @ Rx`), float32 p01/p99 normalisation, RGB/state offset 0,
+index-preserving alignment and nine consecutive real history frames.
 
-The two complete outputs each contain 141 frames at 896 x 672 and 24 fps,
-encoded as H.264. Each file is 306,005 bytes and has SHA256:
+Episodes 40, 41 and 42 matched the official BWM targets exactly: 6,104 raw
+values and 6,104 normalised values. The gate passed all 122 real-data checks.
+No custom video was generated in this stage.
 
-```text
-cedb6bb3cd8dc26e900c0efc3a0e726df903702dfdbc98260313404b4aae1f27
-```
+[Summary](artifacts/smoke_test/conversion_validation/SUMMARY.md) ·
+[gate report](artifacts/smoke_test/conversion_validation/stage2_gate_report.json)
 
-The files are byte-identical, and their measured runtimes differ by 0.183 s.
-The memory values are peaks reported by the PyTorch CUDA allocator; they are
-not measurements of total device memory reported by `nvidia-smi`.
+## Stage 3 — simulator references
 
-#### Interpretation and limitations
+The accepted Adjust Bottle state is shown below. A and A′ share the same
+history and grasp, then use different lift heights; A0 holds the EEF poses and
+gripper states from the boundary frame.
 
-The result establishes that the pinned official demo command completes twice
-with stable runtime, allocator memory, and byte-identical output on the same
-host. It also validates the same-process runtime profiler used for later
-experiments. It does not establish visual quality, physical correctness,
-cross-host reproducibility, or action-effect consistency. No custom
-RoboTwin-conditioned BWM output was generated in this stage.
+| A: 0.10 m lift | A′: 0.04 m lift | A0: held state |
+| :---: | :---: | :---: |
+| <img src="docs/assets/stage3_adjust_bottle_A.gif" width="256" alt="Adjust Bottle simulator branch A"> | <img src="docs/assets/stage3_adjust_bottle_A_prime.gif" width="256" alt="Adjust Bottle simulator branch A prime"> | <img src="docs/assets/stage3_adjust_bottle_A0.gif" width="256" alt="Adjust Bottle simulator branch A0"> |
 
-Matched three-seed evaluation on an accepted RoboTwin state remains
-outstanding and will use the same memory and runtime measurements.
+| Task | Accepted state, seed 0 | A | A′ |
+| --- | --- | --- | --- |
+| Adjust Bottle | `lift_00` | 0.10 m lift | 0.04 m lift |
+| Stack Blocks Two | `contact_nearmiss_01` | 0.01 m contact offset | 0.07 m near-miss offset |
+| Move Can Pot | `direction_d08_p00` | 0°, 0.08 m | 90°, 0.08 m |
 
-#### Evidence and reproduction
+All nine references contain 141 aligned frames, a shared nine-frame history,
+EEF14 conditioning, raw actor-ID masks and contact logs. The reproducibility
+gate passed five independent repeats for each task.
 
-- [Stage 1 evidence summary](artifacts/smoke_test/official_demo/SUMMARY.md)
-- [Reproduction procedure](docs/official_demo_reproduction.md)
-- [Load-key audit](artifacts/smoke_test/official_demo/load_key_gate.json)
-- [Repeat comparison](artifacts/smoke_test/official_demo/repeat_comparison.json)
-- [Combined execution record](artifacts/smoke_test/official_demo/official_demo_execution_summary.json)
+[Accepted states](artifacts/smoke_test/stage3/accepted_states.json) ·
+[reproducibility gate](artifacts/smoke_test/stage3/reproducibility_gate.json) ·
+[reference manifest](artifacts/smoke_test/stage3/stage3_manifest.json)
+
+## Stage 4 — custom RoboTwin-conditioned BWM outputs
+
+The same Adjust Bottle state is shown for BWM generation seed 42. The model
+receives the nine real history frames and the realised absolute EEF state
+trajectory conditioning from Stage 3.
+
+| A | A′ | A0 |
+| :---: | :---: | :---: |
+| <img src="docs/assets/stage4_adjust_bottle_A_seed42.gif" width="256" alt="Adjust Bottle BWM output branch A"> | <img src="docs/assets/stage4_adjust_bottle_A_prime_seed42.gif" width="256" alt="Adjust Bottle BWM output branch A prime"> | <img src="docs/assets/stage4_adjust_bottle_A0_seed42.gif" width="256" alt="Adjust Bottle BWM output branch A0"> |
+
+Exactly 15 outputs were generated: nine base-seed outputs across the three
+states, plus six extra outputs for Adjust Bottle with matched seeds 42, 43 and
+44. Every inference completed on its first attempt, and all 15 SAM2 target
+tracks were complete.
+
+| Base-seed state | Action-effect error ↓ | Action-insensitive null | Direction matched | A0 stationary |
+| --- | ---: | ---: | :---: | :---: |
+| Adjust Bottle | 1.0856 | 0.9638 | No | Yes |
+| Stack Blocks Two | 0.4837 | 0.9693 | Yes | No |
+| Move Can Pot | 0.6888 | 0.9842 | Yes | No |
+
+The matched three-seed ratio was `R_seed = 0.2977`. Median provisional
+simulator-corrected pairwise non-local distance was `0.000567`; median
+per-branch common drift was `0.000976`. These preservation values use
+normalised RGB masked mean absolute distance, not final temporal LPIPS, and no
+post-output pass threshold was added.
+
+Median profiled runtime was 88.30 s per output. Maximum peak allocated and
+reserved PyTorch GPU memory were 17.93 GiB and 22.40 GiB on an H800.
+
+[Short summary](artifacts/smoke_test/stage4/SUMMARY.md) ·
+[metrics](artifacts/smoke_test/stage4/metrics_report.json) ·
+[centroid tracks](artifacts/smoke_test/stage4/centroid_tracks.json) ·
+[execution manifest](artifacts/smoke_test/stage4/execution_manifest.json) ·
+[final manifest](artifacts/smoke_test/stage4/stage4_final_manifest.json)
+
+## Scope
+
+The smoke test covers three accepted simulator states. It preserves failed
+calibrations and negative results, including two A0 stationary failures. It
+does not include Wan2.2, the proposed 40-state evaluation, repeated-seed
+rollouts at full scale or bootstrap testing.
+
+The main entry points are
+[`validate_stage2_gate.py`](scripts/validate_stage2_gate.py),
+[`run_stage3_workflow.py`](scripts/run_stage3_workflow.py),
+[`validate_stage4_gate.py`](scripts/validate_stage4_gate.py),
+[`run_stage4_inference.py`](scripts/run_stage4_inference.py) and
+[`analyse_stage4_outputs.py`](scripts/analyse_stage4_outputs.py).

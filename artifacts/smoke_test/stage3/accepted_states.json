@@ -1,0 +1,149 @@
+{
+  "accepted": {
+    "adjust_bottle": {
+      "A": 0.1,
+      "A_prime": 0.04,
+      "approach_probe": "screening/adjust_bottle/seed_000/approach_probe",
+      "approach_probe_commands_sha256": "2890e1e09707caf0569616f712059ce24964bf297163a07bd14367da115fdde7",
+      "approach_probe_metadata_sha256": "cafd876fdceb01510c7d9a852cfe872cce2f87e8bcb2067e23e0f517fbc4008c",
+      "candidate_id": "lift_00",
+      "canonical_commands_sha256": "5be53bbbb942182899a7d22b4ecb0ebb42a681d29f045eaa4cd3d66ddbc9f49b",
+      "canonical_common_prefix": "screening/adjust_bottle/seed_000/canonical_common_prefix",
+      "canonical_metadata_sha256": "1305cd02ec4816d3df99a3354f6c01e6bba72a5e062f5bb53dea7161ca3629e0",
+      "screening_evidence": {
+        "A0_initial_support_actor_ids": [
+          6
+        ],
+        "A_bottle_to_eef_m": 0.17550205041125091,
+        "A_first_target_contact_global": 57,
+        "A_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_bottle_to_eef_m": 0.17572125964547394,
+        "A_prime_first_target_contact_global": 57,
+        "A_prime_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_shared_actor_lift_m": 0.037762343883514404,
+        "A_shared_actor_lift_m": 0.037316322326660156,
+        "a0_target_rotation_rad_max": 4.2146848510894035e-08,
+        "a0_target_translation_m_max": 0.0,
+        "active_gripper_minimum_command_before_shared_terminal": 0.0,
+        "adjust_realised_effect_m": 0.06028604507446289,
+        "shared_grasp_actor_rotation_rad_max": 0.0007166676953217693,
+        "shared_grasp_actor_translation_m_max": 0.000484788562847068,
+        "shared_grasp_terminal_global": 151,
+        "t_delta_global": 152,
+        "t_delta_local": 104,
+        "tb_global": 56,
+        "tc_global": 57,
+        "te_global": 188
+      },
+      "seed": 0,
+      "task": "adjust_bottle",
+      "variable": "post_grasp_lift_height_m"
+    },
+    "move_can_pot": {
+      "A": {
+        "angle_degrees": 0,
+        "distance_m": 0.08
+      },
+      "A_prime": {
+        "angle_degrees": 90,
+        "distance_m": 0.08
+      },
+      "approach_probe": "screening/move_can_pot/seed_000/approach_probe",
+      "approach_probe_commands_sha256": "ddbee7786c0bb52a223203d2750ae73193e697870886c9195dd030f520a4aec2",
+      "approach_probe_metadata_sha256": "47d8cff886d0ca1c1a84c71aa91724670b396a4a906bd6f1b6dac045cf69e13d",
+      "candidate_id": "direction_d08_p00",
+      "canonical_commands_sha256": "9c2d070c8a18657af9683fe176c2ae624539926f29761d4dab1a1ab3dab580ec",
+      "canonical_common_prefix": "screening/move_can_pot/seed_000/canonical_common_prefix",
+      "canonical_metadata_sha256": "bf6c282564825274534a7188c4dd5936613b5fdd420a91bde972e8955da919b7",
+      "screening_evidence": {
+        "A0_initial_support_actor_ids": [
+          6
+        ],
+        "A_direction_error_degrees": 0.011815535362689098,
+        "A_first_target_contact_global": 69,
+        "A_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_direction_error_degrees": 1.563821409534489,
+        "A_prime_first_target_contact_global": 69,
+        "A_prime_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_shared_actor_lift_m": 0.09994131326675415,
+        "A_prime_transport_m": 0.0798506117181528,
+        "A_shared_actor_lift_m": 0.09982091188430786,
+        "A_transport_m": 0.0783109479805001,
+        "a0_target_rotation_rad_max": 4.2146848510894035e-08,
+        "a0_target_translation_m_max": 0.0,
+        "active_gripper_minimum_command_before_shared_terminal": 0.0,
+        "realised_direction_separation_degrees": 88.34219188659794,
+        "shared_grasp_actor_rotation_rad_max": 0.001385385139043026,
+        "shared_grasp_actor_translation_m_max": 0.0006584031903262828,
+        "shared_grasp_terminal_global": 166,
+        "t_delta_global": 167,
+        "t_delta_local": 107,
+        "tb_global": 68,
+        "tc_global": 69,
+        "te_global": 200,
+        "transport_measurement_origin": "shared_grasp_terminal_global",
+        "transport_measurement_origin_global": 166
+      },
+      "seed": 0,
+      "task": "move_can_pot",
+      "variable": "post_grasp_planar_transport_direction"
+    },
+    "stack_blocks_two": {
+      "A": 0.01,
+      "A_prime": 0.07,
+      "approach_probe": "screening/stack_blocks_two/seed_000/approach_probe",
+      "approach_probe_commands_sha256": "564802cc68140512ce1d2561f28295420ece9fef4d85ee40cd112a5e26ec646e",
+      "approach_probe_metadata_sha256": "e8eb0e787024ba86e90df385c12a17ce5361f0c2fdc8b27e7cb817db68469cf5",
+      "candidate_id": "contact_nearmiss_01",
+      "canonical_commands_sha256": "9302596959685b520e262e9ff168dd4d29058dafd896f4d0c6f9172da97dfd81",
+      "canonical_common_prefix": "screening/stack_blocks_two/seed_000/canonical_common_prefix",
+      "canonical_metadata_sha256": "301ea378229f569dcd7581c747b06fe6c720c819fb2d9685c0716b106bd8a8b2",
+      "screening_evidence": {
+        "A0_initial_support_actor_ids": [
+          6
+        ],
+        "A_first_target_contact_global": 59,
+        "A_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_first_target_contact_global": 59,
+        "A_prime_initial_support_actor_ids": [
+          6
+        ],
+        "A_prime_near_miss_clearance_m": 0.021101269192455196,
+        "A_prime_red_green_contact": false,
+        "A_prime_red_green_max_solver_impulse_norm": 0.0,
+        "A_prime_shared_actor_lift_m": 0.06781929731369019,
+        "A_red_green_contact": true,
+        "A_red_green_max_solver_impulse_norm": 0.03557071198207767,
+        "A_shared_actor_lift_m": 0.06809031963348389,
+        "a0_target_rotation_rad_max": 4.2146848510894035e-08,
+        "a0_target_translation_m_max": 0.0,
+        "active_gripper_minimum_command_before_shared_terminal": 0.0,
+        "shared_grasp_actor_rotation_rad_max": 0.0011533841064083135,
+        "shared_grasp_actor_translation_m_max": 0.0005014703497780986,
+        "shared_grasp_terminal_global": 143,
+        "t_delta_global": 144,
+        "t_delta_local": 94,
+        "tb_global": 58,
+        "tc_global": 59,
+        "te_global": 190
+      },
+      "seed": 0,
+      "task": "stack_blocks_two",
+      "variable": "lateral_contact_offset_m"
+    }
+  },
+  "rejected_count": 1,
+  "rejected_ledger": "rejected_candidates.json",
+  "selection_policy": "first_seed_and_first_intervention_pair_passing_all_frozen_gates",
+  "status": "accepted_simulator_states_frozen"
+}

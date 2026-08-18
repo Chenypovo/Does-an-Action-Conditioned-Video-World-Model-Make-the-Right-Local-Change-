@@ -1,0 +1,591 @@
+{
+  "accepted_states_sha256": "3882f605abc5cb8ec67a5cb52edab61782b4ec6da0a0bf59316554e2e50ca731",
+  "normalisation_stat_json": "/root/autodl-tmp/stage1/upstreams/boundless-world-model/demo/stat.json",
+  "normalisation_stat_sha256": "77bd14fad80f855a28bb6767e379aac44660a1a588568ed0a2f8f2806a68c06c",
+  "project_config_sha256": "6e5c62760536ca8c4b885d891410acedd830a579298fe70dab1f3db750a9a771",
+  "project_source_sha256": {
+    "configs/stage3_simulator.yaml": "6e5c62760536ca8c4b885d891410acedd830a579298fe70dab1f3db750a9a771",
+    "environment/robotwin_runtime.patch": "645bfea96c847b72116ac1bf62993d765d2fba62c0c44737b04b229f519195fe",
+    "environment/stage3_requirements.txt": "11feb28f497bb7c044ed11b5bcef29ef389d483c80bd1d4835068098e8337d8f",
+    "scripts/run_stage3_simulator.py": "9fef7e554bc5da44fc007e2ea87bcb25b68c1fddc41049000b923726e0eb5e1d",
+    "scripts/run_stage3_workflow.py": "a283149d0a3c57f1fd85167b654bb22f23692b96962a26b6a1653235e73ea189",
+    "src/bwm_smoke/__init__.py": "92ebc0a66d78834e8c66d3eb33590be38a684d8678bb3ac803c87622ca184964",
+    "src/bwm_smoke/alignment.py": "f2e191082915b2a0d67bc7ca1756a7e28044106ba3ed79baa39e8f394cb8c47b",
+    "src/bwm_smoke/conversion.py": "62b873541544e13ab78965b776dbfd3cae2de1c26f1c25a6e2722825453ebcc1",
+    "src/bwm_smoke/history.py": "4f28ae9996139ec889474b953c310355b02deee3b3fb325e1b846be997ffad30",
+    "src/bwm_smoke/manifest.py": "0e90ae857a18c0c92b4e87461b9b71b5bc7f9b7daf90d8b0c16b25c56d0b3ae9",
+    "src/bwm_smoke/metrics.py": "f3c0fe11270461aec3a7e2eb3e05d41ab9017eed7abddf5e7bbdbf55eb86d7cb",
+    "src/bwm_smoke/robotwin_sidecar_adapter.py": "cca361aaeeaebb3d64b880434e61cde48389b7d5d76ea7186d017c00fdacbf89",
+    "src/bwm_smoke/rollout.py": "f0b911eeb5e54b69679062f022dab937bb45f3a9d148a523f392d02d02262064",
+    "src/bwm_smoke/runtime_profile.py": "e786ede23f7de981e4d92d2656d6e03bfde673df6ceaf97c49175663256dc560",
+    "src/bwm_smoke/simulator_sidecar.py": "46fc584c676b0b3b39371df6a9f8d169f2af65997b6af8551d2da8eabf513fc3",
+    "src/bwm_smoke/stage3_execution.py": "15d6ddbf18deef97a428d16e93738fb5d3af1807c17270fb29a50a7d7c7ac71c",
+    "src/bwm_smoke/stage3_reference.py": "344f45a7787472892451257b61548656ea97ff97abb76a89fed678000ffd4250",
+    "src/bwm_smoke/stage3_reproducibility.py": "02dd558585aafc7a6181866ae21adbf05f14d1666e83b11a11fb2269a9cac413",
+    "src/bwm_smoke/stage3_screening.py": "0ff8d1dfb8e10b9f227ac1009a697169463ac01a25ff05ba307401ffda8eca28"
+  },
+  "provenance": {
+    "asset_repository": "TianxingChen/RoboTwin2.0",
+    "asset_revision": "b5230d8b4c348769f0c2402b73c88852f093b011",
+    "curobo_archive_sha256": "702415790acf030aaf48c49f3381b8963d24b80bc4ab40d4a10808244ad5ee19",
+    "curobo_archive_size_bytes": 58897152,
+    "curobo_commit": "d64c4b005459db10c5dd867d8b30a87d5bda9bdb",
+    "curobo_compiled_extension_sha256": {
+      "geom_cu": "8ce76d453c4e85d864bcc461fab40cdde9094fb705ca9db97283f5f24f406f1b",
+      "kinematics_fused_cu": "b23558dc1fbdf372cfc4cdd7fc71fb1fef7db950937d346d246ac056865ca673",
+      "lbfgs_step_cu": "26654e66ec80c254dc3b88546a82c3b9ce53563cd665df6cc5a0bc4c9ab4baba",
+      "line_search_cu": "88bf3dfbce60012acc65c98f3310dd70a4cba45f09a3d089a8c9491ab95a16e5",
+      "tensor_step_cu": "595f93b632f3b9dfdfc4f0c292ddebd0894ed47bb812be4f4d3c76830e1305f4"
+    },
+    "curobo_tag": "v0.7.8",
+    "deliberately_omitted_assets": {
+      "background_texture.zip": {
+        "approximate_size_gb": 11,
+        "reason": "demo_clean_disables_background_randomisation"
+      }
+    },
+    "generated_embodiment_config_sha256": {
+      "aloha-agilex/curobo_left.yml": "8b94614bcf5a9f8be65be1127087c2d2f3e163a6ee0c7d16f6d246ac3e345b8f",
+      "aloha-agilex/curobo_right.yml": "4c003e7b3fce0408f9081eda56269c8c7bcdb771312b196a19c222d4d19807ea"
+    },
+    "gpu_environment": {
+      "compute_capability": "8.6",
+      "driver": "580.76.05",
+      "gpu": "NVIDIA GeForce RTX 3080 Ti",
+      "libnvidia_gpucomp_sha256": "eb8dcc13170b5ac2788a137f0d0839b1bd4a3ca73f8962e7e472d88792404a4b",
+      "libnvidia_gpucomp_size_bytes": 72257144,
+      "nvidia_driver_runfile_sha256": "9087b1b6faa84a91c9ad10601a67165849797f83563d2addaed73a7a81a4173f",
+      "nvidia_driver_runfile_size_bytes": 322857210,
+      "os": "Ubuntu 22.04.5 LTS",
+      "pip_freeze_pre_gate_sha256": "11a683cacaaa511a1bb10aa5db6e2458885dba7b65e4d1be6ca0d504dc71078c",
+      "python": "3.10.20",
+      "stage3_requirements_sha256": "11feb28f497bb7c044ed11b5bcef29ef389d483c80bd1d4835068098e8337d8f",
+      "system_cuda": "12.8",
+      "torch": "2.4.1+cu121",
+      "torch_cuda": "12.1",
+      "vulkan_icd_sha256": "1877c805c66d2b6161374b5d33a9c9a1d8444336e0a9bca0d6d2e826a3ae9dac"
+    },
+    "patched_runtime_file_sha256": {
+      "mplib/planner.py": "23c51d083ce1892e5fbd0e1473df432d1c33609e50bfac8bdf9e8bfcf6c2cf3c",
+      "sapien/wrapper/urdf_loader.py": "c29bce4ac34d37d5c60e9c1abf5b86b7406eedb3d944427023f33f4ae9dc3734"
+    },
+    "project_base_commit": "cbd69b5dce44d51bdacca5b697d128ab73a02848",
+    "project_branch": "feat/stage3-simulator-references",
+    "required_asset_archives": {
+      "embodiments.zip": {
+        "sha256": "6b87d7d55e106d8ff25917e0538eb1e177fc549280e8a742a8cec3cb9f953fc6",
+        "size_bytes": 219859313
+      },
+      "objects.zip": {
+        "sha256": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27",
+        "size_bytes": 3737778549
+      }
+    },
+    "robotwin_archive_sha256": "4f7d13fdd216dd5d2140e16ca9a155798d5aa2e4e500891f632203a3c7448260",
+    "robotwin_commit": "cffb78057724c6899fbae7b71ec4cfb249fbc225",
+    "robotwin_runtime_patch_sha256": "645bfea96c847b72116ac1bf62993d765d2fba62c0c44737b04b229f519195fe",
+    "xpolicylab_commit": "482367a7fc3a7c8acbd3dfd180913176d527c145"
+  },
+  "reference_count": 9,
+  "references": [
+    {
+      "branch": "A",
+      "candidate_id": "lift_00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "ffa1dfde017ca5c952d53125f1eb0e327532c666d173f3dccd530395db856939",
+        "commands.jsonl": "f5555caa1da268a58aa001dacb932998bdd9803ff528ef672ddc50e3d2bbc308",
+        "contacts.jsonl": "b6b2d8743232b6538f99df356f0cf5d8cc15ce90d4f79f532adc47dd4979087a",
+        "metadata.json": "da9bd7925924f345b0a11bf76b501e6dd3745605163eb14263a869bbe3146422",
+        "run_result.json": "05608e5cccf7020740840adc002890155ae71fe53ff66bcf6eb4a4b99ab60e1e",
+        "sidecar.hdf5": "b2073c2d254a8c0b1306fe9e3c3be89a38598c983c5337224ec54cc1b7686fab"
+      },
+      "history_rgb_sha256": [
+        "eef08d237f283ef8b319d5b3eb1f9cec4d5384a9f8ca76c448f7ca003246a0d5",
+        "a95e787b10bb5377d98baf809b70b2b42da7dd693765200f7b2058f3f4f860ac",
+        "29307a219614502f803983ba08f38b48f448450d3eba7b87d7265a801e24f2e3",
+        "0e79243575712488c79c9d148d0c956754c4ea19d72bee3eb39e648ccc925aaf",
+        "1b704bc72af4dc0a823dd771832ecaf7d39fe10189f1a74d39144824650cf953",
+        "762dbc3173501c1968ee1c1d77c1ae6a01d1417981ddcdd52b15c6624560a312",
+        "5e7a4ebf32f8888371d3f3049cca0b7af24e790535fa9589ad8a953408b061f3",
+        "e8e52c2e5d373894c4cddf0deee01b3e865dfac146518bc8ac60e622be6bee1f",
+        "f362802b311542ebdcb77b1c0e9c357a0d6d96d18ed4e314a4b0731e69e60b2d"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "344f30cc77784ab57aba8b3cf351aa740a49cc53744d0fcbfa10d9a649096abb",
+        "raw_eef14_sha256": "085167c51919d672a3c3decb6e79b07eff12b4c06d938cde760e481e72cbefb8"
+      },
+      "reference_id": "adjust_bottle_seed_000_lift_00_A",
+      "seed": 0,
+      "state_id": "adjust_bottle_seed_000_lift_00",
+      "t_delta_global": 152,
+      "task": "adjust_bottle",
+      "tb_global": 56,
+      "tc_global": 57,
+      "te_global": 188,
+      "window_start_global": 48
+    },
+    {
+      "branch": "A_prime",
+      "candidate_id": "lift_00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "ffa1dfde017ca5c952d53125f1eb0e327532c666d173f3dccd530395db856939",
+        "commands.jsonl": "44a206c897cddef002e8472528214cee9d0439b8dd51f3ad012d6b280ffb18d1",
+        "contacts.jsonl": "2adf0d8653371fe37cbd9339d43fa475e803a00ef0329606bfff35be5aca0cf1",
+        "metadata.json": "1f4c07b5a69882f0d643247a4dac8f2d43b54eb40078aba7cc83e01c7df3ab2f",
+        "run_result.json": "5ed87176db51fd28f2ceeab82fd333ded855dffb80dde599379450ef38d76a36",
+        "sidecar.hdf5": "cfa5f1fa466be1a195bca63fcdc15d2f797139b0e1ff5e66b2e3a75a127c7c6b"
+      },
+      "history_rgb_sha256": [
+        "eef08d237f283ef8b319d5b3eb1f9cec4d5384a9f8ca76c448f7ca003246a0d5",
+        "a95e787b10bb5377d98baf809b70b2b42da7dd693765200f7b2058f3f4f860ac",
+        "29307a219614502f803983ba08f38b48f448450d3eba7b87d7265a801e24f2e3",
+        "0e79243575712488c79c9d148d0c956754c4ea19d72bee3eb39e648ccc925aaf",
+        "1b704bc72af4dc0a823dd771832ecaf7d39fe10189f1a74d39144824650cf953",
+        "762dbc3173501c1968ee1c1d77c1ae6a01d1417981ddcdd52b15c6624560a312",
+        "5e7a4ebf32f8888371d3f3049cca0b7af24e790535fa9589ad8a953408b061f3",
+        "e8e52c2e5d373894c4cddf0deee01b3e865dfac146518bc8ac60e622be6bee1f",
+        "f362802b311542ebdcb77b1c0e9c357a0d6d96d18ed4e314a4b0731e69e60b2d"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "207f69a292c47bca2cf594a5fd884e38eb61ca9245997d376c416e791271eafb",
+        "raw_eef14_sha256": "37ce73038fc576d5627062c91cac0ff036cd9316b35ee020a038ae638e8ab140"
+      },
+      "reference_id": "adjust_bottle_seed_000_lift_00_A_prime",
+      "seed": 0,
+      "state_id": "adjust_bottle_seed_000_lift_00",
+      "t_delta_global": 152,
+      "task": "adjust_bottle",
+      "tb_global": 56,
+      "tc_global": 57,
+      "te_global": 188,
+      "window_start_global": 48
+    },
+    {
+      "branch": "A0",
+      "candidate_id": "lift_00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "ffa1dfde017ca5c952d53125f1eb0e327532c666d173f3dccd530395db856939",
+        "commands.jsonl": "2040406832518dfd4d2c07e29f4db18593ba3798ccb6bbbcd90e5845fd033722",
+        "contacts.jsonl": "6065cd530e018165d87b8c1631287e4eab345d7436475f34422f8eb7350ae299",
+        "metadata.json": "fc68e732ebfc466210b2b80dcd701ce0913fbecabc2a785fabfe175f71627763",
+        "run_result.json": "c7402cfd1d91e99ab6b2de2d8bf4e55c48155f2575f914aab4bf99a1bd832cdc",
+        "sidecar.hdf5": "58e919f108466304f484e67c865a923654037b42940f4b45f56b181b1a341b9f"
+      },
+      "history_rgb_sha256": [
+        "eef08d237f283ef8b319d5b3eb1f9cec4d5384a9f8ca76c448f7ca003246a0d5",
+        "a95e787b10bb5377d98baf809b70b2b42da7dd693765200f7b2058f3f4f860ac",
+        "29307a219614502f803983ba08f38b48f448450d3eba7b87d7265a801e24f2e3",
+        "0e79243575712488c79c9d148d0c956754c4ea19d72bee3eb39e648ccc925aaf",
+        "1b704bc72af4dc0a823dd771832ecaf7d39fe10189f1a74d39144824650cf953",
+        "762dbc3173501c1968ee1c1d77c1ae6a01d1417981ddcdd52b15c6624560a312",
+        "5e7a4ebf32f8888371d3f3049cca0b7af24e790535fa9589ad8a953408b061f3",
+        "e8e52c2e5d373894c4cddf0deee01b3e865dfac146518bc8ac60e622be6bee1f",
+        "f362802b311542ebdcb77b1c0e9c357a0d6d96d18ed4e314a4b0731e69e60b2d"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "1f3a40a22b303d87fa8747beac59ee8ba4d66d50804df06fe5c6b7ede20500f3",
+        "raw_eef14_sha256": "e2f2fad26050f85dccf7d566160d11179471cd5259bdd3ed9003994e614191e2"
+      },
+      "reference_id": "adjust_bottle_seed_000_lift_00_A0",
+      "seed": 0,
+      "state_id": "adjust_bottle_seed_000_lift_00",
+      "t_delta_global": 152,
+      "task": "adjust_bottle",
+      "tb_global": 56,
+      "tc_global": 57,
+      "te_global": 188,
+      "window_start_global": 48
+    },
+    {
+      "branch": "A",
+      "candidate_id": "contact_nearmiss_01",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "b4b372f63367381ffb2074ffcb5cc521c30db859c534f9ddc48e23c45b7754f9",
+        "contacts.jsonl": "4a41224654826b4b8f3a3dadb78b8ad15be148da51e32b24cc6e4d296ef104a4",
+        "metadata.json": "262b7ae33dd59249ba071148a24bdefcf9352546402fc6c579df299de5395c15",
+        "run_result.json": "d843ae68d8c30c0f9b4daf83f6281ed7859fb4fa457608cd95ae3536a71131ba",
+        "sidecar.hdf5": "bbe13d44f99e851aafcf43388f2762bd49243bc7c5271fecbddf231c6f89d784"
+      },
+      "history_rgb_sha256": [
+        "6522e4fc04c922ca7d635641c5556a2646ad95eaa274c73cf9306df87528c000",
+        "2ec18cc5211bb4367d33275bef95b1ced515939285eb3574445dc72f1e8a72c7",
+        "415283d86073dfe0d212c8af15daa5b6f0bca73cab83832010556275ddd2bb78",
+        "eced0ef58f6843cb02fdeb0adce68965314cbe10267ade3cee3f0e6eb4d38eef",
+        "6bc61feb443c854a305cf4def25bbae91e534476e416ec956b47cc0a288943b6",
+        "f58cb29cbdda390e616a46bb9f49e67860f3dc3cecd5723148977e0bc4c3311d",
+        "1e276112c7de56f7fc14f50985382cbc92dceccc52d0b17c316ef9b2dbb4a6ee",
+        "9733b7eba5c06dc91b6c9d7eb51c4ed865048de07f3c56ec1af886ca32066cb5",
+        "1ee7921db7f3061e33e21b9975f7e940a4bfe21cf02e2d2268ba93e0bbac83e2"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "437cb72110b2f945661527e9e5cc3ddc426875dc0a743da6e79672604c71cf68",
+        "raw_eef14_sha256": "484359d5dad3860e30d7b52892b948302b51f32d6a91b88c6efa336b89b81dfa"
+      },
+      "reference_id": "stack_blocks_two_seed_000_contact_nearmiss_01_A",
+      "seed": 0,
+      "state_id": "stack_blocks_two_seed_000_contact_nearmiss_01",
+      "t_delta_global": 144,
+      "task": "stack_blocks_two",
+      "tb_global": 58,
+      "tc_global": 59,
+      "te_global": 190,
+      "window_start_global": 50
+    },
+    {
+      "branch": "A_prime",
+      "candidate_id": "contact_nearmiss_01",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "88074fe2eae0f3ef360fc8b5bf4ed6e0200c618119305d54f0d1f8c888099879",
+        "contacts.jsonl": "94e63d2056f04b44d75a140ee06667de0d367ae36ee53fdebbc78539cebebda2",
+        "metadata.json": "2dcca89fbbc0f7aad93e1f8afe458d95fd3f1db42e19d738306980dca464a596",
+        "run_result.json": "3b63b6c261b99483925d715abe98c8bc8b69a1d2a28e6c6c31c30c81cfc3870d",
+        "sidecar.hdf5": "006bc1b30a8a6e15fe65fe0666764cdc2a4f6ff938e6164a3bed77458249c1f8"
+      },
+      "history_rgb_sha256": [
+        "6522e4fc04c922ca7d635641c5556a2646ad95eaa274c73cf9306df87528c000",
+        "2ec18cc5211bb4367d33275bef95b1ced515939285eb3574445dc72f1e8a72c7",
+        "415283d86073dfe0d212c8af15daa5b6f0bca73cab83832010556275ddd2bb78",
+        "eced0ef58f6843cb02fdeb0adce68965314cbe10267ade3cee3f0e6eb4d38eef",
+        "6bc61feb443c854a305cf4def25bbae91e534476e416ec956b47cc0a288943b6",
+        "f58cb29cbdda390e616a46bb9f49e67860f3dc3cecd5723148977e0bc4c3311d",
+        "1e276112c7de56f7fc14f50985382cbc92dceccc52d0b17c316ef9b2dbb4a6ee",
+        "9733b7eba5c06dc91b6c9d7eb51c4ed865048de07f3c56ec1af886ca32066cb5",
+        "1ee7921db7f3061e33e21b9975f7e940a4bfe21cf02e2d2268ba93e0bbac83e2"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "d21b800ce3868d46a7c432e99fb9f4a038ee7f69321ff9bb470e924ca724b58a",
+        "raw_eef14_sha256": "d4a594b5f02e0f5f18756be5fa32e31568aa39c395a3ceca9a06c6bd33d0ae28"
+      },
+      "reference_id": "stack_blocks_two_seed_000_contact_nearmiss_01_A_prime",
+      "seed": 0,
+      "state_id": "stack_blocks_two_seed_000_contact_nearmiss_01",
+      "t_delta_global": 144,
+      "task": "stack_blocks_two",
+      "tb_global": 58,
+      "tc_global": 59,
+      "te_global": 190,
+      "window_start_global": 50
+    },
+    {
+      "branch": "A0",
+      "candidate_id": "contact_nearmiss_01",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "ce8b26378215bcc9d5b5982a2da5f0a310d0c7cc44d5faf6ab8d30d70048904f",
+        "contacts.jsonl": "8d4f178600d63f28f0af0c64f6c64a72720587e25ca213546fc9db32262dfc69",
+        "metadata.json": "7d563045c8c0cdf37d4cf3aa512c3d81493b73d3dc5c1caea6f2510816c02109",
+        "run_result.json": "05681ce6d0fe9a551df0ea21d65400cd27f6801cd041fed2aa64aed8358840d8",
+        "sidecar.hdf5": "2c8be3d0a6adf5fa66e75634ed68bb4ba0173fba8de6104fc8d22bff541a8b77"
+      },
+      "history_rgb_sha256": [
+        "6522e4fc04c922ca7d635641c5556a2646ad95eaa274c73cf9306df87528c000",
+        "2ec18cc5211bb4367d33275bef95b1ced515939285eb3574445dc72f1e8a72c7",
+        "415283d86073dfe0d212c8af15daa5b6f0bca73cab83832010556275ddd2bb78",
+        "eced0ef58f6843cb02fdeb0adce68965314cbe10267ade3cee3f0e6eb4d38eef",
+        "6bc61feb443c854a305cf4def25bbae91e534476e416ec956b47cc0a288943b6",
+        "f58cb29cbdda390e616a46bb9f49e67860f3dc3cecd5723148977e0bc4c3311d",
+        "1e276112c7de56f7fc14f50985382cbc92dceccc52d0b17c316ef9b2dbb4a6ee",
+        "9733b7eba5c06dc91b6c9d7eb51c4ed865048de07f3c56ec1af886ca32066cb5",
+        "1ee7921db7f3061e33e21b9975f7e940a4bfe21cf02e2d2268ba93e0bbac83e2"
+      ],
+      "normalisation": {
+        "clipped_values": 0,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "68b3a1516b6135566e756b3bdd5f2f9971185d677a032d3b4671338b9d62e6ba",
+        "raw_eef14_sha256": "00fb79063cf7568db43123a3f417079e1ca923ad02ca814b28fcf57cc84e995d"
+      },
+      "reference_id": "stack_blocks_two_seed_000_contact_nearmiss_01_A0",
+      "seed": 0,
+      "state_id": "stack_blocks_two_seed_000_contact_nearmiss_01",
+      "t_delta_global": 144,
+      "task": "stack_blocks_two",
+      "tb_global": 58,
+      "tc_global": 59,
+      "te_global": 190,
+      "window_start_global": 50
+    },
+    {
+      "branch": "A",
+      "candidate_id": "direction_d08_p00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "5858e625f54a140c7a59750c9612fc692f8634ce48483421e1754fd9d9d34933",
+        "contacts.jsonl": "d932c7d0283b4316a68d57ae6be9dbe045045f93df084444664e2c43f02d49fb",
+        "metadata.json": "9f826024a5d7b4a1ced41d051775c8bc7ba1bade77d7f4e5f5be8a0ba4883364",
+        "run_result.json": "2270025b3616266ffab6cf0d2840df73e27d6e7722e71a2d3617557c5184a1d0",
+        "sidecar.hdf5": "94e624cb45c1f6bc56611cc4cf5e167c3d055eec25b3864f322fdaa9dd3583a6"
+      },
+      "history_rgb_sha256": [
+        "e2930a1248a401e372e80dc2828c0ccc7eaf1ab4acca9c6c9a190e3ad45c231c",
+        "e610f6adfb1f507aefa5b7327d7144fe0bc11a9d6d53c72618a362e17df2cee8",
+        "37e7e0eeb9369d0ce06193fa845d6f4243ca477616678d3a170aa29f924db58b",
+        "5dc27ab18d0e48264a2d5d1450348aa23dc4e5fbe00300086ba661aae4f08a25",
+        "c06e614a70e2b21f8aab8358c31589ac6d157818c367d3c45b3bd37a1bd67840",
+        "c88f5536bd22d38ca8148bb8b39af6205dd941fa01788d763ceb7d21d2cc2754",
+        "706ccb951be0e8ec5f7e51d9077aa5bcecbe01ef2d6a472b3d02c8f9b57eef20",
+        "c2106b8e909d42c4c9fde1371fe13205dd6830e8fb84543a2eb413d63a5c3002",
+        "14d28f73e876f0ec7fea055b6982798603155ec4d6f2887f8f43bbe4eef0aaea"
+      ],
+      "normalisation": {
+        "clipped_values": 88,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.624113475177305,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "1cad553ea248b8255078f3c39bdb63322fea5877c0df3b3fd0b2f51804b8369d",
+        "raw_eef14_sha256": "6ad1b02a20c539fec26801fb159d0301c056da89d62d833ab7be3032fb640bd1"
+      },
+      "reference_id": "move_can_pot_seed_000_direction_d08_p00_A",
+      "seed": 0,
+      "state_id": "move_can_pot_seed_000_direction_d08_p00",
+      "t_delta_global": 166,
+      "task": "move_can_pot",
+      "tb_global": 68,
+      "tc_global": 69,
+      "te_global": 200,
+      "window_start_global": 60
+    },
+    {
+      "branch": "A_prime",
+      "candidate_id": "direction_d08_p00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "fec87f7423626565662fcdc8c679175d80ba0307969f584d8b699a26624db8b1",
+        "contacts.jsonl": "51759a9d275ef79988434ff3fefbb07a787dc99cf88df54453d265e84f4dabe5",
+        "metadata.json": "fa4bf18dc99d738e789633fa448e807fdea65e7cef7af3015383e8edf03afafa",
+        "run_result.json": "bb2222e84c36dc79a1aa122c93ca4cf40306ff560c371c1f0b9096d3eae71699",
+        "sidecar.hdf5": "e74955ee9a6d53d72485bb0f8c401333594b691d397cd49bab707a853422dba3"
+      },
+      "history_rgb_sha256": [
+        "e2930a1248a401e372e80dc2828c0ccc7eaf1ab4acca9c6c9a190e3ad45c231c",
+        "e610f6adfb1f507aefa5b7327d7144fe0bc11a9d6d53c72618a362e17df2cee8",
+        "37e7e0eeb9369d0ce06193fa845d6f4243ca477616678d3a170aa29f924db58b",
+        "5dc27ab18d0e48264a2d5d1450348aa23dc4e5fbe00300086ba661aae4f08a25",
+        "c06e614a70e2b21f8aab8358c31589ac6d157818c367d3c45b3bd37a1bd67840",
+        "c88f5536bd22d38ca8148bb8b39af6205dd941fa01788d763ceb7d21d2cc2754",
+        "706ccb951be0e8ec5f7e51d9077aa5bcecbe01ef2d6a472b3d02c8f9b57eef20",
+        "c2106b8e909d42c4c9fde1371fe13205dd6830e8fb84543a2eb413d63a5c3002",
+        "14d28f73e876f0ec7fea055b6982798603155ec4d6f2887f8f43bbe4eef0aaea"
+      ],
+      "normalisation": {
+        "clipped_values": 88,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.624113475177305,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "71eb31659cad65c014c12fd07d9364b872e4fb05661399dbe586a2c8c2ae0da3",
+        "raw_eef14_sha256": "7e677dee970da4e0e0fe7cf205f87ad7ade4854231fd9a0fa1e64b5827ec16d3"
+      },
+      "reference_id": "move_can_pot_seed_000_direction_d08_p00_A_prime",
+      "seed": 0,
+      "state_id": "move_can_pot_seed_000_direction_d08_p00",
+      "t_delta_global": 166,
+      "task": "move_can_pot",
+      "tb_global": 68,
+      "tc_global": 69,
+      "te_global": 200,
+      "window_start_global": 60
+    },
+    {
+      "branch": "A0",
+      "candidate_id": "direction_d08_p00",
+      "effective_frames": 141,
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "93d1f5388368dc786ab5a198db6068db0263a9562619c31d949d9b57f6991ceb",
+        "contacts.jsonl": "9f8e50cca4eea94fbde9157bf5239c6287f17a8591309c7b6d020d2007d577bd",
+        "metadata.json": "12cc0da45f49809a6233661bbddab699fd185716242908bd967c74fe09f4371a",
+        "run_result.json": "12740d5d15315c101a2a811e44386c7b0bfb21dc4164e0b446528afb17a946e4",
+        "sidecar.hdf5": "193b46feb96df2608b643a4ccc52ede5acada9b2d4f71ce306e84777c2ec0f67"
+      },
+      "history_rgb_sha256": [
+        "e2930a1248a401e372e80dc2828c0ccc7eaf1ab4acca9c6c9a190e3ad45c231c",
+        "e610f6adfb1f507aefa5b7327d7144fe0bc11a9d6d53c72618a362e17df2cee8",
+        "37e7e0eeb9369d0ce06193fa845d6f4243ca477616678d3a170aa29f924db58b",
+        "5dc27ab18d0e48264a2d5d1450348aa23dc4e5fbe00300086ba661aae4f08a25",
+        "c06e614a70e2b21f8aab8358c31589ac6d157818c367d3c45b3bd37a1bd67840",
+        "c88f5536bd22d38ca8148bb8b39af6205dd941fa01788d763ceb7d21d2cc2754",
+        "706ccb951be0e8ec5f7e51d9077aa5bcecbe01ef2d6a472b3d02c8f9b57eef20",
+        "c2106b8e909d42c4c9fde1371fe13205dd6830e8fb84543a2eb413d63a5c3002",
+        "14d28f73e876f0ec7fea055b6982798603155ec4d6f2887f8f43bbe4eef0aaea"
+      ],
+      "normalisation": {
+        "clipped_values": 141,
+        "clipping_rate_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normalized_eef14_sha256": "7cff27e89bb05506e8c4ceaf84d473262c633fd9c51976a6a24bc14171004cf3",
+        "raw_eef14_sha256": "cbd3e9ff0b8b5ce3f78e52c21216e27926f797ee848acdda10c94ab1cb43853e"
+      },
+      "reference_id": "move_can_pot_seed_000_direction_d08_p00_A0",
+      "seed": 0,
+      "state_id": "move_can_pot_seed_000_direction_d08_p00",
+      "t_delta_global": 166,
+      "task": "move_can_pot",
+      "tb_global": 68,
+      "tc_global": 69,
+      "te_global": 200,
+      "window_start_global": 60
+    }
+  ],
+  "runtime_environment": {
+    "child_process": {
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_HOME": "/usr/local/cuda-12.8",
+      "CUROBO_USE_LRU_CACHE": "1",
+      "PYTHONHASHSEED": "0",
+      "TORCH_CUDA_ARCH_LIST": "8.6",
+      "VK_ICD_FILENAMES": "/etc/vulkan/icd.d/my_nvidia_icd.json",
+      "XDG_CACHE_HOME": "/root/autodl-tmp/stage3/cache",
+      "XDG_RUNTIME_DIR": "/root/autodl-tmp/stage3/xdg"
+    }
+  },
+  "status": "stage3_references_complete_waiting_stage4_approval"
+}
