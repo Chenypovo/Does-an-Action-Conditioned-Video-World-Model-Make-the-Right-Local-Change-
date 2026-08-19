@@ -66,7 +66,8 @@ gate passed five independent repeats for each task.
 
 [Accepted states](artifacts/smoke_test/stage3/accepted_states.json) ·
 [reproducibility gate](artifacts/smoke_test/stage3/reproducibility_gate.json) ·
-[reference manifest](artifacts/smoke_test/stage3/stage3_manifest.json)
+[reference manifest](artifacts/smoke_test/stage3/stage3_manifest.json) ·
+[reproduction](docs/stage3_reproduction.md)
 
 ## Stage 4 — custom RoboTwin-conditioned BWM outputs
 
