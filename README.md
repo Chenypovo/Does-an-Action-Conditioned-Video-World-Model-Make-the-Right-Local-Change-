@@ -103,7 +103,8 @@ reserved PyTorch GPU memory were 17.93 GiB and 22.40 GiB on an H800.
 [metrics](artifacts/smoke_test/stage4/metrics_report.json) ·
 [centroid tracks](artifacts/smoke_test/stage4/centroid_tracks.json) ·
 [execution manifest](artifacts/smoke_test/stage4/execution_manifest.json) ·
-[final manifest](artifacts/smoke_test/stage4/stage4_final_manifest.json)
+[final manifest](artifacts/smoke_test/stage4/stage4_final_manifest.json) ·
+[reproduction](docs/stage4_reproduction.md)
 
 ## Scope
 
