@@ -41,7 +41,8 @@ values and 6,104 normalised values. The gate passed all 122 real-data checks.
 No custom video was generated in this stage.
 
 [Summary](artifacts/smoke_test/conversion_validation/SUMMARY.md) ·
-[gate report](artifacts/smoke_test/conversion_validation/stage2_gate_report.json)
+[gate report](artifacts/smoke_test/conversion_validation/stage2_gate_report.json) ·
+[reproduction](docs/stage2_reproduction.md)
 
 ## Stage 3 — simulator references
 
