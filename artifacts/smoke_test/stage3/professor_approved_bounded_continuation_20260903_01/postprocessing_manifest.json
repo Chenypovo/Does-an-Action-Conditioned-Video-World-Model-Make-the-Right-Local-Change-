@@ -1,0 +1,451 @@
+{
+  "branches": {
+    "move_can_pot/A": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/actor_id_map.json",
+            "sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "size_bytes": 3716
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "9cd033e733b24490459376c81db46549547c211274913b5f91c86207d48c85b5",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/commands.jsonl",
+            "sha256": "9cd033e733b24490459376c81db46549547c211274913b5f91c86207d48c85b5",
+            "size_bytes": 716046
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "9b73a28d4cf8c074595aa38198dc0b2c38c1061f0a1b494580294226b8f05521",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/contacts.jsonl",
+            "sha256": "9b73a28d4cf8c074595aa38198dc0b2c38c1061f0a1b494580294226b8f05521",
+            "size_bytes": 47948553
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/gate.json",
+            "sha256": "9962af1cb377e6b4036451d1c2af57b620f4f2530d60ae4b3bb874625d34dc19",
+            "size_bytes": 158592
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/metadata.json",
+            "sha256": "ab14e75b6d875f71831f754f37c0d1ea35b0e6c1737f56683666c3fcb7ebd2ad",
+            "size_bytes": 6225
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "3d533bdff76fcc70844bac00e53cf85f3df2938d0f2a3a35ecb77dd39fbaac08",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/phase_provenance.json",
+            "sha256": "3d533bdff76fcc70844bac00e53cf85f3df2938d0f2a3a35ecb77dd39fbaac08",
+            "size_bytes": 4302
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A/sidecar.hdf5",
+            "sha256": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9",
+            "size_bytes": 26845503
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "e2e51fa1e9d03f320adbf4cf71505c45687b3ce83ea7b0fc039e18a2260f00f2",
+        "source_sidecar_sha256": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9"
+      },
+      "source_gate_passed": false,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A",
+      "trajectory_csv_sha256": "0e0f217d1dd2f3b1b15285590549241c33510a2024569081aefec5ed4552d6f8",
+      "trajectory_json_sha256": "2bc04249d1ae0b9e6107b04e8b37746adf3ceef2f7a31a5c95a440878a6a54d5"
+    },
+    "move_can_pot/A0": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/actor_id_map.json",
+            "sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "size_bytes": 3716
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "b873e869fb3ccb527538f5c106adfae1a57337fc358bae72dfc32593cfe7b1b8",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/commands.jsonl",
+            "sha256": "b873e869fb3ccb527538f5c106adfae1a57337fc358bae72dfc32593cfe7b1b8",
+            "size_bytes": 907803
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "cba70553da043e09cd1b54269424c2871f0ae73df05d323759151c2ea8349f07",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/contacts.jsonl",
+            "sha256": "cba70553da043e09cd1b54269424c2871f0ae73df05d323759151c2ea8349f07",
+            "size_bytes": 57644389
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/gate.json",
+            "sha256": "4b53a06345a6f2048b6f10c7836b64260ed8d259928d661465df2c612c09f289",
+            "size_bytes": 172589
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/metadata.json",
+            "sha256": "3b9643dd4a97eaa9714a7cb3778ecd186d2720073996edc1a0b53faaefe6adf0",
+            "size_bytes": 6158
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "ae5991a97f0c660d904ec65dc1183eb0b5192c8beb295f5da352c6044a6829bd",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/phase_provenance.json",
+            "sha256": "ae5991a97f0c660d904ec65dc1183eb0b5192c8beb295f5da352c6044a6829bd",
+            "size_bytes": 4308
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0/sidecar.hdf5",
+            "sha256": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f",
+            "size_bytes": 35234488
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "8cddf1d70431be6f0a147b3da654300a1e5cf28a20dbb65ca809a4a86ef59b89",
+        "source_sidecar_sha256": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f"
+      },
+      "source_gate_passed": true,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0",
+      "trajectory_csv_sha256": "4b228ce5c9fdc95cbc51fbd386654dfae4c81a6e86fb19f67d3b4dddc24ad7c0",
+      "trajectory_json_sha256": "95c7964a148da948078a010f45da9fd517172242bd73902f42985668c34defe1"
+    },
+    "move_can_pot/A_prime": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/actor_id_map.json",
+            "sha256": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+            "size_bytes": 3716
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "98fb4311ab50e48e745b6e2a3443da7466279f9e52d130c98eb243f94599fe16",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/commands.jsonl",
+            "sha256": "98fb4311ab50e48e745b6e2a3443da7466279f9e52d130c98eb243f94599fe16",
+            "size_bytes": 713348
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "2c2f5e3bc20cfd417819329c19fc8e4236eb4816cc02dc236c4ab75a22272add",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/contacts.jsonl",
+            "sha256": "2c2f5e3bc20cfd417819329c19fc8e4236eb4816cc02dc236c4ab75a22272add",
+            "size_bytes": 57672072
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/gate.json",
+            "sha256": "3ec0b29700d87c0220d924154f221f916557128173ddc62ec2c82ef98716d3ac",
+            "size_bytes": 172683
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/metadata.json",
+            "sha256": "ed48d5b2b656449bdf933904f1f466f19c3726f891868700f8ff6b1308ada58b",
+            "size_bytes": 6238
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "20846e7764484a56315963c41a41597d878fbbbaabd866369b9e1545e6efb074",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/phase_provenance.json",
+            "sha256": "20846e7764484a56315963c41a41597d878fbbbaabd866369b9e1545e6efb074",
+            "size_bytes": 4332
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime/sidecar.hdf5",
+            "sha256": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180",
+            "size_bytes": 35622994
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "2296d6b0412294e9e88eae52029cfb0332e938a92fe45c9b7bfc4af90f27185c",
+        "source_sidecar_sha256": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180"
+      },
+      "source_gate_passed": true,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime",
+      "trajectory_csv_sha256": "63eac4efef24f29e320334f73ca823b985e08402b9f5e61ea2911f5dc7c4a615",
+      "trajectory_json_sha256": "a3c08adbff4a93d6c0c78ad780e5563dbde4b779461b27f75d825d88cbe3d3b3"
+    },
+    "stack_blocks_two/A": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/actor_id_map.json",
+            "sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "size_bytes": 3571
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "3eb0ac0fce786a854a7e7d3105257fe7f261362f89296e194b83c52a31cdb68c",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/commands.jsonl",
+            "sha256": "3eb0ac0fce786a854a7e7d3105257fe7f261362f89296e194b83c52a31cdb68c",
+            "size_bytes": 1015627
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "7786e6287c9321e5a684aafab0fd5c442ee715a3c7fee9338664f6fffbb117b9",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/contacts.jsonl",
+            "sha256": "7786e6287c9321e5a684aafab0fd5c442ee715a3c7fee9338664f6fffbb117b9",
+            "size_bytes": 50194215
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": "0e1f0fd2427190ecb824ef217b2d7bd140daaea4902c52b03dfe59fcf62255e0",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/gate.json",
+            "sha256": "0e1f0fd2427190ecb824ef217b2d7bd140daaea4902c52b03dfe59fcf62255e0",
+            "size_bytes": 175937
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/metadata.json",
+            "sha256": "b4c5b25dce37ea165dd1e478e86604077761bd685adec625a17932c33b8f82d3",
+            "size_bytes": 6729
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "deb6e1911d16a61130a3bec34af002abd26ffc90c62cc7a68ed906e59453e402",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/phase_provenance.json",
+            "sha256": "deb6e1911d16a61130a3bec34af002abd26ffc90c62cc7a68ed906e59453e402",
+            "size_bytes": 6357
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A/sidecar.hdf5",
+            "sha256": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63",
+            "size_bytes": 33472236
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "5f0b6b3abf70658be0947673fc5d44e4a2a4d0fd79138fc3f2b15e2584b6efb9",
+        "source_sidecar_sha256": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63"
+      },
+      "source_gate_passed": false,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A",
+      "trajectory_csv_sha256": "18480198baef83019bd833c0c0060aa380ca29af13d670806e83b8478eb85077",
+      "trajectory_json_sha256": "69122b98bb051cfe6e7ebc7f4599f439d949985ee8a7ba12d47039a48f1bd302"
+    },
+    "stack_blocks_two/A0": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/actor_id_map.json",
+            "sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "size_bytes": 3571
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "345e41de18b8513308033f5444950628156b3eb29ba9fde538f78a0dbfd2fee6",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/commands.jsonl",
+            "sha256": "345e41de18b8513308033f5444950628156b3eb29ba9fde538f78a0dbfd2fee6",
+            "size_bytes": 1211156
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "c69cda5464eff80d912bb3c8c6e97917635e1d83fbc4f5189629caaaa7a25537",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/contacts.jsonl",
+            "sha256": "c69cda5464eff80d912bb3c8c6e97917635e1d83fbc4f5189629caaaa7a25537",
+            "size_bytes": 46836943
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": "5d1369cbadabae534831c96938be468de09a246614f1df3a1e6e397bcece1a3e",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/gate.json",
+            "sha256": "5d1369cbadabae534831c96938be468de09a246614f1df3a1e6e397bcece1a3e",
+            "size_bytes": 174745
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/metadata.json",
+            "sha256": "1f6b9a2ae83608e301876b4ffa1d94f06a0afa103a99f24a86e3a42326d2c4af",
+            "size_bytes": 6642
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "5fbb3f13b50ab1bf3969d8952da650f6201d95a61239dc32447eb4b026c2578a",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/phase_provenance.json",
+            "sha256": "5fbb3f13b50ab1bf3969d8952da650f6201d95a61239dc32447eb4b026c2578a",
+            "size_bytes": 6261
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0/sidecar.hdf5",
+            "sha256": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d",
+            "size_bytes": 30648486
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "85c5736714597b2f4285774b865dd535a06b1c045c5e8749158cc5e6b043cd2c",
+        "source_sidecar_sha256": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d"
+      },
+      "source_gate_passed": true,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0",
+      "trajectory_csv_sha256": "e321145435afbaa6760bff352cbc3105a4659d997e54c391af4c2e6635010fb4",
+      "trajectory_json_sha256": "76a2750f17c834a68baa901aba10efe8494c3c30df11b0408e86c063db642e79"
+    },
+    "stack_blocks_two/A_prime": {
+      "available": true,
+      "input_hash_audit": {
+        "files": {
+          "actor_id_map.json": {
+            "exists": true,
+            "metadata_expected_sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/actor_id_map.json",
+            "sha256": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+            "size_bytes": 3571
+          },
+          "commands.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "908a92d0acf2be3d96d33c2f13bd078cc4813d8e2898224907b373a4bd40d505",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/commands.jsonl",
+            "sha256": "908a92d0acf2be3d96d33c2f13bd078cc4813d8e2898224907b373a4bd40d505",
+            "size_bytes": 1021648
+          },
+          "contacts.jsonl": {
+            "exists": true,
+            "metadata_expected_sha256": "cbfd93f569ce0dd5cc36e0f3c2c02e399a9501d0075ee3aff101c5abe0aaddfd",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/contacts.jsonl",
+            "sha256": "cbfd93f569ce0dd5cc36e0f3c2c02e399a9501d0075ee3aff101c5abe0aaddfd",
+            "size_bytes": 48524395
+          },
+          "gate.json": {
+            "exists": true,
+            "metadata_expected_sha256": "bd61e015e54507c0836fb8e3cdf7322ca35180b453a381d49192cf1fcc4417e7",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/gate.json",
+            "sha256": "bd61e015e54507c0836fb8e3cdf7322ca35180b453a381d49192cf1fcc4417e7",
+            "size_bytes": 175346
+          },
+          "metadata.json": {
+            "exists": true,
+            "metadata_expected_sha256": null,
+            "metadata_hash_match": null,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/metadata.json",
+            "sha256": "21fec93b672a869d57aa329e0c047bc8ee4fa7abc8e7cce793b6417c63751a12",
+            "size_bytes": 6665
+          },
+          "phase_provenance.json": {
+            "exists": true,
+            "metadata_expected_sha256": "5b0938003af5b001d5359b05b8f4d05ed0461c8fe51e57636f322281aa499619",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/phase_provenance.json",
+            "sha256": "5b0938003af5b001d5359b05b8f4d05ed0461c8fe51e57636f322281aa499619",
+            "size_bytes": 6315
+          },
+          "sidecar.hdf5": {
+            "exists": true,
+            "metadata_expected_sha256": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd",
+            "metadata_hash_match": true,
+            "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime/sidecar.hdf5",
+            "sha256": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd",
+            "size_bytes": 33126954
+          }
+        },
+        "passed": true
+      },
+      "overlays": {
+        "frame_count": 141,
+        "overlay_manifest_sha256": "94880e9bd68c62c685c0805d77e7dc9a50e366a7ee4b0586e1b29c93cc4362d6",
+        "source_sidecar_sha256": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd"
+      },
+      "source_gate_passed": true,
+      "source_reference": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime",
+      "trajectory_csv_sha256": "96f561df4fbadac89a21a695f12898a60ac59bcfdf2b3920275967d70baba4ae",
+      "trajectory_json_sha256": "407f0cafb4e903314e1705d8dec7b3593c07454387154aaddef76714acd83020"
+    }
+  },
+  "bwm_used": false,
+  "classification": "cpu_only_postprocessing_repair",
+  "frozen_postprocessor_sha256": "0c60e906ccc6f63593fdb6ff6aa70babfc7254f17c8ba80ca7ad87232736d81b",
+  "gpu_used": false,
+  "input_artifact": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+  "input_artifact_modified": false,
+  "sam2_used": false,
+  "simulator_frames_regenerated": 0,
+  "stage4_used": false
+}

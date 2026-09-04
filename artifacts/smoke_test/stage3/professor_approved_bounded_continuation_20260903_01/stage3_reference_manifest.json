@@ -1,0 +1,144 @@
+{
+  "protocol": "professor_approved_bounded_continuation_v1_20260903",
+  "references": [
+    {
+      "branch": "A",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "3eb0ac0fce786a854a7e7d3105257fe7f261362f89296e194b83c52a31cdb68c",
+        "contacts.jsonl": "7786e6287c9321e5a684aafab0fd5c442ee715a3c7fee9338664f6fffbb117b9",
+        "gate.json": "0e1f0fd2427190ecb824ef217b2d7bd140daaea4902c52b03dfe59fcf62255e0",
+        "gripper_drive_target_anchor.json": "d80301b5e39cde9d9553901913d618d6f6049a3a907cd3e22c508d522b803446",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "8f5218efec8703a23a5b105b45cecca4c693806abe3ab505e763d35af1e44e6f",
+        "metadata.json": "b4c5b25dce37ea165dd1e478e86604077761bd685adec625a17932c33b8f82d3",
+        "phase_provenance.json": "deb6e1911d16a61130a3bec34af002abd26ffc90c62cc7a68ed906e59453e402",
+        "sidecar.hdf5": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63"
+      },
+      "generated": true,
+      "origin": "immutable_prior_scientific_fail",
+      "passed": false,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A",
+      "reasons": [
+        "active_gripper_drift:0.01069981266151776",
+        "relative_pose_retention:target_eef_relative_rotation_drift_rad:0.047362990118469166"
+      ],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A_prime",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "908a92d0acf2be3d96d33c2f13bd078cc4813d8e2898224907b373a4bd40d505",
+        "contacts.jsonl": "cbfd93f569ce0dd5cc36e0f3c2c02e399a9501d0075ee3aff101c5abe0aaddfd",
+        "gate.json": "bd61e015e54507c0836fb8e3cdf7322ca35180b453a381d49192cf1fcc4417e7",
+        "gripper_drive_target_anchor.json": "14440752977597ca073b9ce5191435deb3359bdd865e45c78f4d719bf3e72a44",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "f51a21e99dba6c3036a9182d845a0556545acf465fdc50223d306505e3f8ed8e",
+        "metadata.json": "21fec93b672a869d57aa329e0c047bc8ee4fa7abc8e7cce793b6417c63751a12",
+        "phase_provenance.json": "5b0938003af5b001d5359b05b8f4d05ed0461c8fe51e57636f322281aa499619",
+        "run_result.json": "e11ac05b1bdf6f8e5d7651910eab846cc14273de9586ff5cd02cfcb7c62f9d19",
+        "sidecar.hdf5": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime",
+      "reasons": [],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A0",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "345e41de18b8513308033f5444950628156b3eb29ba9fde538f78a0dbfd2fee6",
+        "contacts.jsonl": "c69cda5464eff80d912bb3c8c6e97917635e1d83fbc4f5189629caaaa7a25537",
+        "gate.json": "5d1369cbadabae534831c96938be468de09a246614f1df3a1e6e397bcece1a3e",
+        "gripper_drive_target_anchor.json": "14440752977597ca073b9ce5191435deb3359bdd865e45c78f4d719bf3e72a44",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "6a4ef2522944a72d47471d915a68c949a3b1edc8983cbab7c471958dba5e166e",
+        "metadata.json": "1f6b9a2ae83608e301876b4ffa1d94f06a0afa103a99f24a86e3a42326d2c4af",
+        "phase_provenance.json": "5fbb3f13b50ab1bf3969d8952da650f6201d95a61239dc32447eb4b026c2578a",
+        "run_result.json": "81428cee49e52fb2c54b0e73d2675ca4441fa1697eb515313adc42b5cb4fc081",
+        "sidecar.hdf5": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0",
+      "reasons": [],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "9cd033e733b24490459376c81db46549547c211274913b5f91c86207d48c85b5",
+        "contacts.jsonl": "9b73a28d4cf8c074595aa38198dc0b2c38c1061f0a1b494580294226b8f05521",
+        "gate.json": "9962af1cb377e6b4036451d1c2af57b620f4f2530d60ae4b3bb874625d34dc19",
+        "metadata.json": "ab14e75b6d875f71831f754f37c0d1ea35b0e6c1737f56683666c3fcb7ebd2ad",
+        "phase_provenance.json": "3d533bdff76fcc70844bac00e53cf85f3df2938d0f2a3a35ecb77dd39fbaac08",
+        "run_result.json": "c81807161cc85c20174cefbccdaeb4b550ccc9e990c84cf97bc1c62bcec25075",
+        "sidecar.hdf5": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": false,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A",
+      "reasons": [
+        "target_mask_empty_frames:[20, 21, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140]",
+        "move_can_pot_target_mask_border_touch_frames:[18, 19, 22, 23]",
+        "target_workspace_axis_0",
+        "target_workspace_axis_1",
+        "target_workspace_axis_2",
+        "penetration_m:0.09952708333730698",
+        "unexpected_target_contacts:['link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_0:105_sauce-can:16', 'link_0:105_sauce-can:16', 'link_0:105_sauce-can:16', '105_sauce-can:table:18', '105_sauce-can:table:18']",
+        "active_gripper_drift:0.7298859682950107",
+        "move_direction_error_degrees:83.42169403516552",
+        "move_unexpected_can_pot_contact"
+      ],
+      "task": "move_can_pot"
+    },
+    {
+      "branch": "A_prime",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "98fb4311ab50e48e745b6e2a3443da7466279f9e52d130c98eb243f94599fe16",
+        "contacts.jsonl": "2c2f5e3bc20cfd417819329c19fc8e4236eb4816cc02dc236c4ab75a22272add",
+        "gate.json": "3ec0b29700d87c0220d924154f221f916557128173ddc62ec2c82ef98716d3ac",
+        "metadata.json": "ed48d5b2b656449bdf933904f1f466f19c3726f891868700f8ff6b1308ada58b",
+        "phase_provenance.json": "20846e7764484a56315963c41a41597d878fbbbaabd866369b9e1545e6efb074",
+        "run_result.json": "95e7bad18120446c7873e6ae1bfb8c0d3d56385f094ec3da788a176c4aacba11",
+        "sidecar.hdf5": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime",
+      "reasons": [],
+      "task": "move_can_pot"
+    },
+    {
+      "branch": "A0",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "b873e869fb3ccb527538f5c106adfae1a57337fc358bae72dfc32593cfe7b1b8",
+        "contacts.jsonl": "cba70553da043e09cd1b54269424c2871f0ae73df05d323759151c2ea8349f07",
+        "gate.json": "4b53a06345a6f2048b6f10c7836b64260ed8d259928d661465df2c612c09f289",
+        "metadata.json": "3b9643dd4a97eaa9714a7cb3778ecd186d2720073996edc1a0b53faaefe6adf0",
+        "phase_provenance.json": "ae5991a97f0c660d904ec65dc1183eb0b5192c8beb295f5da352c6044a6829bd",
+        "run_result.json": "ba7231e336f5eb52e117234ea250b7254d887cc3ac146c79e44005044a772496",
+        "sidecar.hdf5": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0",
+      "reasons": [],
+      "task": "move_can_pot"
+    }
+  ],
+  "stack_A_immutable_scientific_fail": true,
+  "stage4_authorised": false,
+  "valid_reference_count": 4
+}
