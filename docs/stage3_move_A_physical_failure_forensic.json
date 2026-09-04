@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0.0",
+  "audit": {
+    "name": "stage3_move_A_physical_failure_forensic",
+    "mode": "cpu_only_read_only",
+    "simulator_executions": 0,
+    "gpu_workloads": 0,
+    "branch_reruns": 0,
+    "immutable_status": {
+      "move_can_pot_A": "Scientific FAIL",
+      "stage3_result": "4/6 valid references",
+      "changed_by_this_audit": false
+    }
+  },
+  "authoritative_sources": {
+    "remote_artifact_root": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+    "remote_diagnostics_root": "/root/autodl-tmp/stage3/diagnostics/stage3_bounded_continuation_20260903_01",
+    "manifest_audit": {
+      "artifact_entries_verified": "204/204",
+      "diagnostic_entries_verified": "883/883",
+      "artifact_SHA256SUMS": "fab1676b7f9bb3b572ff51b30e3ffe86ffa74eccee66957a66f051b91ee2830d",
+      "postprocessing_manifest": "dd7c1c27a165ee74f855bcdeb01b38765178fd00a0a581a73a6b71bb0e028ea8",
+      "diagnostics_SHA256SUMS": "731dc0a6edf46af312cc9a970cd1fe5cdbef3827d7f4007c99c1c8ba1de225a7"
+    },
+    "move_A": {
+      "reference_path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A",
+      "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+      "commands.jsonl": "9cd033e733b24490459376c81db46549547c211274913b5f91c86207d48c85b5",
+      "contacts.jsonl": "9b73a28d4cf8c074595aa38198dc0b2c38c1061f0a1b494580294226b8f05521",
+      "gate.json": "9962af1cb377e6b4036451d1c2af57b620f4f2530d60ae4b3bb874625d34dc19",
+      "metadata.json": "ab14e75b6d875f71831f754f37c0d1ea35b0e6c1737f56683666c3fcb7ebd2ad",
+      "phase_provenance.json": "3d533bdff76fcc70844bac00e53cf85f3df2938d0f2a3a35ecb77dd39fbaac08",
+      "sidecar.hdf5": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9",
+      "raw_suffix_sidecar.hdf5": "9b36f6897809d7d01c914855ea21179d081f0411af2e083877e63ff92db9aef6",
+      "raw_suffix_commands.jsonl": "7f153c04d7e0625ab65814b20a495a63166c8e8e0eb62cae8a0297682677538d",
+      "raw_suffix_contacts.jsonl": "b1c777fad07c7f7619d656a545bf95ec2f4130bec0b3e3024a04933843fc8bda",
+      "approved_standard_endpoint_plan.json": "eacbed9a8a47217500a8fd8b18385b84ae274b6dbcf56fb5cfd8abdb75cdc474",
+      "derived_per_frame_trajectories.json": "2bc04249d1ae0b9e6107b04e8b37746adf3ceef2f7a31a5c95a440878a6a54d5"
+    },
+    "move_A_prime": {
+      "reference_path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime",
+      "gate.json": "3ec0b29700d87c0220d924154f221f916557128173ddc62ec2c82ef98716d3ac",
+      "metadata.json": "ed48d5b2b656449bdf933904f1f466f19c3726f891868700f8ff6b1308ada58b",
+      "sidecar.hdf5": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180",
+      "approved_standard_endpoint_plan.json": "1ef95a0e8900dc04a2607ddcd6c21b122db8bc1a78b5c539a7c5c8587b0b974c",
+      "derived_per_frame_trajectories.json": "a3c08adbff4a93d6c0c78ad780e5563dbde4b779461b27f75d825d88cbe3d3b3"
+    },
+    "move_A0": {
+      "reference_path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0",
+      "sidecar.hdf5": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f",
+      "derived_per_frame_trajectories.json": "95c7964a148da948078a010f45da9fd517172242bd73902f42985668c34defe1"
+    }
+  },
+  "actor_identity": {
+    "can": {
+      "logical_name": "can",
+      "simulator_name": "105_sauce-can",
+      "actor_id": 69,
+      "sidecar_actor_index": 0
+    },
+    "pot": {
+      "base_actor_id": 66,
+      "link_1_actor_id": 67,
+      "link_0_actor_id": 68
+    },
+    "checks": {
+      "sidecar_actor_index_0_byte_matches_gate_target_pose": true,
+      "raw_mask_can_id": 69,
+      "quaternion_norm_range": [
+        0.9999999216,
+        1.0000002194
+      ]
+    }
+  },
+  "direction_audit": {
+    "definition": "A is the world-xy unit vector from the can centre to the pot centre at local frame 8; A_prime is its +90 degree perpendicular. The stored 0/90 degree labels are relative to this geometry-derived axis, not the world +x axis.",
+    "common_start_active_eef_xyz_m": [
+      0.16454942524433136,
+      0.010886626318097115,
+      1.0458078384399414
+    ],
+    "can_start_xyz_m": [
+      0.13751356303691864,
+      0.03757239133119583,
+      0.8413615226745605
+    ],
+    "pot_start_xyz_m": [
+      -4.6437e-7,
+      1.0856e-9,
+      0.7949020863
+    ],
+    "move_A": {
+      "intended_requested_delta_xy_m": [
+        -0.07717132997915516,
+        -0.021085204036203887
+      ],
+      "intended_unit_xy": [
+        -0.9646416247394395,
+        -0.2635650504525486
+      ],
+      "intended_world_xy_angle_degrees": -164.71829471364214,
+      "planned_endpoint_xyz_m": [
+        0.0873780952651762,
+        -0.010198577718106772,
+        1.0458078384399414
+      ],
+      "planned_path_availability": "Only the endpoint plan and applied joint-target command sequence were saved; a per-frame planned Cartesian FK trace is unavailable.",
+      "realised_completion_local_frame": 24,
+      "realised_completion_delta_xyz_m": [
+        -0.07529714703559875,
+        -0.02109749149531126,
+        0.0008512735366821289
+      ],
+      "realised_completion_unit_xy": [
+        -0.9629165554,
+        -0.2697993834
+      ],
+      "realised_completion_world_xy_angle_degrees": -164.3476706547783,
+      "completion_direction_error_degrees": 0.37062405886384,
+      "realised_terminal_delta_xyz_m": [
+        -0.07698662579059601,
+        -0.021006365306675434,
+        0.00003921985626220703
+      ],
+      "realised_terminal_world_xy_angle_degrees": -164.73794557998866,
+      "terminal_endpoint_translation_error_m": 0.00020462008618457307,
+      "conclusion": "The active EEF moved in the intended/planned A direction. The stored 83.421694 degree direction failure belongs to the ejected can trajectory, not to the EEF planner."
+    },
+    "move_A_prime": {
+      "intended_requested_delta_xy_m": [
+        0.021085204036203887,
+        -0.07717132997915516
+      ],
+      "intended_world_xy_angle_degrees": -74.71829471364214,
+      "realised_completion_local_frame": 34,
+      "realised_completion_delta_xyz_m": [
+        0.02288883924484253,
+        -0.07587931491434574,
+        -0.0009086132049560547
+      ],
+      "realised_completion_world_xy_angle_degrees": -73.214171096868,
+      "realised_terminal_delta_xyz_m": [
+        0.02120727300643921,
+        -0.07712298817932606,
+        -0.00005459785461425781
+      ],
+      "realised_terminal_world_xy_angle_degrees": -74.62481844489773,
+      "terminal_target_transport_xy_m": 0.08004990171423196
+    }
+  },
+  "first_failure_and_timeline": [
+    {
+      "local_frame": 13,
+      "physics_step": 108,
+      "simulator_time_seconds": 0.432,
+      "event": "first active-gripper readback drift above 0.01",
+      "move_A_value": 0.011477077549154058,
+      "move_A_prime_value": 0.002625584602355957,
+      "interpretation": "earliest hard-gate warning, while the can is still retained and there is no nonzero can-pot impulse"
+    },
+    {
+      "local_frame": 14,
+      "contact_physics_step": 120,
+      "simulator_time_seconds": 0.468,
+      "event": "first can-pot broad/contact manifold record",
+      "pair": "pot link_1 actor 67 vs can actor 69",
+      "minimum_separation_m": 0.017199555411934853,
+      "impulse_norm": 0.0,
+      "interpretation": "proximity/manifold only; not yet a physical collision"
+    },
+    {
+      "local_frame": 15,
+      "contact_physics_step": 129,
+      "simulator_time_seconds": 0.5,
+      "event": "can approaches pot",
+      "pair": "pot link_0 actor 68 vs can actor 69",
+      "minimum_separation_m": 0.013545118272304535,
+      "impulse_norm": 0.0
+    },
+    {
+      "local_frame": 16,
+      "sidecar_physics_step": 133,
+      "contact_physics_step": 135,
+      "simulator_time_seconds": 0.532,
+      "event": "first decisive abnormal collision and first penetration above the frozen 0.005 m gate",
+      "pair": "pot link_0 actor 68 vs can actor 69",
+      "minimum_separation_m": -0.09952708333730698,
+      "penetration_m": 0.09952708333730698,
+      "contact_point_world_xyz_m": [
+        0.06534171849489212,
+        0.03421330824494362,
+        0.9274115562438965
+      ],
+      "can_pot_impulse_norm": 6.167746544430002,
+      "can_active_gripper_impulse_norm": 0.6308065099071455,
+      "move_A_prime_can_pot_impulse_norm": 0.0
+    },
+    {
+      "local_frame": 17,
+      "physics_step": 142,
+      "simulator_time_seconds": 0.568,
+      "event": "grasp/retention failure begins",
+      "single_sample_can_step_m": 0.143107,
+      "target_active_eef_relative_translation_drift_m": 0.14543566122254054,
+      "residual_can_gripper_impulse_norm": 0.13433288118436296,
+      "interpretation": "the can has detached dynamically, although a residual finger contact still exists during this sampled frame"
+    },
+    {
+      "local_frame": 18,
+      "physics_step": 150,
+      "simulator_time_seconds": 0.6,
+      "event": "first sampled frame with no can-gripper contact; first mask border touch; first can-table impulse",
+      "active_gripper_readback_drift": 0.13269084421071142,
+      "mask_area_px": 11977
+    },
+    {
+      "local_frame": 19,
+      "physics_step": 158,
+      "simulator_time_seconds": 0.632,
+      "event": "largest one-sample can displacement",
+      "single_sample_can_step_m": 0.22731062732249366,
+      "mask_area_px": 3382,
+      "mask_border_touch": true
+    },
+    {
+      "local_frame": 20,
+      "physics_step": 167,
+      "simulator_time_seconds": 0.668,
+      "event": "first empty can mask",
+      "active_gripper_readback_drift": 0.35438473251732916
+    },
+    {
+      "local_frame": 22,
+      "physics_step": 183,
+      "simulator_time_seconds": 0.732,
+      "event": "can briefly re-enters as a small border-truncated mask",
+      "mask_area_px": 409,
+      "mask_border_touch": true
+    },
+    {
+      "local_frame": 25,
+      "physics_step": 208,
+      "simulator_time_seconds": 0.832,
+      "event": "terminal hold starts and can mask becomes permanently empty through frame 140"
+    },
+    {
+      "local_frame": 28,
+      "physics_step": 233,
+      "simulator_time_seconds": 0.932,
+      "event": "maximum active-gripper readback drift reached and then persists",
+      "baseline_gripper_readback": 0.9117041501131925,
+      "realised_gripper_readback": 0.18181818181818182,
+      "drift": 0.7298859682950107
+    },
+    {
+      "local_frame": 140,
+      "physics_step": 1167,
+      "simulator_time_seconds": 4.668,
+      "event": "terminal reference frame",
+      "can_world_xyz_m": [
+        0.9304720759391785,
+        -5.142379283905029,
+        0.1908169984817505
+      ],
+      "can_planar_transport_m": 5.240294129241863,
+      "can_3d_transport_m": 5.280519930738259,
+      "target_active_eef_relative_translation_drift_m": 5.272075536560562
+    }
+  ],
+  "transport_5p240294_audit": {
+    "metric_definition": "Euclidean norm of the can actor world-xy displacement from local frame 8 to local frame 140",
+    "value_m": 5.240294129241863,
+    "is_real_simulator_recorded_actor_pose": true,
+    "is_coordinate_jump": false,
+    "is_actor_identity_error": false,
+    "is_sidecar_splice_error": false,
+    "is_metric_error": false,
+    "evidence": [
+      "sidecar actor index 0 is can actor 69 and byte-matches gate target_pose_wxyz",
+      "raw actor-ID mask 69 follows the same can until it leaves the image",
+      "final reference frames 9-140 are byte-identical to raw suffix frames 1-132",
+      "the frame-8 to frame-9 target-position transition is only 0.000162136 m and the EEF transition is only 0.000049625 m",
+      "the displacement accumulates through a finite high-energy trajectory after the frame-16 collision; no NaN/Inf or isolated coordinate discontinuity occurs"
+    ],
+    "interpretation": "The value is a genuine simulator log of a collision-driven ejection, not a scientifically valid transport and not a data corruption."
+  },
+  "penetration_audit": {
+    "frozen_gate_m": 0.005,
+    "first_and_maximum_failure_local_frame": 16,
+    "pair": {
+      "body0": "pot link_0",
+      "body0_actor_id": 68,
+      "body1": "105_sauce-can",
+      "body1_actor_id": 69
+    },
+    "penetration_m": 0.09952708333730698,
+    "contact_physics_step": 135,
+    "contact_point_world_xyz_m": [
+      0.06534171849489212,
+      0.03421330824494362,
+      0.9274115562438965
+    ]
+  },
+  "active_gripper_drift_audit": {
+    "baseline_local_frame": 8,
+    "baseline_readback": 0.9117041501131925,
+    "minimum_readback": 0.18181818181818182,
+    "maximum_drift": 0.7298859682950107,
+    "maximum_drift_first_local_frame": 28,
+    "command_evidence": {
+      "non_null_shared_history_target": 4.063953056652394e-9,
+      "non_null_shared_history_rows": 66,
+      "command_change_count": 0,
+      "branch_suffix_non_null_gripper_commands": 0,
+      "terminal_hold_reanchor_rows": 0
+    },
+    "classification": "physical_readback_after_collision_and_grasp_loss",
+    "not_a_command_change": true,
+    "not_a_metric_error": true
+  },
+  "A_vs_A_prime": {
+    "shared_history_frames": [0, 8],
+    "shared_history_byte_identical": true,
+    "earliest_hard_gate_difference": {
+      "local_frame": 13,
+      "metric": "active_gripper_readback_drift",
+      "A": 0.011477077549154058,
+      "A_prime": 0.002625584602355957
+    },
+    "first_decisive_physical_difference": {
+      "local_frame": 16,
+      "A": "can-pot penetration 0.0995270833 m and impulse 6.1677465444",
+      "A_prime": "no can-pot contact, zero can-pot impulse, grip retained"
+    },
+    "retention_divergence": {
+      "local_frame": 17,
+      "A_target_active_eef_relative_drift_m": 0.14543566122254054,
+      "A_prime_target_active_eef_relative_drift_m": 0.0028207664045042094
+    },
+    "post_history_peak_active_gripper_drift": {
+      "A": 0.7298859682950107,
+      "A_prime": 0.004209036176854863
+    },
+    "peak_target_active_eef_relative_translation_drift_m": {
+      "A": 5.272075536560562,
+      "A_prime": 0.004139703810401206
+    },
+    "terminal_target_transport_xy_m": {
+      "A": 5.240294129241863,
+      "A_prime": 0.08004990171423196
+    }
+  },
+  "error_exclusion_audit": {
+    "label_swap": {
+      "excluded": true,
+      "evidence": "A and A_prime metadata, endpoint plans, hashes and realised EEF directions each match their own registered branch."
+    },
+    "world_local_axis_mix": {
+      "excluded": true,
+      "evidence": "The geometry-derived vector was computed from world-frame can/pot xy poses and added directly to the world-frame EEF endpoint; realised world-frame EEF motion matches it."
+    },
+    "angle_unit_error": {
+      "excluded": true,
+      "evidence": "A_prime was formed as the exact planar perpendicular of A; no ambiguous degree-to-radian trigonometric conversion determines the stored endpoint."
+    },
+    "direction_sign_error": {
+      "excluded": true,
+      "evidence": "A has positive dot product with pot_xy minus can_xy and physically approaches the pot; A_prime is orthogonal and avoids it."
+    },
+    "actor_id_error": {
+      "excluded": true,
+      "evidence": "can actor 69 and pot actors 66/67/68 are consistent across actor map, pose array, raw masks and contacts."
+    },
+    "frame_alignment_or_sidecar_splice_error": {
+      "excluded": true,
+      "evidence": "Reference frames are exactly 0-140; history 0-8 and raw suffix 1-132 map to reference 9-140 with monotonic physics steps and no boundary pose jump."
+    }
+  },
+  "root_cause_classification": {
+    "primary": "current_A_direction_with_scene_incompatible",
+    "mechanism": "collision_and_grasp_loss",
+    "secondary_outcome": "collision_driven_high_energy_PhysX_ejection",
+    "implementation_error": false,
+    "metric_error": false,
+    "data_level_numerical_explosion": false,
+    "unresolved": false,
+    "explanation": "The registered A direction points from the can toward the pot centre. The standard endpoint planner correctly moves the EEF along that direction, forcing the carried can into the pot. Deep interpenetration and a large collision impulse occur before the can leaves the gripper and image."
+  },
+  "decision": {
+    "engineering_bug_fixable_without_protocol_change": false,
+    "new_A_definition_requires_professor_approval": true,
+    "reason": "Avoiding the collision requires changing the A direction, endpoint/distance, or state geometry; those are scientific intervention definitions, not an implementation repair.",
+    "rerun_authorised_by_this_audit": false,
+    "stage4_eligible": false
+  }
+}

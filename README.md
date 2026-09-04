@@ -106,6 +106,24 @@ reserved PyTorch GPU memory were 17.93 GiB and 22.40 GiB on an H800.
 [final manifest](artifacts/smoke_test/stage4/stage4_final_manifest.json) ·
 [reproduction](docs/stage4_reproduction.md)
 
+## Professor-requested bounded follow-up
+
+A later two-task, one-seed simulator diagnostic tested stable post-grasp
+conditioning for Stack Blocks Two and Move Can Pot before authorising any new
+BWM generation. Four of six branch references passed, but neither task produced
+a complete valid `A`/`A_prime`/`A0` triplet: both `A_prime` and both `A0`
+references passed, while Stack `A` failed persistent target--EEF rotation
+retention and Move `A` failed after the registered direction drove the can into
+the pot. The failures were preserved without retrying, changing seeds or
+relaxing thresholds. This follow-up therefore remains at Stage 3; it did not
+authorise or run Stage 4.
+
+[`4/6` branch and `0/2` task summary](artifacts/smoke_test/stage3/professor_two_task_pilot_final_package/PROFESSOR_PACKAGE_README.md) ·
+[execution handoff](docs/stage3_professor_approved_bounded_continuation_20260903_handoff.md) ·
+[machine-readable gate](docs/stage3_professor_approved_bounded_continuation_20260903_gate.json) ·
+[Stack A forensic report](docs/stage3_stack_A_relative_rotation_forensic.md) ·
+[Move A forensic report](docs/stage3_move_A_physical_failure_forensic.md)
+
 ## Scope
 
 The smoke test covers three accepted simulator states. It preserves failed

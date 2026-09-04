@@ -1,0 +1,1070 @@
+{
+  "approval_status": {
+    "move_retreat_and_conditional_branches": "approved",
+    "overall": "professor_approved_as_reported_by_user_20260903",
+    "stack_A": "immutable_scientific_fail_not_rerun",
+    "stack_A_prime_A0": "diagnostic_completion_approved",
+    "stage4": "not_authorised"
+  },
+  "created_at_utc": "2026-09-03T06:15:42.852902+00:00",
+  "engineering_fix_history": [
+    {
+      "classification": "cpu_self_test_only_before_any_simulator_launch",
+      "diff": "assert 'clamp' not in source.lower() -> concatenated equivalent test literal",
+      "failure": "self-referential literal made the no-clamp source assertion fail",
+      "runner_sha256_before": "47ddec754e7a5e987f637d4b846c69e6f6b31684bae1e1651bd982a59938e0c8",
+      "scientific_logic_changed": false
+    },
+    {
+      "classification": "cpu_finalise_only_after_all_six_saved_executions",
+      "diff": "replace final manifest shared-history helper with direct raw-dataset byte hashing",
+      "failure": "frozen shared_history_gate addressed frames/rgb as a dataset although it is a camera group",
+      "runner_sha256_before": "df24cdb490d3011f0f87553f24baf937398f226bd70232c048b53282336ffa42",
+      "scientific_logic_changed": false,
+      "simulator_rerun": false
+    }
+  ],
+  "execution_runner": {
+    "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/run_stage3_professor_approved_bounded_continuation_20260903.py",
+    "sha256": "df24cdb490d3011f0f87553f24baf937398f226bd70232c048b53282336ffa42"
+  },
+  "finalise_only_runner": {
+    "path": "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+    "sha256": "5151cd7e6f5c606b8bcd1831c920b3c0dda26457679ed37d852fd405a3d0ed8b"
+  },
+  "immutable_stack_A": {
+    "classification": "Scientific FAIL under the executed frozen protocol",
+    "persistent_rotation_failure_rad": 0.047362990118469166,
+    "reclassified": false,
+    "rerun": false
+  },
+  "logical_valid_reference_count_in_six_branch_set": 4,
+  "maximum_simulator_executions": 6,
+  "move_retreat_gate": {
+    "active_gripper_drive_target": 4.063953056652394e-09,
+    "active_gripper_realised_variation": 0.006701864979483885,
+    "camera_extrinsic_cv": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.03200000524520874
+      ],
+      [
+        0.0,
+        -0.800000011920929,
+        -0.6000000238418579,
+        0.44999998807907104
+      ],
+      [
+        0.0,
+        0.6000000238418579,
+        -0.800000011920929,
+        1.350000023841858
+      ]
+    ],
+    "camera_intrinsic_cv": [
+      [
+        717.2843627929688,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        717.2843627929688,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "history_rgb_sha256": [
+      "026817f43a472565e808e49c0c790ccc0ddc9bfd821e8fd8fafe33d939f1f7ad",
+      "2d2292c0e1ea9ecfd6123acca1501cd760b9fede3bf54f884b12b90814b87fc6",
+      "75e168cc2b23fcc61ee2057307f8b3669535a39dc57c806a20d0d64c9c53c047",
+      "25f9eede388ee6ce1d155613ab44794601cd9d97080560cc85b3127db5721971",
+      "aa77c89222cf130e37655dcff3461a949369e3e3d12cb5c68df9dbf02eb75119",
+      "be5d991fcc1fb8e3dee8f9ba41fb2f6bb18c03e64a5cb83394517c8b4103e510",
+      "7c949dc7368085a5e100c07ecc76ee8ca940ce7766939278a7802bcbb0a21235",
+      "88e4f4aca9125f01daef19e356b534efb8833f432a8c2c89643150c0f383c96b",
+      "e3fbc5c24ad8f6cddd203a58108da7473f160e39e9f92e3786ed2efd6ad68c24"
+    ],
+    "history_start_global": 23,
+    "maximum_active_gripper_target_impulse_before_boundary": 0.19263098890652955,
+    "maximum_active_gripper_target_impulse_during_history": 0.18376094232692075,
+    "maximum_penetration_m": 0.0012681587832048535,
+    "passed": true,
+    "physics_steps": [
+      192,
+      200,
+      208,
+      217,
+      225,
+      233,
+      242,
+      250,
+      258
+    ],
+    "projected_branch_endpoints": {
+      "A": {
+        "delta_xy_m": [
+          -0.07717132997915516,
+          -0.021085204036203887
+        ],
+        "endpoint_pixel_xy": [
+          416.44051220186236,
+          168.97507490537052
+        ],
+        "pixel_displacement_xy": [
+          -77.39420972467661,
+          16.013520732454396
+        ],
+        "start_pixel_xy": [
+          493.834721926539,
+          152.96155417291612
+        ],
+        "translated_actual_terminal_bbox_gate": {
+          "passed": true,
+          "translated_bbox_xyxy": [
+            380.6057902753234,
+            49.013520732454396,
+            486.6057902753234,
+            192.0135207324544
+          ]
+        }
+      },
+      "A_prime": {
+        "delta_xy_m": [
+          0.021085204036203887,
+          -0.07717132997915516
+        ],
+        "endpoint_pixel_xy": [
+          529.3136634933736,
+          214.59030606978985
+        ],
+        "pixel_displacement_xy": [
+          35.478941566834635,
+          61.62875189687372
+        ],
+        "start_pixel_xy": [
+          493.834721926539,
+          152.96155417291612
+        ],
+        "translated_actual_terminal_bbox_gate": {
+          "passed": true,
+          "translated_bbox_xyxy": [
+            493.47894156683464,
+            94.62875189687372,
+            599.4789415668347,
+            237.62875189687372
+          ]
+        }
+      }
+    },
+    "reasons": [],
+    "retention_lift_m": 0.0010655522346496582,
+    "retention_provenance": {
+      "displacement_world_xyz_m": [
+        -0.001973867416381836,
+        -0.09923597052693367,
+        0.09987962245941162
+      ],
+      "end_frame_index": 281,
+      "end_physics_step": 2342,
+      "end_pose_wxyz": [
+        0.28119316697120667,
+        0.0385834239423275,
+        0.8402959704399109,
+        0.519250750541687,
+        0.5197017192840576,
+        0.4806484878063202,
+        0.4788171947002411
+      ],
+      "incremental_retreat_measurement": {
+        "displacement_world_xyz_m": [
+          -0.14367960393428802,
+          -0.001011032611131668,
+          0.0010655522346496582
+        ],
+        "end_frame_index": 31,
+        "end_physics_step": 258,
+        "end_pose_wxyz": [
+          0.13751356303691864,
+          0.03757239133119583,
+          0.8413615226745605,
+          0.5193771123886108,
+          0.5212787985801697,
+          0.4817347824573517,
+          0.47586503624916077
+        ],
+        "incremental_z_displacement_m": 0.0010655522346496582,
+        "measurement_origin": "new_retreat_sidecar_restored_checkpoint_frame_0",
+        "not_used_as_cumulative_retention_gate": true,
+        "source_sidecar_path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/tasks/move_can_pot/raw/boundary/sidecar.hdf5",
+        "source_sidecar_sha256": "4753bfe081d854e28a4fd8c4bcdcb7e7ae3e527ddaa0bbc1dea16ea6d44323e5",
+        "start_frame_index": 0,
+        "start_physics_step": 0,
+        "start_pose_wxyz": [
+          0.28119316697120667,
+          0.0385834239423275,
+          0.8402959704399109,
+          0.519250750541687,
+          0.5197017192840576,
+          0.4806484878063202,
+          0.4788171947002411
+        ]
+      },
+      "live_new_history_contact_and_relative_pose_still_required": true,
+      "measurement_origin": "hash_pinned_guardfix_source_episode_frame_0",
+      "passed": true,
+      "quantities_are_separate": true,
+      "reasons": [],
+      "retreat_history_incremental_z_lift_m_not_used_as_cumulative_gate": 0.0010655522346496582,
+      "source_actor_index": 0,
+      "source_actor_name": "can",
+      "source_boundary_path": "/root/autodl-tmp/stage3/artifacts/stage3_postgrasp_stack_move_boundary_planonly_v21_guardfix_seed000_20260825_02/tasks/move_can_pot/checkpoint/boundary.json",
+      "source_boundary_sha256": "5d8fc3f7f7d60e47a2609ccf6a42673be9a77ee77bbf29bc0e1f4cfa160dd853",
+      "source_boundary_stored_retention_lift_m": 0.09987962245941162,
+      "source_checkpoint_path": "/root/autodl-tmp/stage3/artifacts/stage3_postgrasp_stack_move_boundary_planonly_v21_guardfix_seed000_20260825_02/tasks/move_can_pot/checkpoint/physx_boundary.pack",
+      "source_checkpoint_sha256": "0852f4dbe982afce4faf8d8a24116d9236b8ef927551e60e398d19d980e98a29",
+      "source_cumulative_retention_lift_m": 0.09987962245941162,
+      "source_retention_gate_passed": true,
+      "source_sidecar_path": "/root/autodl-tmp/stage3/artifacts/stage3_postgrasp_stack_move_boundary_planonly_v21_guardfix_seed000_20260825_02/tasks/move_can_pot/raw/boundary_plan_only/sidecar.hdf5",
+      "source_sidecar_sha256": "cbbf51619ad429c05a076497f0b065fe75633fa94da5b8184d93ede5313e6e9c",
+      "start_frame_index": 0,
+      "start_physics_step": 0,
+      "start_pose_wxyz": [
+        0.2831670343875885,
+        0.13781939446926117,
+        0.7404163479804993,
+        0.5187653303146362,
+        0.5188483595848083,
+        0.4804838299751282,
+        0.48043152689933777
+      ],
+      "stored_minus_recomputed_m": 0.0,
+      "threshold_m": 0.03
+    },
+    "retreat": {
+      "eef_endpoint_rotation_error_rad": 0.005478589979217511,
+      "eef_endpoint_translation_error_m": 0.0019803238299581504,
+      "preregistration_sha256": "aae7c94f104b43e59e6b86000ace6d9a21bbd497eacd3cd310026d00ee6d9dd5",
+      "realised_can_endpoint_xyz_m": [
+        0.13751356303691864,
+        0.03757239133119583,
+        0.8413615226745605
+      ],
+      "realised_can_incidental_z_motion_m": 0.0010655522346496582,
+      "realised_can_vector_world_xyz_m": [
+        -0.14367960393428802,
+        -0.001011032611131668,
+        0.0010655522346496582
+      ],
+      "realised_eef_endpoint_pose_wxyz": [
+        0.16454942524433136,
+        0.010886626318097115,
+        1.0458078384399414,
+        0.3391011744409437,
+        -0.5359903029713904,
+        0.2530070907775058,
+        0.7305560899956366
+      ],
+      "realised_eef_incidental_z_motion_m": 0.0009447336196899414,
+      "requested_eef_endpoint_pose_wxyz": [
+        0.16290618150247285,
+        0.011460133828222752,
+        1.0448631048202515,
+        0.3385125180287605,
+        -0.5375413703949458,
+        0.25083041009530227,
+        0.7304400424560353
+      ],
+      "requested_vector_world_xyz_m": [
+        -0.14435981543051055,
+        -0.0,
+        0.0
+      ]
+    },
+    "t_pg_global": 31,
+    "target_eef_relative_rotation_variation_rad": 0.0002952962962319707,
+    "target_eef_relative_translation_variation_m": 0.000368738380644449,
+    "target_mask_metrics": [
+      {
+        "area_px": 7063,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.2641936854028,
+          113.6839869743735
+        ]
+      },
+      {
+        "area_px": 7060,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.3080736543909,
+          113.6915014164306
+        ]
+      },
+      {
+        "area_px": 7058,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.32884669878155,
+          113.69637291017285
+        ]
+      },
+      {
+        "area_px": 7060,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.34900849858354,
+          113.68016997167139
+        ]
+      },
+      {
+        "area_px": 7062,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.3777966581705,
+          113.68748229963184
+        ]
+      },
+      {
+        "area_px": 7060,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.38356940509914,
+          113.68201133144476
+        ]
+      },
+      {
+        "area_px": 7063,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.40082118080136,
+          113.68625230072207
+        ]
+      },
+      {
+        "area_px": 7059,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.4001983283751,
+          113.66241677291401
+        ]
+      },
+      {
+        "area_px": 7062,
+        "bbox_xyxy": [
+          458,
+          33,
+          564,
+          176
+        ],
+        "border_sides": [],
+        "border_touch": false,
+        "centroid_xy": [
+          511.40852449730954,
+          113.67601246105919
+        ]
+      }
+    ]
+  },
+  "move_shared_history": {
+    "branches": {
+      "A": {
+        "actor_id_mask_sha256": "d0b6039b7299e2648e33be13cb10f74216b6655f2e76e4f0e7b21c441cc5ffca",
+        "actor_pose_sha256": "02fa331c1f28b4857cf51c8d86ab880806756fb550f68c801d30914041fab51c",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "6b62cf029543556d87a2c1269e01c3d20fbe62bcacab7082bb39d22fc4faf7ff",
+        "left_gripper_sha256": "289bbaa500fca9edba60d99972b59e66c97bd889fcf6388fe214f812eff4c57e",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "296f35ee0f4a2fd605052e541155b5b59ba56c7af974cd1fdbfbdef7dec53c26",
+        "right_eef_sha256": "fefa781943f7731acaf4bc2700c15113b58d66e645d14dd327990576cb2b0497",
+        "right_gripper_sha256": "a073ac6aee89dfc02dd6c1355831573112665bcade72ace34849608a50d3ec7e",
+        "sidecar_sha256": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9"
+      },
+      "A0": {
+        "actor_id_mask_sha256": "d0b6039b7299e2648e33be13cb10f74216b6655f2e76e4f0e7b21c441cc5ffca",
+        "actor_pose_sha256": "02fa331c1f28b4857cf51c8d86ab880806756fb550f68c801d30914041fab51c",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "6b62cf029543556d87a2c1269e01c3d20fbe62bcacab7082bb39d22fc4faf7ff",
+        "left_gripper_sha256": "289bbaa500fca9edba60d99972b59e66c97bd889fcf6388fe214f812eff4c57e",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "296f35ee0f4a2fd605052e541155b5b59ba56c7af974cd1fdbfbdef7dec53c26",
+        "right_eef_sha256": "fefa781943f7731acaf4bc2700c15113b58d66e645d14dd327990576cb2b0497",
+        "right_gripper_sha256": "a073ac6aee89dfc02dd6c1355831573112665bcade72ace34849608a50d3ec7e",
+        "sidecar_sha256": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f"
+      },
+      "A_prime": {
+        "actor_id_mask_sha256": "d0b6039b7299e2648e33be13cb10f74216b6655f2e76e4f0e7b21c441cc5ffca",
+        "actor_pose_sha256": "02fa331c1f28b4857cf51c8d86ab880806756fb550f68c801d30914041fab51c",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "6b62cf029543556d87a2c1269e01c3d20fbe62bcacab7082bb39d22fc4faf7ff",
+        "left_gripper_sha256": "289bbaa500fca9edba60d99972b59e66c97bd889fcf6388fe214f812eff4c57e",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "296f35ee0f4a2fd605052e541155b5b59ba56c7af974cd1fdbfbdef7dec53c26",
+        "right_eef_sha256": "fefa781943f7731acaf4bc2700c15113b58d66e645d14dd327990576cb2b0497",
+        "right_gripper_sha256": "a073ac6aee89dfc02dd6c1355831573112665bcade72ace34849608a50d3ec7e",
+        "sidecar_sha256": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180"
+      }
+    },
+    "byte_identity": {
+      "actor_id_mask_sha256": true,
+      "actor_pose_sha256": true,
+      "camera_extrinsic_sha256": true,
+      "camera_intrinsic_sha256": true,
+      "left_eef_sha256": true,
+      "left_gripper_sha256": true,
+      "physics_step_sha256": true,
+      "rgb_sha256": true,
+      "right_eef_sha256": true,
+      "right_gripper_sha256": true
+    },
+    "passed": true
+  },
+  "new_generated_reference_count": 5,
+  "new_valid_reference_count": 4,
+  "process_launch_count": 6,
+  "processes": [
+    {
+      "branch": "A_prime",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "stack-branch",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json",
+        "--task",
+        "stack_blocks_two",
+        "--branch",
+        "A_prime",
+        "--seed",
+        "0",
+        "--execution-index",
+        "1"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": true,
+      "counts_as_simulator_execution": true,
+      "execution_index": 1,
+      "exit_code": 0,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "A_prime",
+        "branch_gate_passed": true,
+        "completed_at_utc": "2026-09-03T03:55:02.153078+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 1,
+        "exit_status": 0,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T03:53:21.304334+00:00",
+        "planner_attempted": true,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "runtime_seconds": 100.82608410716057,
+        "scientific_launch": true,
+        "seed": 0,
+        "stop_classification": "valid_reference",
+        "task": "stack_blocks_two"
+      },
+      "mode": "stack-branch",
+      "peak_gpu_memory_mib": 4402,
+      "planner_attempted": true,
+      "runtime_seconds": 103.24201006814837,
+      "seed": 0,
+      "stop_classification": "valid_reference",
+      "task": "stack_blocks_two",
+      "timed_out": false
+    },
+    {
+      "branch": "A0",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "stack-branch",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json",
+        "--task",
+        "stack_blocks_two",
+        "--branch",
+        "A0",
+        "--seed",
+        "0",
+        "--execution-index",
+        "2"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": true,
+      "counts_as_simulator_execution": true,
+      "execution_index": 2,
+      "exit_code": 0,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "A0",
+        "branch_gate_passed": true,
+        "completed_at_utc": "2026-09-03T03:56:44.911566+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 2,
+        "exit_status": 0,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T03:55:04.585164+00:00",
+        "planner_attempted": false,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "runtime_seconds": 100.30398045480251,
+        "scientific_launch": true,
+        "seed": 0,
+        "stop_classification": "valid_reference",
+        "task": "stack_blocks_two"
+      },
+      "mode": "stack-branch",
+      "peak_gpu_memory_mib": 4400,
+      "planner_attempted": false,
+      "runtime_seconds": 102.79495779797435,
+      "seed": 0,
+      "stop_classification": "valid_reference",
+      "task": "stack_blocks_two",
+      "timed_out": false
+    },
+    {
+      "branch": "retreat_feasibility",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "move-retreat",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": false,
+      "counts_as_simulator_execution": true,
+      "execution_index": 3,
+      "exit_code": 0,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "retreat_feasibility",
+        "completed_at_utc": "2026-09-03T03:57:43.471702+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 5,
+        "exit_status": 0,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T03:56:47.519105+00:00",
+        "move_preregistration_sha256": "aae7c94f104b43e59e6b86000ace6d9a21bbd497eacd3cd310026d00ee6d9dd5",
+        "planner_attempted": true,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "retreat_command_emitted": true,
+        "retreat_feasibility": true,
+        "runtime_seconds": 55.94922874867916,
+        "scientific_branch": false,
+        "scientific_launch": false,
+        "seed": 0,
+        "stop_classification": "accepted_move_retreat_boundary",
+        "task": "move_can_pot"
+      },
+      "mode": "move-retreat",
+      "peak_gpu_memory_mib": 4400,
+      "planner_attempted": true,
+      "runtime_seconds": 57.97584619000554,
+      "seed": 0,
+      "stop_classification": "accepted_move_retreat_boundary",
+      "task": "move_can_pot",
+      "timed_out": false
+    },
+    {
+      "branch": "A",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "move-branch",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json",
+        "--task",
+        "move_can_pot",
+        "--branch",
+        "A",
+        "--seed",
+        "0",
+        "--execution-index",
+        "4"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": true,
+      "counts_as_simulator_execution": true,
+      "execution_index": 4,
+      "exit_code": 30,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "A",
+        "branch_gate_passed": false,
+        "completed_at_utc": "2026-09-03T03:59:24.215726+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 4,
+        "exit_status": 30,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T03:57:45.421936+00:00",
+        "planner_attempted": true,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "runtime_seconds": 98.77185798063874,
+        "scientific_launch": true,
+        "seed": 0,
+        "stop_classification": "scientific_gate_failed",
+        "task": "move_can_pot"
+      },
+      "mode": "move-branch",
+      "peak_gpu_memory_mib": 4402,
+      "planner_attempted": true,
+      "runtime_seconds": 101.02635187283158,
+      "seed": 0,
+      "stop_classification": "scientific_gate_failed",
+      "task": "move_can_pot",
+      "timed_out": false
+    },
+    {
+      "branch": "A_prime",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "move-branch",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json",
+        "--task",
+        "move_can_pot",
+        "--branch",
+        "A_prime",
+        "--seed",
+        "0",
+        "--execution-index",
+        "5"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": true,
+      "counts_as_simulator_execution": true,
+      "execution_index": 5,
+      "exit_code": 0,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "A_prime",
+        "branch_gate_passed": true,
+        "completed_at_utc": "2026-09-03T04:01:12.062387+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 5,
+        "exit_status": 0,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T03:59:26.553834+00:00",
+        "planner_attempted": true,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "runtime_seconds": 105.48525973781943,
+        "scientific_launch": true,
+        "seed": 0,
+        "stop_classification": "valid_reference",
+        "task": "move_can_pot"
+      },
+      "mode": "move-branch",
+      "peak_gpu_memory_mib": 4400,
+      "planner_attempted": true,
+      "runtime_seconds": 107.68559770658612,
+      "seed": 0,
+      "stop_classification": "valid_reference",
+      "task": "move_can_pot",
+      "timed_out": false
+    },
+    {
+      "branch": "A0",
+      "command": [
+        "/root/autodl-tmp/stage3/envs/robotwin-venv/bin/python",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project/scripts/run_stage3_professor_approved_bounded_continuation_20260903.py",
+        "move-branch",
+        "--project-root",
+        "/root/autodl-tmp/stage3/professor_confirmed_stack_active_compliance_package_20260902_01/project",
+        "--robotwin-root",
+        "/root/autodl-tmp/stage3/upstreams/RoboTwin",
+        "--artifact-root",
+        "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01",
+        "--move-preregistration",
+        "/root/autodl-tmp/stage3/preregistrations/stage3_move_seed000_geometry_retreat_20260902_01.json",
+        "--task",
+        "move_can_pot",
+        "--branch",
+        "A0",
+        "--seed",
+        "0",
+        "--execution-index",
+        "6"
+      ],
+      "counts_as_process_launch": true,
+      "counts_as_scientific_launch": true,
+      "counts_as_simulator_execution": true,
+      "execution_index": 6,
+      "exit_code": 0,
+      "intervention_command_emitted": true,
+      "marker": {
+        "approval_status": {
+          "move_retreat_and_conditional_branches": "approved",
+          "overall": "professor_approved_as_reported_by_user_20260903",
+          "stack_A": "immutable_scientific_fail_not_rerun",
+          "stack_A_prime_A0": "diagnostic_completion_approved",
+          "stage4": "not_authorised"
+        },
+        "branch": "A0",
+        "branch_gate_passed": true,
+        "completed_at_utc": "2026-09-03T04:03:00.297826+00:00",
+        "counts_as_simulator_execution": true,
+        "execution_index": 6,
+        "exit_status": 0,
+        "intervention_command_emitted": true,
+        "launched_at_utc": "2026-09-03T04:01:14.224811+00:00",
+        "planner_attempted": false,
+        "protocol": "professor_approved_bounded_continuation_v1_20260903",
+        "runtime_seconds": 106.04992889240384,
+        "scientific_launch": true,
+        "seed": 0,
+        "stop_classification": "valid_reference",
+        "task": "move_can_pot"
+      },
+      "mode": "move-branch",
+      "peak_gpu_memory_mib": 4402,
+      "planner_attempted": false,
+      "runtime_seconds": 108.20807497948408,
+      "seed": 0,
+      "stop_classification": "valid_reference",
+      "task": "move_can_pot",
+      "timed_out": false
+    }
+  ],
+  "protocol": "professor_approved_bounded_continuation_v1_20260903",
+  "protocol_status": "professor_approved_as_reported_by_user_20260903",
+  "references": [
+    {
+      "branch": "A",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "3eb0ac0fce786a854a7e7d3105257fe7f261362f89296e194b83c52a31cdb68c",
+        "contacts.jsonl": "7786e6287c9321e5a684aafab0fd5c442ee715a3c7fee9338664f6fffbb117b9",
+        "gate.json": "0e1f0fd2427190ecb824ef217b2d7bd140daaea4902c52b03dfe59fcf62255e0",
+        "gripper_drive_target_anchor.json": "d80301b5e39cde9d9553901913d618d6f6049a3a907cd3e22c508d522b803446",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "8f5218efec8703a23a5b105b45cecca4c693806abe3ab505e763d35af1e44e6f",
+        "metadata.json": "b4c5b25dce37ea165dd1e478e86604077761bd685adec625a17932c33b8f82d3",
+        "phase_provenance.json": "deb6e1911d16a61130a3bec34af002abd26ffc90c62cc7a68ed906e59453e402",
+        "sidecar.hdf5": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63"
+      },
+      "generated": true,
+      "origin": "immutable_prior_scientific_fail",
+      "passed": false,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A",
+      "reasons": [
+        "active_gripper_drift:0.01069981266151776",
+        "relative_pose_retention:target_eef_relative_rotation_drift_rad:0.047362990118469166"
+      ],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A_prime",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "908a92d0acf2be3d96d33c2f13bd078cc4813d8e2898224907b373a4bd40d505",
+        "contacts.jsonl": "cbfd93f569ce0dd5cc36e0f3c2c02e399a9501d0075ee3aff101c5abe0aaddfd",
+        "gate.json": "bd61e015e54507c0836fb8e3cdf7322ca35180b453a381d49192cf1fcc4417e7",
+        "gripper_drive_target_anchor.json": "14440752977597ca073b9ce5191435deb3359bdd865e45c78f4d719bf3e72a44",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "f51a21e99dba6c3036a9182d845a0556545acf465fdc50223d306505e3f8ed8e",
+        "metadata.json": "21fec93b672a869d57aa329e0c047bc8ee4fa7abc8e7cce793b6417c63751a12",
+        "phase_provenance.json": "5b0938003af5b001d5359b05b8f4d05ed0461c8fe51e57636f322281aa499619",
+        "run_result.json": "e11ac05b1bdf6f8e5d7651910eab846cc14273de9586ff5cd02cfcb7c62f9d19",
+        "sidecar.hdf5": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime",
+      "reasons": [],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A0",
+      "file_sha256": {
+        "actor_id_map.json": "28741886f0475164de98eb19a36e6993b74317a2e47e6c7191e1e580d6cce527",
+        "commands.jsonl": "345e41de18b8513308033f5444950628156b3eb29ba9fde538f78a0dbfd2fee6",
+        "contacts.jsonl": "c69cda5464eff80d912bb3c8c6e97917635e1d83fbc4f5189629caaaa7a25537",
+        "gate.json": "5d1369cbadabae534831c96938be468de09a246614f1df3a1e6e397bcece1a3e",
+        "gripper_drive_target_anchor.json": "14440752977597ca073b9ce5191435deb3359bdd865e45c78f4d719bf3e72a44",
+        "gripper_drive_target_anchor_gate.json": "ab4f9273826119acc35baafff824574501a71b549dadd9f363ad2e85e957599b",
+        "gripper_drive_target_readback.jsonl": "6a4ef2522944a72d47471d915a68c949a3b1edc8983cbab7c471958dba5e166e",
+        "metadata.json": "1f6b9a2ae83608e301876b4ffa1d94f06a0afa103a99f24a86e3a42326d2c4af",
+        "phase_provenance.json": "5fbb3f13b50ab1bf3969d8952da650f6201d95a61239dc32447eb4b026c2578a",
+        "run_result.json": "81428cee49e52fb2c54b0e73d2675ca4441fa1697eb515313adc42b5cb4fc081",
+        "sidecar.hdf5": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0",
+      "reasons": [],
+      "task": "stack_blocks_two"
+    },
+    {
+      "branch": "A",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "9cd033e733b24490459376c81db46549547c211274913b5f91c86207d48c85b5",
+        "contacts.jsonl": "9b73a28d4cf8c074595aa38198dc0b2c38c1061f0a1b494580294226b8f05521",
+        "gate.json": "9962af1cb377e6b4036451d1c2af57b620f4f2530d60ae4b3bb874625d34dc19",
+        "metadata.json": "ab14e75b6d875f71831f754f37c0d1ea35b0e6c1737f56683666c3fcb7ebd2ad",
+        "phase_provenance.json": "3d533bdff76fcc70844bac00e53cf85f3df2938d0f2a3a35ecb77dd39fbaac08",
+        "run_result.json": "c81807161cc85c20174cefbccdaeb4b550ccc9e990c84cf97bc1c62bcec25075",
+        "sidecar.hdf5": "2bdd7bb1519f227e904bffff24035d9805c01f697f01462f92afb53d2bbb6ba9"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": false,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A",
+      "reasons": [
+        "target_mask_empty_frames:[20, 21, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140]",
+        "move_can_pot_target_mask_border_touch_frames:[18, 19, 22, 23]",
+        "target_workspace_axis_0",
+        "target_workspace_axis_1",
+        "target_workspace_axis_2",
+        "penetration_m:0.09952708333730698",
+        "unexpected_target_contacts:['link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_1:105_sauce-can:16', 'link_0:105_sauce-can:16', 'link_0:105_sauce-can:16', 'link_0:105_sauce-can:16', '105_sauce-can:table:18', '105_sauce-can:table:18']",
+        "active_gripper_drift:0.7298859682950107",
+        "move_direction_error_degrees:83.42169403516552",
+        "move_unexpected_can_pot_contact"
+      ],
+      "task": "move_can_pot"
+    },
+    {
+      "branch": "A_prime",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "98fb4311ab50e48e745b6e2a3443da7466279f9e52d130c98eb243f94599fe16",
+        "contacts.jsonl": "2c2f5e3bc20cfd417819329c19fc8e4236eb4816cc02dc236c4ab75a22272add",
+        "gate.json": "3ec0b29700d87c0220d924154f221f916557128173ddc62ec2c82ef98716d3ac",
+        "metadata.json": "ed48d5b2b656449bdf933904f1f466f19c3726f891868700f8ff6b1308ada58b",
+        "phase_provenance.json": "20846e7764484a56315963c41a41597d878fbbbaabd866369b9e1545e6efb074",
+        "run_result.json": "95e7bad18120446c7873e6ae1bfb8c0d3d56385f094ec3da788a176c4aacba11",
+        "sidecar.hdf5": "a29abd31955dcb41c7ff05c9d3231b3466a9d48554b86e15cf152e4ef285f180"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A_prime",
+      "reasons": [],
+      "task": "move_can_pot"
+    },
+    {
+      "branch": "A0",
+      "file_sha256": {
+        "actor_id_map.json": "c16d1e9a994fe2d8970e77417675cdbee2094c6e5405a11f3ed471a2e8cb64e5",
+        "commands.jsonl": "b873e869fb3ccb527538f5c106adfae1a57337fc358bae72dfc32593cfe7b1b8",
+        "contacts.jsonl": "cba70553da043e09cd1b54269424c2871f0ae73df05d323759151c2ea8349f07",
+        "gate.json": "4b53a06345a6f2048b6f10c7836b64260ed8d259928d661465df2c612c09f289",
+        "metadata.json": "3b9643dd4a97eaa9714a7cb3778ecd186d2720073996edc1a0b53faaefe6adf0",
+        "phase_provenance.json": "ae5991a97f0c660d904ec65dc1183eb0b5192c8beb295f5da352c6044a6829bd",
+        "run_result.json": "ba7231e336f5eb52e117234ea250b7254d887cc3ac146c79e44005044a772496",
+        "sidecar.hdf5": "d7e9f15082b7027b76d6499f3038705e5bf64ae6425dd025922c5d8152e9793f"
+      },
+      "generated": true,
+      "origin": "new_bounded_continuation",
+      "passed": true,
+      "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/move_can_pot/A0",
+      "reasons": [],
+      "task": "move_can_pot"
+    }
+  ],
+  "scientific_launch_count": 5,
+  "scientific_retry_count": 0,
+  "simulator_execution_count": 6,
+  "stack_shared_history_with_immutable_A": {
+    "branches": {
+      "A0": {
+        "actor_id_mask_sha256": "abea341ad17a4cb598f78b1a8353383984cf353add3edcafb49524a24067c6dc",
+        "actor_pose_sha256": "a9d59616c1d52680af59f3b34a739b4a78527a5471c44a28ca402c50ea3510ae",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "c354a8929eb0b7e71043338f377bb3607ce8c2c39b96a9a6b4db981bb89ccd29",
+        "left_gripper_sha256": "645532f40c379095d09e711e451ecbada0c1751a9baa68497d551bdc3e5a6b15",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A0",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "5bc1758f70ceb483c6bdb0e15648ca3b039a954e94a9dd6490728436c0005d54",
+        "right_eef_sha256": "55efb6c74c5d467ee6f5175674393dd673f80e9dd8e15e3aa469afd42bc1a29f",
+        "right_gripper_sha256": "3b248f74d5f5e4c489a54b310553da1fa35b7b2c5a92c1d5d831795eb26ea7a7",
+        "sidecar_sha256": "d9f901e8ba07ea1cc81045f6613499f0f93e25e8a287510214a7b879a75cfc9d"
+      },
+      "A_prime": {
+        "actor_id_mask_sha256": "abea341ad17a4cb598f78b1a8353383984cf353add3edcafb49524a24067c6dc",
+        "actor_pose_sha256": "a9d59616c1d52680af59f3b34a739b4a78527a5471c44a28ca402c50ea3510ae",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "c354a8929eb0b7e71043338f377bb3607ce8c2c39b96a9a6b4db981bb89ccd29",
+        "left_gripper_sha256": "645532f40c379095d09e711e451ecbada0c1751a9baa68497d551bdc3e5a6b15",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_approved_bounded_continuation_seed000_20260903_01/references/stack_blocks_two/A_prime",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "5bc1758f70ceb483c6bdb0e15648ca3b039a954e94a9dd6490728436c0005d54",
+        "right_eef_sha256": "55efb6c74c5d467ee6f5175674393dd673f80e9dd8e15e3aa469afd42bc1a29f",
+        "right_gripper_sha256": "3b248f74d5f5e4c489a54b310553da1fa35b7b2c5a92c1d5d831795eb26ea7a7",
+        "sidecar_sha256": "91df5ca1a144de45004c8eb581ec6b50b9fcb1a41574b13d9bb1801faf3751fd"
+      },
+      "immutable_A": {
+        "actor_id_mask_sha256": "abea341ad17a4cb598f78b1a8353383984cf353add3edcafb49524a24067c6dc",
+        "actor_pose_sha256": "a9d59616c1d52680af59f3b34a739b4a78527a5471c44a28ca402c50ea3510ae",
+        "camera_extrinsic_sha256": "8ac98c3ab195f9efa6375f960f0790d939f73f5d5394d9c583ca173e1166cef6",
+        "camera_intrinsic_sha256": "54b68edb410e7ac7822d9f1cb0f54622003d041990d0cc8b20ab3389816b84fa",
+        "left_eef_sha256": "c354a8929eb0b7e71043338f377bb3607ce8c2c39b96a9a6b4db981bb89ccd29",
+        "left_gripper_sha256": "645532f40c379095d09e711e451ecbada0c1751a9baa68497d551bdc3e5a6b15",
+        "path": "/root/autodl-tmp/stage3/artifacts/stage3_professor_confirmed_stack_active_compliance_seed000_20260902_01/references/stack_blocks_two/A",
+        "physics_step_sha256": "d2470567709d4e7b597af7ea85222bcaa7f2715adc55c680f6b3e39ed17e41c4",
+        "rgb_sha256": "5bc1758f70ceb483c6bdb0e15648ca3b039a954e94a9dd6490728436c0005d54",
+        "right_eef_sha256": "55efb6c74c5d467ee6f5175674393dd673f80e9dd8e15e3aa469afd42bc1a29f",
+        "right_gripper_sha256": "3b248f74d5f5e4c489a54b310553da1fa35b7b2c5a92c1d5d831795eb26ea7a7",
+        "sidecar_sha256": "fdb43f9087f0464f782ca0414916c9be665981088f725125b886a64a4cf87e63"
+      }
+    },
+    "byte_identity": {
+      "actor_id_mask_sha256": true,
+      "actor_pose_sha256": true,
+      "camera_extrinsic_sha256": true,
+      "camera_intrinsic_sha256": true,
+      "left_eef_sha256": true,
+      "left_gripper_sha256": true,
+      "physics_step_sha256": true,
+      "rgb_sha256": true,
+      "right_eef_sha256": true,
+      "right_gripper_sha256": true
+    },
+    "immutable_A_classification": "Scientific FAIL under the executed frozen protocol",
+    "immutable_A_gate_passed": false,
+    "immutable_A_gate_sha256": "0e1f0fd2427190ecb824ef217b2d7bd140daaea4902c52b03dfe59fcf62255e0",
+    "passed": true
+  },
+  "stage3_not_satisfied_reason": "immutable_stack_A_persistent_rotation_scientific_FAIL",
+  "stage3_satisfied": false,
+  "stage4_authorised": false
+}
